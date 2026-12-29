@@ -1,4 +1,4 @@
-== ls -l only shows a + : -rw-r--r--+
+== permission bits before the ACL listing: -rw-r--r--
 == ls -le shows the entry:
     0: group:everyone deny delete
 rm by the owner: refused, the deny entry wins

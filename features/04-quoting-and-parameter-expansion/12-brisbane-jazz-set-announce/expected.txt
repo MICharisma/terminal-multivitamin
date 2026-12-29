@@ -5,5 +5,5 @@
   say -o set-3.aiff -- Linh\ \"Bird\"\ Nguyen\ Trio:\ Autumn\ Leaves
 same title with (qq), always single-quoted: 'Linh "Bird" Nguyen Trio: Autumn Leaves'
 AppleScript with raw double quotes: broke on "Bird"
-AppleScript with escaped quotes: announced Linh "Bird" Nguyen Trio: Autumn Leaves
+AppleScript with escaped quotes: recorded Linh "Bird" Nguyen Trio: Autumn Leaves
 aiff files ready for the interval playlist: 3 (set-1.aiff, set-2.aiff, set-3.aiff)

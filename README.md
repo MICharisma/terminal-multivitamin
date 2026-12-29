@@ -131,7 +131,8 @@ tests/check_metadata.py             validates the JSON against schema/ and the m
 
 Scripts carry comment markers that the multivitamin build strips before
 publishing. Each lesson step in `lesson.json` names regions and gives each one a
-role (`primary`, `setup`, or `result`):
+role (`primary`, `setup`, or `result`). Make the action the reader should
+inspect primary in every step, even when that action checks a previous result.
 
 ```zsh
 # region: swap-turbine
@@ -152,8 +153,11 @@ tests/run-examples.zsh globbing   # only paths containing "globbing"
 python3 tests/check_metadata.py   # needs: pip install jsonschema
 ```
 
+Some macOS bridge lessons write the system clipboard. For a private test run,
+put test doubles for `pbcopy` and `pbpaste` on `PATH` before the system tools.
+
 The runner gives each script an empty working folder, a fresh `HOME` and `TMPDIR`,
 and `LC_ALL=C`, then checks four things: it exits 0, its output matches
-`expected.txt`, it left nothing behind in `TMPDIR` or the working folder, and its
+`expected.txt` (or `expected.macos.txt` where Apple ships different tools), it left nothing behind in `TMPDIR` or the working folder, and its
 own example folder is unchanged. `--update` rewrites `expected.txt` from the
 current output; read the diff before committing it.

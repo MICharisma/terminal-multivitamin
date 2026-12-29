@@ -25,9 +25,8 @@ ls -1 machine-share || true
 print "== dry-run:"
 while IFS= read -r programme; do
   rsync --dry-run -av $programme machine-share/ | awk '
-    /^sent / { next }
+    /^(sent |sending |Transfer starting:)/ { next }
     /^total size/ { next }
-    /^sending / { next }
     NF { print }
   '
 done < transfer-plan.txt

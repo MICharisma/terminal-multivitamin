@@ -15,7 +15,7 @@ if (( EUID == 0 )); then
 fi
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/sehir-hatlari.XXXXXX")
-trap 'chmod -R u+rwx -- "$workdir" 2>/dev/null; rm -rf -- "$workdir"' EXIT
+trap 'chmod -R u+rwx "$workdir" 2>/dev/null; rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 
 mkdir -p checks

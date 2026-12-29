@@ -5,7 +5,7 @@ An architecture studio in Barcelona is entering the competition for the park ove
 **What it teaches**
 
 - `chmod +a "everyone deny delete"` adds an access control entry (ACE) that stops even the owner
-- `ls -le` lists the ACEs under the file; plain `ls -l` only shows a `+` after the mode
+- `ls -le` lists the ACEs under the file; a file with extended attributes can show `@` in place of `+` in plain `ls -l`
 - `file_inherit,directory_inherit` on a folder copies an ACE onto every new file, marked `inherited`
 - `chmod -a` removes one entry, `chmod -N` removes them all
 - deny-delete entries also stop `rm -rf`, so the cleanup trap runs `chmod -R -N` first

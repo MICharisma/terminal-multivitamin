@@ -8,7 +8,7 @@
       "regions": [
         {
           "name": "before-inbox",
-          "role": "setup"
+          "role": "primary"
         }
       ]
     },
@@ -46,7 +46,7 @@
       "regions": [
         {
           "name": "known-hosts",
-          "role": "result"
+          "role": "primary"
         }
       ]
     },
@@ -56,7 +56,7 @@
       "regions": [
         {
           "name": "after-inbox",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "scp-photo",

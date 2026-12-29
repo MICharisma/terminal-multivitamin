@@ -50,7 +50,7 @@ done < tasting-notes.txt
 
 # region: wc-arithmetic
 # focus: arithmetic count: $arith_wc
-raw_wc=$(wc -l tasting-notes.txt)
+fields=( $(wc -l tasting-notes.txt) )
 arith_wc=$(count_lines tasting-notes.txt)
-print "raw wc -l field: [${${(f)raw_wc}[1]}], arithmetic count: $arith_wc"
+print "raw wc -l field: [$fields[1]], arithmetic count: $arith_wc"
 # endregion: wc-arithmetic

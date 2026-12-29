@@ -33,7 +33,10 @@ print "scans handed over without it:    $(find rasael -type f -exec sh -c 'echo 
 find rasael -type f \( -name '*.JPEG' -o -name '*.jpeg' -o -name '*.JPG' \) -exec sh -c '
   for scan do
     target=${scan%.*}.jpg
-    if [ -e "$target" ]; then
+    if [ "$scan" -ef "$target" ]; then
+      # On a case-insensitive volume, .JPG and .jpg name the same scan.
+      mv "$scan" "$target"
+    elif [ -e "$target" ]; then
       echo "kept $scan: $target is already there"
     else
       mv -- "$scan" "$target"

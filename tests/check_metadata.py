@@ -111,6 +111,8 @@ def check_example(example: Path, covers: set[str], used_apis: set[str]) -> None:
         used_apis.add(api)
         if api not in covers:
             fail(example / "lesson.json", f"step {index} api {api!r} is not in feature.json covers")
+        if not any(r["role"] == "primary" for r in step.get("regions", [])):
+            fail(example / "lesson.json", f"step {index} needs a primary region")
         for region in step.get("regions", []):
             name = region["name"].split("#")[-1]
             referenced.add(name)

@@ -36,7 +36,7 @@
       "regions": [
         {
           "name": "originals-kept",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "gzip-copies",

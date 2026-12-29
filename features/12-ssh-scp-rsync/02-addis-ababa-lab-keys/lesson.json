@@ -46,7 +46,7 @@
       "regions": [
         {
           "name": "lab-roster",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "issue-hana",

@@ -22,7 +22,7 @@ ls -1 rehearsal/act-1
 # region: rsync-archive
 # focus: rsync -av
 summary=$(rsync -av rehearsal/act-1/ archive/week-47/ | awk '
-  /^sent / { next }
+  /^(sent |sending |Transfer starting:)/ { next }
   /^total size/ { next }
   NF { print }
 ')

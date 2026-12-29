@@ -8,7 +8,7 @@
       "regions": [
         {
           "name": "before-mirror",
-          "role": "setup"
+          "role": "primary"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "regions": [
         {
           "name": "after-mirror",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "delete-stale",

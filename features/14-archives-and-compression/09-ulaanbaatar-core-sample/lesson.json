@@ -32,7 +32,7 @@
       "regions": [
         {
           "name": "still-packed",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "peek-member",

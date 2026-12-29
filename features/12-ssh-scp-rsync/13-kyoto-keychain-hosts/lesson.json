@@ -32,7 +32,7 @@
       "regions": [
         {
           "name": "resolve-keychain",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "write-keychain",

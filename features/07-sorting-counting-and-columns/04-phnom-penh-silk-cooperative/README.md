@@ -5,7 +5,7 @@ At Champey silk cooperative in Phnom Penh, the office keeps a CSV of weavers and
 **What it teaches**
 
 - `join` only pairs lines when both files are sorted on the join field
-- an unsorted second file makes join complain and can skip rows, even if `errexit` hides it
+- unsorted input can silently skip rows on BSD, while GNU join may report an ordering error
 - `sort -t, -k1,1` sorts on the first comma field before a join on that key
 - `join -t,` sets the field separator; without `-t` join expects blanks between columns
 

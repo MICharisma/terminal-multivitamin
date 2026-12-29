@@ -54,13 +54,13 @@ fi
 # focus: escaped=${escaped//\"/\\\"}
 escaped=${line//\\/\\\\}
 escaped=${escaped//\"/\\\"}
-osascript -e "say \"$escaped\"" > /dev/null
-print "AppleScript with escaped quotes: announced $line"
+osascript -e "say \"$escaped\" saving to POSIX file \"$workdir/announcement.aiff\"" > /dev/null
+print "AppleScript with escaped quotes: recorded $line"
 # endregion: escaped-applescript
 
 # region: render-all
 # focus: zsh render.zsh
 zsh render.zsh
-aiffs=( *.aiff(N.on) )
+aiffs=( set-*.aiff(N.on) )
 print "aiff files ready for the interval playlist: ${#aiffs} (${(j:, :)aiffs})"
 # endregion: render-all

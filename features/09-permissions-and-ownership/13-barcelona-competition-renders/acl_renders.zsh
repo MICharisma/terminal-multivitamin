@@ -4,7 +4,7 @@
 #
 # Teaches:
 #   - `chmod +a "everyone deny delete"` adds an access control entry (ACE) that stops even the owner
-#   - `ls -le` lists the ACEs under the file; plain `ls -l` only shows a `+` after the mode
+#   - `ls -le` lists the ACEs under the file; an extended attribute can hide the + in a plain listing
 #   - `file_inherit,directory_inherit` on a folder copies an ACE onto every new file, marked `inherited`
 #   - `chmod -a` removes one entry, `chmod -N` removes them all
 #   - deny-delete entries also stop `rm -rf`, so the cleanup trap runs `chmod -R -N` first
@@ -24,13 +24,13 @@ print "Parc del Camí Comtal, vista aèria, v7" > concurs-sagrera/renders/vista-
 print "Plaça de l'estació, capvespre, v4"    > concurs-sagrera/renders/placa-capvespre_v4.png
 
 aces() { ls -led -- $1 | tail -n +2 | sed 's/^ */    /' }
-mode_column() { ls -ld -- $1 | cut -c1-11 | tr -d ' ' }
+mode_column() { ls -ld -- $1 | cut -c1-10 }
 
 # region: deny-delete
 # focus: chmod +a "everyone deny delete" $render
 render=concurs-sagrera/renders/vista-aeria_v7.png
 chmod +a "everyone deny delete" $render
-print "== ls -l only shows a + : $(mode_column $render)"
+print "== permission bits before the ACL listing: $(mode_column $render)"
 print "== ls -le shows the entry:"
 aces $render
 # endregion: deny-delete

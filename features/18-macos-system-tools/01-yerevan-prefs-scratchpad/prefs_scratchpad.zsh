@@ -14,7 +14,7 @@ if [[ $OSTYPE != darwin* ]]; then
 fi
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/yerevan-workshop.XXXXXX")
-domain=com.micharisma.multivitamin.yerevan-workshop
+domain=com.micharisma.multivitamin.yerevan-workshop.$(uuidgen)
 trap 'defaults delete "$domain" 2>/dev/null || true; rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 mkdir -p "$HOME/Library/Preferences"
@@ -23,7 +23,7 @@ mkdir -p "$HOME/Library/Preferences"
 # focus: defaults write
 defaults write $domain cohort -string "cascade-2026"
 defaults write $domain seats -int 18
-print "wrote domain: $domain"
+print "wrote domain: ${domain%.*}"
 # endregion: write-pref
 
 # region: read-pref
@@ -35,9 +35,10 @@ print "seats: $(defaults read $domain seats)"
 # region: delete-pref
 # focus: defaults delete
 defaults delete $domain
-if defaults read $domain >/dev/null 2>&1; then
-  print "domain still present: yes"
+# A deleted domain can still read as an empty dictionary. Check our keys.
+if defaults read "$domain" cohort >/dev/null 2>&1 || defaults read "$domain" seats >/dev/null 2>&1; then
+  print "workshop keys still present: yes"
 else
-  print "domain still present: no"
+  print "workshop keys still present: no"
 fi
 # endregion: delete-pref

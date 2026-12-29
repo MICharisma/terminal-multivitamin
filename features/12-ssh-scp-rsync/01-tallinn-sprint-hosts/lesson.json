@@ -60,7 +60,7 @@
       "regions": [
         {
           "name": "resolve-us",
-          "role": "result"
+          "role": "primary"
         }
       ]
     }

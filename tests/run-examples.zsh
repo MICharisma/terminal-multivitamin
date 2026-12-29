@@ -68,7 +68,8 @@ for example in $root/features/*/*(/); do
     (( skipped++ )); continue
   fi
 
-  sandbox=$(mktemp -d "${TMPDIR:-/tmp}/multivitamin-run.XXXXXX")
+  local_tmp=${TMPDIR:-/tmp}
+  sandbox=$(mktemp -d "${local_tmp%/}/multivitamin-run.XXXXXX")
   mkdir -p $sandbox/{home,tmp,cwd}
   before=$(snapshot $example)
 
@@ -79,7 +80,7 @@ for example in $root/features/*/*(/); do
   ( cd $sandbox/cwd && umask 022 &&
     exec env -i HOME=$sandbox/home TMPDIR=$sandbox/tmp PATH=$PATH LC_ALL=C TERM=dumb \
       perl -MPOSIX -e 'POSIX::setsid() != -1 or die "setsid: $!\n";
-                       alarm shift; exec @ARGV or die "exec: $!\n"' $time_limit $script
+                       alarm shift; exec { $ARGV[0] } @ARGV or die "exec: $!\n"' $time_limit $script
   ) < /dev/null > $sandbox/stdout 2> $sandbox/stderr &
   session=$!
   wait $session
@@ -103,12 +104,16 @@ for example in $root/features/*/*(/); do
   [[ -z $(ls -A $sandbox/cwd) ]] || problems+=( "wrote into the working directory: $(ls -A $sandbox/cwd)" )
   [[ $before == "$(snapshot $example)" ]] || problems+=( "changed files in its own example folder" )
 
-  if (( update )) && (( exit_status == 0 )); then
-    cp $sandbox/stdout $example/expected.txt
+  expected=$example/expected.txt
+  if (( on_macos )) && [[ -f $example/expected.macos.txt ]]; then
+    expected=$example/expected.macos.txt
   fi
-  if [[ ! -f $example/expected.txt ]]; then
+  if (( update )) && (( exit_status == 0 )); then
+    cp $sandbox/stdout $expected
+  fi
+  if [[ ! -f $expected ]]; then
     problems+=( "no expected.txt (run with --update to create it)" )
-  elif ! diff -u $example/expected.txt $sandbox/stdout > $sandbox/diff; then
+  elif ! diff -u $expected $sandbox/stdout > $sandbox/diff; then
     problems+=( "output differs from expected.txt" )
   fi
 

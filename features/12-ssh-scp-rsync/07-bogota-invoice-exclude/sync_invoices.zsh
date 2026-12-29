@@ -31,7 +31,7 @@ rsync -a "${excludes[@]}" --exclude 'escritorio-remoto/' ./ escritorio-remoto/
 # endregion: sync-clean
 
 # region: remote-desk
-# focus: ls -1R escritorio-remoto
+# focus: ls -1R escritorio-remoto | sed '1{/^escritorio-remoto:$/d;}'
 print "== escritorio-remoto:"
-ls -1R escritorio-remoto
+ls -1R escritorio-remoto | sed '1{/^escritorio-remoto:$/d;}'
 # endregion: remote-desk

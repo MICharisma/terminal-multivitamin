@@ -1,6 +1,5 @@
 == excludes: --exclude *.tmp --exclude borradores/
 == escritorio-remoto:
-escritorio-remoto:
 facturas
 
 escritorio-remoto/facturas:

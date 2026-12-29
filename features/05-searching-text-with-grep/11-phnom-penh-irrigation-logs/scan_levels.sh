@@ -46,9 +46,9 @@ fi
 # focus: (?<=gate )\d+
 echo "== gate openings as bare percentages:"
 if (( have_p )); then
-  grep -Po '(?<=gate )\d+' levels.log | tr '\n' ' '; echo
+  grep -Po '(?<=gate )\d+' levels.log | paste -sd ' ' -
 else
-  grep -Eo 'gate [0-9]+' levels.log | grep -Eo '[0-9]+' | tr '\n' ' '; echo
+  grep -Eo 'gate [0-9]+' levels.log | grep -Eo '[0-9]+' | paste -sd ' ' -
 fi
 # endregion: lookbehind
 

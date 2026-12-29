@@ -18,7 +18,7 @@
       "regions": [
         {
           "name": "list-saved",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "remote-name",

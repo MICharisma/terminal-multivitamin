@@ -14,7 +14,7 @@ if [[ $OSTYPE != darwin* ]]; then
 fi
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/ushuaia-station.XXXXXX")
-domain=com.micharisma.multivitamin.ushuaia-night
+domain=com.micharisma.multivitamin.ushuaia-night.$(uuidgen)
 trap 'defaults delete "$domain" 2>/dev/null || true; rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 mkdir -p "$HOME/Library/Preferences" samples

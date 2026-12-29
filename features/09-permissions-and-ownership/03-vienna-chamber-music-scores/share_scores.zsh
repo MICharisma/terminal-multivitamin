@@ -15,7 +15,7 @@ if (( EUID == 0 )); then
 fi
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/mdw-kammermusik.XXXXXX")
-trap 'chmod -R u+w -- "$workdir" 2>/dev/null; rm -rf -- "$workdir"' EXIT
+trap 'chmod -R u+w "$workdir" 2>/dev/null; rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 
 zmodload -F zsh/stat b:zstat

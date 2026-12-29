@@ -23,7 +23,7 @@ ls -1 mirror
 # region: delete-stale
 # focus: rsync --delete
 rsync --delete -av current/ mirror/ | awk '
-  /^sent / { next }
+  /^(sent |sending |Transfer starting:)/ { next }
   /^total size/ { next }
   NF { print }
 ' | while IFS= read -r line; do

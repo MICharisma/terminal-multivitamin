@@ -22,7 +22,7 @@ ssh-keygen -t ed25519 -f keys/deploy-prod -N '' -C deploy@leith-fintech.scot -q
 # region: start-agent
 # focus: ssh-agent
 agent_out=$(
-  eval "$(ssh-agent -s)" >/dev/null
+  eval "$(ssh-agent -s -a ./desk.sock)" >/dev/null
   print -r -- $SSH_AGENT_PID
   print -r -- $SSH_AUTH_SOCK
 )

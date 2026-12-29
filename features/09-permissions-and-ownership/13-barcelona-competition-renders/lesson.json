@@ -18,7 +18,7 @@
       "regions": [
         {
           "name": "deny-delete",
-          "role": "result"
+          "role": "primary"
         }
       ]
     },

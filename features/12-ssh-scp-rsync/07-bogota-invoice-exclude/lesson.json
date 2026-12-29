@@ -32,7 +32,7 @@
       "regions": [
         {
           "name": "remote-desk",
-          "role": "result"
+          "role": "primary"
         },
         {
           "name": "sync-clean",

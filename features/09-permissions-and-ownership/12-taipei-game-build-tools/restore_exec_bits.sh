@@ -38,8 +38,8 @@ done < <(find night-market-runner -type f -print0)
 # endregion: find-scripts
 
 # region: restore-bits
-# focus: chmod a+x -- "${scripts[@]}"
-chmod a+x -- "${scripts[@]}"
+# focus: chmod a+x "${scripts[@]}"
+chmod a+x "${scripts[@]}"
 echo "== restored the x bit on ${#scripts[@]} scripts:"
 for script in "${scripts[@]}"; do
   echo "  $(ls -l -- "$script" | cut -c1-10) ${script#night-market-runner/}"

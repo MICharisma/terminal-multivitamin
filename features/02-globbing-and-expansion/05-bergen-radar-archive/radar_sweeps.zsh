@@ -24,7 +24,11 @@ typeset -A sweep_kib=(
   hurum_2026-11-20T0730.h5 32
 )
 for sweep kib in ${(kv)sweep_kib}; do
-  head -c $(( kib * 1024 )) /dev/zero > $sweep
+  if (( kib )); then
+    head -c $(( kib * 1024 )) /dev/zero > $sweep
+  else
+    : > $sweep
+  fi
 done
 mkdir quicklooks
 

@@ -39,7 +39,7 @@ sleep 0.1
 print "== night shift, our own columns:"
 ps -o state=,command= -p ${(j:,:)workers} | sort -k2 |
   while read -r state command; do
-    print "  state=$state cmd=${command##*/}"
+    print "  state=$state[1] cmd=${command##*/}"
   done
 # endregion: columns
 
@@ -48,7 +48,7 @@ ps -o state=,command= -p ${(j:,:)workers} | sort -k2 |
 print "== just tram 15:"
 ps -o state=,command= -p $workers[1] |
   while read -r state command; do
-    print "  state=$state cmd=${command##*/}"
+    print "  state=$state[1] cmd=${command##*/}"
   done
 # endregion: one-process
 
@@ -59,7 +59,7 @@ sleep 0.1
 print "== after STOP on tram 22:"
 ps -o state=,command= -p ${(j:,:)workers} | sort -k2 |
   while read -r state command; do
-    print "  state=$state cmd=${command##*/}"
+    print "  state=$state[1] cmd=${command##*/}"
   done
 kill -CONT $workers[2]
 # endregion: stop-state

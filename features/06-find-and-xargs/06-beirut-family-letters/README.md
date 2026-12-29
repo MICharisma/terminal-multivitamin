@@ -2,6 +2,9 @@
 
 Three cousins in Beirut scanned the letters in their grandmother's box from Achrafieh, one decade folder each. Their phones and scanners saved `.JPEG`, `.jpeg`, `.JPG` and `.jpg`, and two cousins scanned the same letter from Salim in Paris. One `find -exec sh -c` renames the whole batch without overwriting either Salim scan, and `-execdir` writes a caption beside every scan.
 
+On a case-insensitive volume, a scan ending in `.JPG` already answers to
+`.jpg`. Test `-ef` to tell that case from the two distinct Paris scans.
+
 **What it teaches**
 
 - `-exec sh -c '...' sh {} +` hands a batch of names to a small shell script, which loops over them with `for scan do`
