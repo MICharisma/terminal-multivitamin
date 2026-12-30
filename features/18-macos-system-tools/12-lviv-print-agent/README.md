@@ -4,14 +4,16 @@ A print shop in Lviv drafts a LaunchAgent that would spool a nightly RIP queue. 
 
 **What it teaches**
 
-- `plutil -lint` checks the spool agent plist
-- `launchctl print` is shown as a `would:` against `gui/$UID/label`
-- no bootstrap means no leftover agent on the shop Mac
+- `plutil -create` and `-insert` build the property list one value at a time
+- `plutil -extract` reads back the label and `-lint` checks the completed file
+- The script prints the proposed `launchctl print` target without loading an agent
 
 **Lesson steps**
 
-1. Lint the spool agent plist (`plutil -lint`)
-2. Show the launchctl print target (`launchctl print`)
+1. Create a property list with the print shop’s service label (`plutil -create`)
+2. Check the completed property list before inspecting the service (`plutil -lint`)
+3. Build the argument array and confirm the label round-trips (`plutil -insert`)
+4. Preview the service target without loading an agent (`launchctl print`)
 
 **Files**
 
@@ -30,4 +32,4 @@ features/18-macos-system-tools/12-lviv-print-agent/spool_agent.zsh
 tests/run-examples.zsh 12-lviv-print-agent
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

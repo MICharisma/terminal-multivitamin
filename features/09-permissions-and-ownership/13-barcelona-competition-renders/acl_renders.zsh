@@ -23,17 +23,23 @@ mkdir -p concurs-sagrera/renders
 print "Parc del Camí Comtal, vista aèria, v7" > concurs-sagrera/renders/vista-aeria_v7.png
 print "Plaça de l'estació, capvespre, v4"    > concurs-sagrera/renders/placa-capvespre_v4.png
 
+# region: list-aces
+# focus: ls -led
 aces() { ls -led -- $1 | tail -n +2 | sed 's/^ */    /' }
+# endregion: list-aces
 mode_column() { ls -ld -- $1 | cut -c1-10 }
 
 # region: deny-delete
-# focus: chmod +a "everyone deny delete" $render
+# focus: chmod +a
 render=concurs-sagrera/renders/vista-aeria_v7.png
 chmod +a "everyone deny delete" $render
+# endregion: deny-delete
+# region: inspect-aces
+# focus: aces $render
 print "== permission bits before the ACL listing: $(mode_column $render)"
 print "== ls -le shows the entry:"
 aces $render
-# endregion: deny-delete
+# endregion: inspect-aces
 
 # region: owner-blocked
 # focus: rm -f -- $render

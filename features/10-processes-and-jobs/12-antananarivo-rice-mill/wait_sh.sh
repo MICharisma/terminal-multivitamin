@@ -61,11 +61,11 @@ echo "  line-b: $(cat results/line-b.count) bags (exit $status_b)"
 echo "  line-c: $(cat results/line-c.count) bags (exit $status_c)"
 # endregion: wait-loop
 
-# region: wait-all
-# focus: wait
 ./bagger.sh 2 results/line-d.count &
 workers="$workers $!"
 echo "line-d started; wait with no arguments..."
+# region: wait-all
+# focus: wait
 wait
 workers=""
 echo "  line-d: $(cat results/line-d.count) bags"

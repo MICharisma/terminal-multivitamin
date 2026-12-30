@@ -3,9 +3,9 @@
 # macOS desktop bridges · 08 · Valletta maritime museum wall-label captures
 #
 # Teaches:
-#   - an array of capture specs drives the shot list
-#   - `screencapture -x -o` would save silently without shutter sound or shadow
-#   - headless mode prints the full command instead of touching the display
+#   - An array keeps each label next to its output path.
+#   - The plan builds a quiet capture command with `-x` and omits window shadows with `-o`.
+#   - Both terminal modes print the plan. Neither mode takes a screenshot.
 set -o errexit -o nounset -o pipefail
 
 if [[ $OSTYPE != darwin* ]]; then
@@ -18,29 +18,32 @@ trap 'rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 
 mkdir -p shots
+# region: capture-plan
+# focus: plan=(
 typeset -a plan
 plan=(
   "gallery-a:shots/gallery-a-label.png"
   "gallery-b:shots/gallery-b-label.png"
 )
+# endregion: capture-plan
 
 headless=0
 [[ $TERM == dumb || ! -t 1 ]] && headless=1
 
-# Always dry on CI: screencapture needs Screen Recording permission.
+# This lesson never captures a screen.
 # region: build-capture
 # focus: screencapture -x -o
 for spec in $plan; do
   label=${spec%%:*}
   dest=${spec#*:}
   cmd=(screencapture -x -o -- $dest)
-  # endregion: build-capture
+# endregion: build-capture
   # region: guard-capture
   # focus: headless
   if (( headless )); then
-    print "would: screencapture -x -o -- $dest  # $label"
+    print -r -- "would: ${(j: :)cmd}  # $label"
   else
-    print "interactive capture skipped in catalog; use: screencapture -x -o -- $dest"
+    print -r -- "interactive capture skipped in catalog, use: ${(j: :)cmd}"
   fi
   print "planned: $label"
   # endregion: guard-capture

@@ -22,22 +22,25 @@ mode_of() { local m; zstat -A m -o +mode -- $1; print ${m[1][-3,-1]} }
 typeset -A purpose=( 022 "public outreach images"  027 "project group only"  077 "embargoed until publication" )
 # endregion: masks-to-try
 
-# region: predict-and-create
-# focus: umask $mask
 printf '%-5s %-16s %-9s %-10s %-10s %s\n' umask "umask -S" predicted file folder purpose
 for mask in ${(ok)purpose}; do
   (
+    # region: predict-and-create
+    # focus: umask $mask
     umask $mask
     mkdir core-$mask
     print "core DSS-2026-$mask, depth 112.4-113.4 m, d18O -33.1" > core-$mask/section.csv
     predicted_file=$(printf %03o $(( 8#666 & ~8#$mask )))
     predicted_dir=$(printf %03o $(( 8#777 & ~8#$mask )))
     [[ $(mode_of core-$mask/section.csv) == $predicted_file && $(mode_of core-$mask) == $predicted_dir ]]
+    # endregion: predict-and-create
+    # region: symbolic-mask
+    # focus: umask -S
     printf '%-5s %-16s %-9s %-10s %-10s %s\n' $mask $(umask -S) $predicted_file/$predicted_dir \
       $(zstat -s +mode -- core-$mask/section.csv) $(zstat -s +mode -- core-$mask) $purpose[$mask]
+    # endregion: symbolic-mask
   )
 done
-# endregion: predict-and-create
 
 # region: scoped
 # focus: umask

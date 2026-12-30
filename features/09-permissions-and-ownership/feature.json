@@ -5,9 +5,10 @@
     "#! line",
     "(( mode & 8#022 ))",
     "(( mode & 8#077 ))",
+    ">>",
     "[[ -O ]]",
-    "[[ -w ]]",
     "[[ -x ]]",
+    "always",
     "chgrp",
     "chmod +a",
     "chmod +x",
@@ -58,7 +59,6 @@
     "umask 027",
     "umask in a subshell",
     "while read -r",
-    "zstat -o +mode",
-    "{ } always { } restore"
+    "zstat -o +mode"
   ]
 }

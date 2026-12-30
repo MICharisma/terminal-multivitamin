@@ -3,12 +3,40 @@
   "source": "hotel_upload.zsh",
   "steps": [
     {
-      "label": "Upload the guest card as a multipart folio field",
+      "label": "Copy the guest card into the front desk’s temporary folder",
+      "api": "cp",
+      "regions": [
+        {
+          "name": "folio",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send the folio as a file alongside the desk field",
       "api": "curl -F",
       "regions": [
         {
           "name": "multipart-upload",
           "role": "primary"
+        },
+        {
+          "name": "folio",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the field name and filename in the hotel’s reply",
+      "api": "while read",
+      "regions": [
+        {
+          "name": "receipt",
+          "role": "primary"
+        },
+        {
+          "name": "multipart-upload",
+          "role": "setup"
         }
       ]
     }

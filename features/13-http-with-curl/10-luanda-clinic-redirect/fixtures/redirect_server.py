@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """302 from /clinic to the Luanda intake sheet."""
 from http.server import BaseHTTPRequestHandler, HTTPServer
-import sys
 
 INTAKE = b"patient=maria-dos-santos ward=intake nurse=nzinga\n"
 
@@ -28,4 +27,6 @@ class ClinicRedirect(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("127.0.0.1", int(sys.argv[1])), ClinicRedirect).serve_forever()
+    with HTTPServer(("127.0.0.1", 0), ClinicRedirect) as server:
+        print(server.server_port, flush=True)
+        server.serve_forever()

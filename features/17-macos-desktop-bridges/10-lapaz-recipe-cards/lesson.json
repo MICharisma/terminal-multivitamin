@@ -3,7 +3,7 @@
   "source": "recipe_card.zsh",
   "steps": [
     {
-      "label": "Feed the salte\u00f1a recipe from a here-document",
+      "label": "Feed the salteña recipe from a here-document",
       "api": "here-document",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "heredoc-recipe",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Fail the export if the HTML loses the family name",
+      "api": "grep -q",
+      "regions": [
+        {
+          "name": "title-check",
+          "role": "primary"
+        },
+        {
+          "name": "stdin-convert",
           "role": "setup"
         }
       ]

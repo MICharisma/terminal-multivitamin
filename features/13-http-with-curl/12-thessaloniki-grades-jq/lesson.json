@@ -3,17 +3,31 @@
   "source": "grades_jq.zsh",
   "steps": [
     {
-      "label": "Print every student name as a raw string",
-      "api": "jq -r",
+      "label": "Take one snapshot of the choir roster for both reports",
+      "api": "curl -o",
       "regions": [
         {
-          "name": "list-names",
+          "name": "roster",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Keep only students with grade 15 or higher",
+      "label": "Read each student’s name without JSON quotes",
+      "api": "jq -r",
+      "regions": [
+        {
+          "name": "list-names",
+          "role": "primary"
+        },
+        {
+          "name": "roster",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Print a name and grade only when the mark reaches fifteen",
       "api": "jq",
       "regions": [
         {
@@ -21,7 +35,7 @@
           "role": "primary"
         },
         {
-          "name": "list-names",
+          "name": "roster",
           "role": "setup"
         }
       ]

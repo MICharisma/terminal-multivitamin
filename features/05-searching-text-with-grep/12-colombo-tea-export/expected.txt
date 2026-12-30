@@ -1,5 +1,5 @@
 == grade BOP as a whole line (not BOPF):
-1 lots
+3 lots
 == orthodox leaf grades for the London buyer:
 lot-88 Nuwara Eliya BOP 1.2t
 lot-90 Dimbula FBOP 1.5t

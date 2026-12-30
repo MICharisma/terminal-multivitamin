@@ -2,7 +2,13 @@
   "feature": "http-with-curl",
   "title": "HTTP with curl",
   "covers": [
+    "$(< file)",
+    "${(f)name}",
+    "${name%%pattern}",
     "--data-urlencode",
+    "--retry-max-time",
+    "array assignment",
+    "cp",
     "curl --json",
     "curl --retry",
     "curl -F",
@@ -14,9 +20,17 @@
     "curl -fsSL",
     "curl -o",
     "curl -sI",
-    "curl -sS",
     "curl -w",
+    "head -n",
     "jq",
-    "jq -r"
+    "jq -n",
+    "jq -r",
+    "ls -1",
+    "read -p",
+    "read -r",
+    "sed",
+    "typeset -A",
+    "typeset -a",
+    "while read"
   ]
 }

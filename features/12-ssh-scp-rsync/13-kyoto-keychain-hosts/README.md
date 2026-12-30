@@ -15,8 +15,9 @@ HostName/User/IdentityFile; the Keychain lines are read from the config (Apple's
 **Lesson steps**
 
 1. Write UseKeychain and AddKeysToAgent for the washi supplier (`UseKeychain`)
-2. Resolve the supplier host and show UseKeychain (`UseKeychain`)
-3. Confirm AddKeysToAgent is enabled on the same host (`AddKeysToAgent`)
+2. Ask the client for the effective host settings without connecting (`ssh -G`)
+3. Read the Keychain preference from the configuration itself (`read -r`)
+4. Check the agent setting alongside the resolved account and identity filename (`AddKeysToAgent`)
 
 **Files**
 

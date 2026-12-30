@@ -27,7 +27,7 @@
       ]
     },
     {
-      "label": "Resolve the EU staging host without connecting",
+      "label": "Read the effective EU settings without opening a connection",
       "api": "ssh -G",
       "regions": [
         {
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "label": "Confirm the US alias picks the matching IdentityFile",
+      "label": "Compare the US identity filename with the EU selection",
       "api": "IdentityFile",
       "regions": [
         {
@@ -49,18 +49,22 @@
           "role": "primary"
         },
         {
-          "name": "write-config",
+          "name": "resolve-eu",
           "role": "setup"
         }
       ]
     },
     {
-      "label": "Show the deploy User from the resolved US block",
-      "api": "User",
+      "label": "Run the same check for both staging aliases",
+      "api": "function",
       "regions": [
         {
-          "name": "resolve-us",
+          "name": "user-us",
           "role": "primary"
+        },
+        {
+          "name": "resolve-us",
+          "role": "setup"
         }
       ]
     }

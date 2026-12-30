@@ -3,7 +3,7 @@
   "source": "telemetry_dumps.zsh",
   "steps": [
     {
-      "label": "Detect -printf once and define one listing function",
+      "label": "Probe for GNU find and request one record per dump",
       "api": "find -printf",
       "regions": [
         {
@@ -13,12 +13,16 @@
       ]
     },
     {
-      "label": "Fall back to stat -f on BSD find",
+      "label": "Run BSD stat in batches when find lacks -printf",
       "api": "find -exec stat -f {} +",
       "regions": [
         {
-          "name": "detect-printf",
+          "name": "bsd-stat",
           "role": "primary"
+        },
+        {
+          "name": "detect-printf",
+          "role": "setup"
         }
       ]
     },
@@ -32,6 +36,10 @@
         },
         {
           "name": "detect-printf",
+          "role": "setup"
+        },
+        {
+          "name": "bsd-stat",
           "role": "setup"
         }
       ]

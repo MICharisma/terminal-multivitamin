@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "scp the Douro barco photo into the inbox over local sshd",
+      "label": "Copy the Douro boat photo into the inbox over the local connection",
       "api": "scp",
       "regions": [
         {
@@ -27,11 +27,11 @@
       ]
     },
     {
-      "label": "Record the host key with StrictHostKeyChecking accept-new",
+      "label": "Record a new host only for this disposable album transfer",
       "api": "StrictHostKeyChecking",
       "regions": [
         {
-          "name": "known-hosts",
+          "name": "host-options",
           "role": "primary"
         },
         {
@@ -41,12 +41,16 @@
       ]
     },
     {
-      "label": "Keep the known_hosts file inside the workdir",
+      "label": "Check the isolated host file contains a record",
       "api": "UserKnownHostsFile",
       "regions": [
         {
           "name": "known-hosts",
           "role": "primary"
+        },
+        {
+          "name": "host-options",
+          "role": "setup"
         }
       ]
     },

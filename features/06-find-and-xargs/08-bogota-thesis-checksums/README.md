@@ -13,8 +13,8 @@ A university library in Bogotá deposits this year's graduate theses from engine
 **Lesson steps**
 
 1. See how xargs -n 4 splits ten theses into batches (`xargs -n`)
-2. Checksum in parallel and sort the manifest (`xargs -P`)
-3. Record a portable CRC for each thesis (`cksum`)
+2. Run three checksum workers and sort by thesis path (`xargs -P`)
+3. Recompute one checksum and look it up in the saved manifest (`cksum`)
 4. Skip the command on empty input with -r where xargs accepts it (`xargs -r`)
 5. Find the thesis that changed since the deposit (`diff`)
 

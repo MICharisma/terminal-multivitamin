@@ -2,10 +2,9 @@
 homebrew/core
 homebrew/cask
 == taps declared in the lab Brewfile:
-homebrew/cask-fonts
+homebrew/cask
 dart-lang/dart
 == unique taps after imaging:
 homebrew/core
 homebrew/cask
-homebrew/cask-fonts
 dart-lang/dart

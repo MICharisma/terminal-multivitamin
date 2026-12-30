@@ -11,8 +11,9 @@ readings, and labs landed in the right folders.
 
 **Lesson steps**
 
-1. Extract the course pack into the unpacked folder (`tar -xzf`)
-2. List the syllabus, readings, and labs that landed (`tar -xzf`)
+1. Build the handout without including the staging folder (`tar -C`)
+2. Extract the course pack into the unpacked folder (`tar -xzf`)
+3. List every extracted file, including nested labs (`**/*(.)`)
 
 **Files**
 

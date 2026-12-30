@@ -3,12 +3,26 @@
   "source": "wait_sailings.zsh",
   "steps": [
     {
-      "label": "Start the checks in launch order",
-      "api": "&",
+      "label": "Write a berth result and return the check’s exit code",
+      "api": "exit",
+      "regions": [
+        {
+          "name": "result-file",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Launch Waiheke first and save each sailing’s process ID by name",
+      "api": "$!",
       "regions": [
         {
           "name": "launch-order",
           "role": "primary"
+        },
+        {
+          "name": "result-file",
+          "role": "setup"
         }
       ]
     },
@@ -28,11 +42,15 @@
     },
     {
       "label": "Refuse wait on a pid that is not a child",
-      "api": "wait",
+      "api": "wait 1",
       "regions": [
         {
           "name": "not-a-child",
           "role": "primary"
+        },
+        {
+          "name": "wait-timetable",
+          "role": "setup"
         }
       ]
     }

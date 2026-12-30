@@ -10,8 +10,9 @@ A mokuhanga restoration lab in Kyoto keeps one Brewfile for the scanner Mac. Bef
 
 **Lesson steps**
 
-1. Route each Brewfile line by brew, cask, or tap (`case`)
-2. Show the packing lists for the scanner Mac (`Brewfile`)
+1. Separate the keyword from the quoted name in each simple declaration (`${line%% *}`)
+2. Route each Brewfile line by brew, cask, or tap (`case`)
+3. Check the scanner, colour desk and tap lists side by side (`Brewfile`)
 
 **Files**
 

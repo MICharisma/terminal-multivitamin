@@ -25,6 +25,24 @@
           "role": "setup"
         }
       ]
+    },
+    {
+      "label": "Check the proof’s actual format before sending it to print",
+      "api": "[[ ... ]]",
+      "regions": [
+        {
+          "name": "verify-format",
+          "role": "primary"
+        },
+        {
+          "name": "before-format",
+          "role": "setup"
+        },
+        {
+          "name": "convert-jpeg",
+          "role": "setup"
+        }
+      ]
     }
   ]
 }

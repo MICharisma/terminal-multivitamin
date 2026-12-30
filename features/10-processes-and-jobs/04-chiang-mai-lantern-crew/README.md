@@ -1,12 +1,12 @@
 # Processes and jobs · 04 · Chiang Mai temple school, signalling the lantern crew
 
-Before Loy Krathong, a temple school in Chiang Mai posts students at the gate, the river, and the roof with lanterns. Each post is a process renamed with `exec -a lantern-crew:…`, so `pgrep -f` and `pkill -f` can signal one post or the whole crew without matching every other `sleep` on the machine.
+Before Loy Krathong, a temple school in Chiang Mai posts students at the gate, the river, and the roof with lanterns. Each post is a process renamed with `exec -a lantern-crew:…`, and `-P $$` limits both the search and the signal to this script’s own children. Two classes can rehearse at once.
 
 **What it teaches**
 
 - `pgrep -f pattern` finds process ids by matching the full command line
 - `pgrep -P $ppid` finds children of one parent; combine with `-f` for a shortlist
-- `pkill -TERM -f pattern` sends a signal by the same match; it returns 1 when nobody matched
+- `pkill -TERM -P $$ -f pattern` sends a signal by the same match; it returns 1 when nobody matched
 - prefer matching a unique marker in the command (`lantern-crew:gate`) over a bare `sleep`
 
 **Lesson steps**

@@ -50,11 +50,11 @@ done
 workers=()
 # endregion: wait-each
 
-# region: wait-all
-# focus: wait
 count_lodge tawny-10 &
 workers+=( $! )
 print "tawny-10 recount started; wait with no arguments..."
+# region: wait-all
+# focus: wait
 wait
 print "  tawny-10: $(< results/tawny-10.count) bottles"
 workers=()

@@ -25,17 +25,20 @@ ln -s padala-tracking.txt kahon/tracking
 cd kahon
 
 # region: kinds-table
-# focus: ${~kinds[$kind]}
+# focus: '*(/)'
 typeset -A kinds=(
   folders        '*(/)'
   files          '*(.)'
   symlinks       '*(@)'
   folders-or-links-to-them '*(-/)'
 )
+# endregion: kinds-table
+# region: expand-kind
+# focus: ${~kinds[$kind]}
 for kind in folders files symlinks folders-or-links-to-them; do
   print -- "${(r:26:)kind}" ${~kinds[$kind]}
 done
-# endregion: kinds-table
+# endregion: expand-kind
 
 # region: empty-folders
 # focus: *(/^F)

@@ -4,9 +4,9 @@ Gion brush school stores practice stroke names (ei, hyo, shin, gyo, so, kai) one
 
 **What it teaches**
 
-- BSD `rs` reshapes one-character-per-line grids into columns for printing
-- `rs 0 4` keeps four columns per row and as many rows as needed
-- `rs 0 2` reshapes the same grid into two columns for the narrow practice booklet
+- BSD `rs -e` treats each input line as a single cell.
+- In `rs -e 0 4`, zero asks for enough rows to hold every stroke in four columns.
+- The narrow booklet uses two columns, so the same twelve strokes fill six rows.
 
 **Lesson steps**
 

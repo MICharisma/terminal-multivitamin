@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Extract the zip with ditto and list the scores",
+      "label": "Restore the repertoire under a fresh folder",
       "api": "ditto -x -k",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "ditto-zip",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare each restored score byte for byte with its original",
+      "api": "cmp",
+      "regions": [
+        {
+          "name": "compare-scores",
+          "role": "primary"
+        },
+        {
+          "name": "ditto-extract",
           "role": "setup"
         }
       ]

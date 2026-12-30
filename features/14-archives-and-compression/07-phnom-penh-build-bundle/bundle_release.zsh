@@ -22,15 +22,21 @@ tar -czf greet-kh.tgz --exclude=node_modules -C app .
 print "== packed greet-kh.tgz without node_modules"
 # endregion: pack-excluding
 
-# region: prove-exclusion
+# region: list-release
 # focus: tar -tf greet-kh.tgz
+tar -tf greet-kh.tgz > manifest.txt
 print "== archive members:"
-# Drop directory-only entries and leading ./ so BSD/GNU listings match.
-tar -tf greet-kh.tgz | sed 's|^\./||' | grep -v '/$' | grep -v '^$' | sort
+sed 's|^\./||' manifest.txt | grep -v '/$' | grep -v '^$' | sort
+# endregion: list-release
+
+# region: prove-exclusion
+# focus: (^|/)node_modules(/|$)
 print "== node_modules mentioned?"
-if tar -tf greet-kh.tgz | grep -q node_modules; then
-  print "  yes (unexpected)"
+if grep -Eq '(^|/)node_modules(/|$)' manifest.txt; then
+  print -u2 "  yes, stop the release"
+  exit 1
 else
+  (( $? == 1 )) || exit 2
   print "  no"
 fi
 # endregion: prove-exclusion

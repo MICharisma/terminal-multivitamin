@@ -4,14 +4,15 @@ Nakasero Primary's office in Kampala assembles the Friday bulletin title from cl
 
 **What it teaches**
 
-- `emulate -L zsh` plus `setopt local_options` keeps the helper's options local
-- `osascript -e` runs a one-liner that joins class names with commas
-- the function returns AppleScript's result into a shell variable
+- `emulate -L zsh` scopes the helper’s shell options.
+- `osascript -e` joins the class names passed in argv.
+- Each quoted name stays one item in the roster.
 
 **Lesson steps**
 
 1. Localize options inside the bulletin helper (`emulate -L zsh`)
 2. Join class names with osascript -e (`osascript -e`)
+3. Derive the title and class count from the same roster (`$#array`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/17-macos-desktop-bridges/05-kampala-school-bulletin/bulletin_title.zsh
 tests/run-examples.zsh 05-kampala-school-bulletin
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

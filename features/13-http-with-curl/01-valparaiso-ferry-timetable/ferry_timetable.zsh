@@ -7,25 +7,32 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/valparaiso-ferry.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
 mkdir -p www
 cp "${0:A:h}/fixtures/saturday.txt" www/saturday.txt
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$workdir/www" &
+# region: read-port
+# focus: read -p
+coproc python3 "${0:A:h:h}/serve_static.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
+# endregion: read-port
 
 # region: save-timetable
-# focus: curl -sS -o
-curl -sS -o ferry-saturday.txt "$base/saturday.txt"
+# focus: -o ferry-saturday.txt
+curl -q -fsS -o ferry-saturday.txt "$base/saturday.txt"
 print "== saved"
 print "  ferry-saturday.txt"
 # endregion: save-timetable

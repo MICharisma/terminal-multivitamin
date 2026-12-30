@@ -3,9 +3,9 @@
 # macOS system tools · 12 · Lviv print shop launch agent dry-run
 #
 # Teaches:
-#   - `plutil -lint` checks the spool agent plist
-#   - `launchctl print` is shown as a `would:` against `gui/$UID/label`
-#   - no bootstrap means no leftover agent on the shop Mac
+#   - `plutil -create` and `-insert` build the property list one value at a time
+#   - `plutil -extract` reads back the label and `-lint` checks the completed file
+#   - The script prints the proposed `launchctl print` target without loading an agent
 set -o errexit -o nounset -o pipefail
 
 if [[ $OSTYPE != darwin* ]]; then
@@ -17,25 +17,24 @@ workdir=$(mktemp -d "${TMPDIR:-/tmp}/lviv-print.XXXXXX")
 trap 'rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 
+# region: draft-spool
+# focus: plutil -create xml1
 label=com.micharisma.multivitamin.lviv-spool
-cat > ${label}.plist <<'PLIST'
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-  <key>Label</key>
-  <string>com.micharisma.multivitamin.lviv-spool</string>
-  <key>ProgramArguments</key>
-  <array>
-    <string>/usr/bin/true</string>
-  </array>
-</dict>
-</plist>
-PLIST
+plist="$label.plist"
+plutil -create xml1 "$plist"
+plutil -insert Label -string "$label" "$plist"
+# endregion: draft-spool
+
+# region: spool-args
+# focus: ProgramArguments.0
+plutil -insert ProgramArguments -xml "<array/>" "$plist"
+plutil -insert ProgramArguments.0 -string /usr/bin/true "$plist"
+[[ $(plutil -extract Label raw "$plist") == "$label" ]]
+# endregion: spool-args
 
 # region: lint-spool
 # focus: plutil -lint
-plutil -lint ${label}.plist >/dev/null
+plutil -lint "$plist" >/dev/null
 print "lint: ok"
 # endregion: lint-spool
 

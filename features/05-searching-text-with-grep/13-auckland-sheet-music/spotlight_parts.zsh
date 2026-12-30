@@ -31,7 +31,7 @@ grep -rl Beethoven parts | sort
 # endregion: grep-immediate
 
 # region: mdfind-name
-# focus: mdfind -onlyin
+# focus: mdfind -onlyin $PWD
 print "== Spotlight name query (may be empty until the index catches up):"
 print "  mdfind -onlyin . 'kMDItemDisplayName == \"*finlandia*\"c'"
 mdfind -onlyin $PWD 'kMDItemDisplayName == "*finlandia*"c' >/dev/null

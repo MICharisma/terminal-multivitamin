@@ -2,10 +2,9 @@
 # Processes and jobs · 03 · Prague tram depot, reading the night shift's process list
 #
 # Teaches:
-#   - `ps -o pid,ppid,state,command` picks the columns; keep `LC_ALL=C` for a stable header
-#   - `ps -p $pid` asks about one process; `ps -p $pid,$pid` about several
-#   - state letters: `S` sleeping, `T` stopped (and `R` running, `Z` zombie)
-#   - filter with a pid list, never with `ps aux | grep`: that race-matches itself
+#   - `exec -a` names each tram process for the duration of this exercise
+#   - `ps -o` selects columns and `ps -p` restricts the report to one or more known PIDs
+#   - `S` identifies a sleeping job and `T` a stopped one. Wait for the requested state before printing the row.
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/dpp-vozovna.XXXXXX")
@@ -22,55 +21,57 @@ cleanup() {
 trap cleanup EXIT
 cd -- "$workdir"
 
+# region: start-trams
+# focus: exec -a "$tram"
 for tram in tram-15-androva tram-22-palmovka; do
-  print -r -- '#!/usr/bin/env zsh
-trap "exit 0" TERM
-while true; do sleep 0.1; done' > $tram
-  chmod +x $tram
+  (exec -a "$tram" sleep 30) &
+  workers+=( $! )
 done
+# endregion: start-trams
+
+# region: observe-state
+# focus: ps -o state=
+wait_for_state() {
+  local pid=$1 target=$2
+  repeat 100; do
+    [[ $(ps -o state= -p "$pid") == $target* ]] && return 0
+    sleep 0.02
+  done
+  print -u2 "tram $pid did not reach state $target"
+  return 1
+}
+for pid in $workers; do wait_for_state "$pid" S; done
+# endregion: observe-state
 
 # region: columns
-# focus: ps -o state=,command= -p ${(j:,:)workers}
-./tram-15-androva &
-workers+=( $! )
-./tram-22-palmovka &
-workers+=( $! )
-sleep 0.1
+# focus: ps -o state=,command=
+show_trams() {
+  ps -o state=,command= -p "$1" |
+    awk '{printf "  state=%s cmd=%s\n", substr($1, 1, 1), $2}' |
+    sort -k2,2
+}
 print "== night shift, our own columns:"
-ps -o state=,command= -p ${(j:,:)workers} | sort -k2 |
-  while read -r state command; do
-    print "  state=$state[1] cmd=${command##*/}"
-  done
+show_trams ${(j:,:)workers}
 # endregion: columns
 
 # region: one-process
-# focus: ps -o state=,command= -p $workers[1]
+# focus: show_trams $workers[1]
 print "== just tram 15:"
-ps -o state=,command= -p $workers[1] |
-  while read -r state command; do
-    print "  state=$state[1] cmd=${command##*/}"
-  done
+show_trams $workers[1]
 # endregion: one-process
 
 # region: stop-state
 # focus: kill -STOP $workers[2]
 kill -STOP $workers[2]
-sleep 0.1
+wait_for_state $workers[2] T
 print "== after STOP on tram 22:"
-ps -o state=,command= -p ${(j:,:)workers} | sort -k2 |
-  while read -r state command; do
-    print "  state=$state[1] cmd=${command##*/}"
-  done
+show_trams ${(j:,:)workers}
 kill -CONT $workers[2]
 # endregion: stop-state
 
 # region: no-grep-self
 # focus: ps -o pid= -p ${(j:,:)workers}
 print "== matching by pid list, not by grep:"
-count=$(ps -o pid= -p ${(j:,:)workers} | grep -c '[0-9]')
+count=$(ps -o pid= -p ${(j:,:)workers} | awk 'END {print NR}')
 print "  tracked $count of our own trams"
 # endregion: no-grep-self
-
-for pid in $workers; kill -TERM $pid 2>/dev/null || true
-wait 2>/dev/null || true
-workers=()

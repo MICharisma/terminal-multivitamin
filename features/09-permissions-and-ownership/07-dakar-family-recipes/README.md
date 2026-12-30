@@ -13,10 +13,10 @@ The Ndiaye family in Dakar keeps Mame Aminata's thieboudienne recipe on the fami
 **Lesson steps**
 
 1. Make the recipe read-only for everyone (`chmod a-w`)
-2. Appending to it is refused (`[[ -w ]]`)
+2. Try to append a line to the read-only recipe (`>>`)
 3. Replacing it with mv works and resets the mode (`mv`)
 4. Deleting it works too (`rm`)
-5. Restore the original after every attempt (`{ } always { } restore`)
+5. Restore the same recipe after each attempt (`always`)
 6. Lock the folder to protect the file for real (`chmod a-w`)
 
 **Files**

@@ -43,10 +43,10 @@ for action in $actions; do
     (open-card)
       # region: open-card
       # focus: open night-report.html
-      if (( headless )); then
-        print "would: open night-report.html"
-      else
+      if (( ! headless )); then
         open night-report.html
+      else
+        print "would: open night-report.html"
       fi
       print "action open-card: night-report.html"
       # endregion: open-card

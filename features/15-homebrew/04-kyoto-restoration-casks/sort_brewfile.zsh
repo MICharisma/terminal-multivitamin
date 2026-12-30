@@ -15,20 +15,23 @@ cd -- "$workdir"
 
 mkdir -p packing/{formulae,casks,taps}
 
-# region: case-router
-# focus: case $kind in
+# region: parse-entry
+# focus: ${line%% *}
 while IFS= read -r line || [[ -n $line ]]; do
   [[ -z $line || $line == \#* ]] && continue
   kind=${line%% *}
   rest=${line#* }
   name=${rest//\"/}
+# endregion: parse-entry
+  # region: case-router
+  # focus: case $kind in
   case $kind in
     brew) print "$name" >> packing/formulae/cli.txt ;;
     cask) print "$name" >> packing/casks/gui.txt ;;
     tap)  print "$name" >> packing/taps/sources.txt ;;
   esac
 done < Brewfile
-# endregion: case-router
+  # endregion: case-router
 
 # region: packing-lists
 # focus: packing/formulae/cli.txt

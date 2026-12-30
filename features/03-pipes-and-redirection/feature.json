@@ -56,7 +56,7 @@
     "tee -a",
     "tee a b >/dev/null",
     "tee stage | cmd",
-    "trap ... | pbcopy",
+    "trap EXIT",
     "wc -c <<<",
     "{ ...; } >> file",
     "|",

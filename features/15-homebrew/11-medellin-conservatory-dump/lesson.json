@@ -1,9 +1,9 @@
 {
-  "title": "Medell\u00edn conservatory Brewfile dump",
+  "title": "Medellín conservatory Brewfile dump",
   "source": "dump_brewfile.zsh",
   "steps": [
     {
-      "label": "Dump the live machine's Brewfile into the temp folder",
+      "label": "Write the practice room’s live inventory to a separate file",
       "api": "brew bundle dump",
       "regions": [
         {
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "label": "Diff the dump against the committed Brewfile",
-      "api": "brew bundle dump",
+      "label": "Find the extra formula in the live Brewfile",
+      "api": "diff -u",
       "regions": [
         {
           "name": "diff-committed",
@@ -22,6 +22,20 @@
         },
         {
           "name": "dump-live",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a match, a difference and a failed comparison",
+      "api": "case",
+      "regions": [
+        {
+          "name": "drift-status",
+          "role": "primary"
+        },
+        {
+          "name": "diff-committed",
           "role": "setup"
         }
       ]

@@ -3,18 +3,32 @@
   "source": "family_recipe.zsh",
   "steps": [
     {
-      "label": "Fail loud when the recipe card is still missing",
-      "api": "curl -fsSL",
+      "label": "Place just the laksa card on the kitchen board",
+      "api": "cp",
       "regions": [
         {
-          "name": "fail-missing",
+          "name": "kitchen",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Fetch auntie Mei's laksa card once it is posted",
+      "label": "Distinguish a missing recipe from a failed connection",
       "api": "curl -fsSL",
+      "regions": [
+        {
+          "name": "fail-missing",
+          "role": "primary"
+        },
+        {
+          "name": "kitchen",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stream the available recipe one ingredient at a time",
+      "api": "while read",
       "regions": [
         {
           "name": "fetch-recipe",

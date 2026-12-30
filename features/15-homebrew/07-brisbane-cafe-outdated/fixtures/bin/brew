@@ -1,6 +1,6 @@
 #!/usr/bin/env zsh
 set -o errexit -o nounset -o pipefail
-if [[ $1 == outdated && $2 == --json=v1 ]]; then
+if [[ $1 == outdated && $2 == --json=v2 ]]; then
   cat ${0:A:h:h}/outdated.json
   exit 0
 fi

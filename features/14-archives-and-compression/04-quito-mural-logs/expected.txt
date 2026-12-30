@@ -6,5 +6,4 @@
   2026-11-21: matched ochre pigment for the sun motif
 == still compressed:
 panel-a.log.gz
-panel-b.log
 panel-c.log.gz

@@ -2,7 +2,6 @@
 """Accept multipart folio uploads and echo the filename."""
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import re
-import sys
 
 
 class EchoUpload(BaseHTTPRequestHandler):
@@ -28,4 +27,6 @@ class EchoUpload(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("127.0.0.1", int(sys.argv[1])), EchoUpload).serve_forever()
+    with HTTPServer(("127.0.0.1", 0), EchoUpload) as server:
+        print(server.server_port, flush=True)
+        server.serve_forever()

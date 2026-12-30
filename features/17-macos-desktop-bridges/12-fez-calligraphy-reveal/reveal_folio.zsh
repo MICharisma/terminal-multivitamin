@@ -27,10 +27,10 @@ folio=folios/thuluth-folio-14.txt
 
 # region: reveal-finder
 # focus: open -R
-if (( headless )); then
-  print "would: open -R -- $folio"
-else
+if (( ! headless )); then
   open -R -- $folio
+else
+  print "would: open -R -- $folio"
 fi
 print "revealed: ${folio:t}"
 # endregion: reveal-finder

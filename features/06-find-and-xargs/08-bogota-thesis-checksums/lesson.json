@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Checksum in parallel and sort the manifest",
+      "label": "Run three checksum workers and sort by thesis path",
       "api": "xargs -P",
       "regions": [
         {
@@ -27,12 +27,16 @@
       ]
     },
     {
-      "label": "Record a portable CRC for each thesis",
+      "label": "Recompute one checksum and look it up in the saved manifest",
       "api": "cksum",
       "regions": [
         {
-          "name": "parallel",
+          "name": "check-one",
           "role": "primary"
+        },
+        {
+          "name": "parallel",
+          "role": "setup"
         }
       ]
     },

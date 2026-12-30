@@ -3,17 +3,45 @@
   "source": "list_processes.zsh",
   "steps": [
     {
-      "label": "Pick the columns with ps -o",
-      "api": "ps -o",
+      "label": "Give each tram a name the dispatcher can recognize in ps",
+      "api": "exec -a",
       "regions": [
         {
-          "name": "columns",
+          "name": "start-trams",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Ask about one tram with ps -p",
+      "label": "Wait until each tram is sleeping before taking a reading",
+      "api": "ps -o state=",
+      "regions": [
+        {
+          "name": "observe-state",
+          "role": "primary"
+        },
+        {
+          "name": "start-trams",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the state and command, then sort by tram name",
+      "api": "ps -o",
+      "regions": [
+        {
+          "name": "columns",
+          "role": "primary"
+        },
+        {
+          "name": "observe-state",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Narrow the list to tram 15",
       "api": "ps -p",
       "regions": [
         {
@@ -27,7 +55,7 @@
       ]
     },
     {
-      "label": "Freeze a tram and read state T",
+      "label": "Stop tram 22, observe state T and resume the job",
       "api": "kill -STOP",
       "regions": [
         {
@@ -41,12 +69,16 @@
       ]
     },
     {
-      "label": "Filter by pid list, never by grep",
+      "label": "Count just the processes started for this shift",
       "api": "ps -p",
       "regions": [
         {
           "name": "no-grep-self",
           "role": "primary"
+        },
+        {
+          "name": "start-trams",
+          "role": "setup"
         }
       ]
     }

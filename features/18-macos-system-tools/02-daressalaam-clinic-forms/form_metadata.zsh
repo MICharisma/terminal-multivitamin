@@ -25,12 +25,15 @@ print "patient: Baraka Mwinyi; follow-up" > intake/baraka-mwinyi.txt
 # focus: for form in intake/*.txt
 print "== intake metadata:"
 for form in intake/*.txt; do
-  # endregion: loop-forms
+# endregion: loop-forms
   # region: mdls-names
-  # focus: mdls -name
+  # focus: mdls -name kMDItemFSName
   fsname=$(mdls -name kMDItemFSName -raw -- $form)
-  # size can vary with newline; compare presence only via mdls exit
-  mdls -name kMDItemFSSize -- $form >/dev/null
-  print "${form:t} fsname=$fsname size=present"
   # endregion: mdls-names
+  # region: size-check
+  # focus: [[ $bytes == <-> ]]
+  bytes=$(mdls -raw -name kMDItemFSSize -- "$form")
+  [[ $bytes == <-> ]] || { print -u2 "missing size for ${form:t}"; exit 1; }
+  print "${form:t} fsname=$fsname size=present"
+  # endregion: size-check
 done

@@ -5,9 +5,14 @@ failing loud, sending custom headers and form fields, posting JSON, write-out
 metrics, retries, remote-name downloads, following redirects, multipart uploads,
 and piping responses through `jq`.
 
-Every scenario stands up a local server on `127.0.0.1` (or uses `file://`) inside
-its sandbox. Nothing here reaches the public internet; ephemeral ports never
-appear in the printed output.
+Each script runs a Python 3 server on `127.0.0.1`. The server binds an available
+port, then sends its number to zsh through `coproc` and `read -p`. The static
+examples share [serve_static.py](serve_static.py). The others use a handler
+beside the lesson. Every request bypasses proxies and uses `curl -q` to ignore
+personal curl settings.
+
+Install `jq` for the mural, choir and release examples. Run all thirteen from
+the repository root with `tests/run-examples.zsh 13-http-with-curl`.
 
 Official references: `man curl`, `man jq`.
 

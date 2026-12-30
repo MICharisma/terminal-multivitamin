@@ -47,6 +47,9 @@ else
   print "plutil -lint: failed"
   exit 1
 fi
+# endregion: plutil-lint
+# region: plan-launch
+# focus: launchctl bootstrap
 print "would: launchctl bootstrap gui/\$UID ${label}.plist"
 print "would: launchctl bootout gui/\$UID ${label}.plist"
-# endregion: plutil-lint
+# endregion: plan-launch

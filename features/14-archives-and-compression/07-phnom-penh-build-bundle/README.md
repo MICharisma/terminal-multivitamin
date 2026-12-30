@@ -10,8 +10,9 @@ A startup near the riverside ships a Node app to staging. `tar --exclude` keeps
 
 **Lesson steps**
 
-1. Pack the app while excluding node_modules (`tar --exclude`)
-2. List the archive and confirm node_modules stayed out (`tar -tf`)
+1. Leave node_modules out of the release bundle (`tar --exclude`)
+2. Save the member list once and display only the files (`tar -tf`)
+3. Stop the release if a dependency directory slipped through (`grep -Eq`)
 
 **Files**
 

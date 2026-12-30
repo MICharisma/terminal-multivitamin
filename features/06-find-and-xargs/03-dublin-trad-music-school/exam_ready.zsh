@@ -38,7 +38,7 @@ fi
 # endregion: apostrophe-stops-xargs
 
 # region: null-separated
-# focus: -print0 | xargs -0
+# focus: -print0 | xargs -0 grep
 print "== ready for the exam, names passed with -print0 | xargs -0:"
 find recordings -name '*.txt' -print0 | xargs -0 grep -l 'ready for grade exam' | sort
 # endregion: null-separated

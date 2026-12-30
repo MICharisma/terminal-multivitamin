@@ -12,8 +12,8 @@ A factory in Bao'an, Shenzhen, builds e-bike motor controllers and battery manag
 **Lesson steps**
 
 1. Pick the regex flag for BSD or GNU find (`find -E / -regextype posix-extended`)
-2. Match release images by full path with -regex (`find -regex`)
-3. Prune build and cache copies and skip the last release (`find -prune -o -print`)
+2. Describe a full release path that rules out release candidates (`find -regex`)
+3. Prune build and cache folders before checking the release timestamp (`find -prune -o -print0`)
 4. Write the manifest with xargs -0 cksum (`find -print0 | xargs -0`)
 5. Group the manifest by CRC to spot identical images (`typeset -A`)
 

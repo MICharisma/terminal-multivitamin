@@ -38,10 +38,10 @@ snapshot=( ${(kv)callouts} )
 # focus: say -v
 for voice in ${(ok)snapshot}; do
   line=$snapshot[$voice]
-  if (( headless )); then
-    print "would: say -v $voice -- $line"
-  else
+  if (( ! headless )); then
     say -v $voice -- $line
+  else
+    print "would: say -v $voice -- $line"
   fi
   print "queued: $voice"
 done

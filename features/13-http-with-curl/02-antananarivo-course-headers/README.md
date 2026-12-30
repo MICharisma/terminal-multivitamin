@@ -11,13 +11,15 @@ line; `curl -sI` feeds Content-Type into a `case` router.
 
 **Lesson steps**
 
-1. Probe syllabus and reading-list status lines with HEAD (`curl -I`)
-2. Read Content-Type quietly and route each file (`curl -sI`)
+1. Stage a syllabus and a reading list with different media types (`cp`)
+2. Check both status lines without downloading either book list (`curl -I`)
+3. Use Content-Type to send each file to the right reader (`curl -sI`)
 
 **Files**
 
 | File | Role |
 | --- | --- |
+| [`serve_static.py`](../serve_static.py) | Local server for the copied files |
 | [`course_headers.zsh`](course_headers.zsh) | The runnable script, with `# region:` markers for the lesson steps |
 | [`fixtures/syllabus.json`](fixtures/syllabus.json) | JSON course summary |
 | [`fixtures/reading-list.txt`](fixtures/reading-list.txt) | Plain-text reading list |

@@ -33,6 +33,7 @@ where "from / via cdpath"
 # endregion: set-cdpath
 
 # region: walk-down
+# focus: cd turbine-2/2026-11/vibration
 cd turbine-2/2026-11/vibration
 where "walked down"
 print "  $(< reading.txt)"

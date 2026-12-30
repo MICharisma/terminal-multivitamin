@@ -1,8 +1,7 @@
 # HTTP with curl · 12 · Thessaloniki grade roster with jq
 
 The State Conservatory of Thessaloniki publishes the Byzantine chant roster as
-JSON. A pipeline pulls it with `curl` and shapes it with `jq -r`: first every
-name, then only the students who passed.
+JSON. Download the roster once with `curl` and run two `jq -r` queries against that copy. Compare the whole choir with the students who passed.
 
 **What it teaches**
 
@@ -11,13 +10,15 @@ name, then only the students who passed.
 
 **Lesson steps**
 
-1. Print every student name as a raw string (`jq -r`)
-2. Keep only students with grade 15 or higher (`jq`)
+1. Take one snapshot of the choir roster for both reports (`curl -o`)
+2. Read each student’s name without JSON quotes (`jq -r`)
+3. Print a name and grade only when the mark reaches fifteen (`jq`)
 
 **Files**
 
 | File | Role |
 | --- | --- |
+| [`serve_static.py`](../serve_static.py) | Local server for the copied files |
 | [`grades_jq.zsh`](grades_jq.zsh) | The runnable script, with `# region:` markers for the lesson steps |
 | [`fixtures/roster.json`](fixtures/roster.json) | Sample grade roster |
 | [`lesson.json`](lesson.json) | Lesson steps for multivitamin-web: label, command, and highlighted regions |

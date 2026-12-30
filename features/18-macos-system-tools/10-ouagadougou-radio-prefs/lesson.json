@@ -3,12 +3,40 @@
   "source": "prefs_roundtrip.zsh",
   "steps": [
     {
+      "label": "Save the station name and frequency under a disposable domain",
+      "api": "defaults write",
+      "regions": [
+        {
+          "name": "seed-radio",
+          "role": "primary"
+        }
+      ]
+    },
+    {
       "label": "Export the radio domain to a plist",
       "api": "defaults export",
       "regions": [
         {
           "name": "export-domain",
           "role": "primary"
+        },
+        {
+          "name": "seed-radio",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Clear the temporary domain and check that the station is gone",
+      "api": "defaults delete",
+      "regions": [
+        {
+          "name": "clear-radio",
+          "role": "primary"
+        },
+        {
+          "name": "export-domain",
+          "role": "setup"
         }
       ]
     },
@@ -22,6 +50,10 @@
         },
         {
           "name": "export-domain",
+          "role": "setup"
+        },
+        {
+          "name": "clear-radio",
           "role": "setup"
         }
       ]

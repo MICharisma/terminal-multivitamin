@@ -11,7 +11,8 @@ La Ruche Vélo in Lyon lists spare-part files that may not exist yet. A function
 **Lesson steps**
 
 1. Scope null_glob with emulate -L and local_options (`setopt local_options`)
-2. Show the caller's nomatch is unchanged (`emulate -L zsh`)
+2. Check the caller’s nomatch option after listing spares (`emulate -L zsh`)
+3. Try the empty glob in a subshell so the caller can report the error (`( ... )`)
 
 **Files**
 

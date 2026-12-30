@@ -12,8 +12,10 @@ runs them with `--macos-only`.
 Anything that would pop a GUI, ask for screen-recording or automation permission,
 or play audio is guarded: when `TERM` is `dumb` or stdout is not a tty (as in the
 test runner), the script prints what it would run instead of calling the tool.
-Clipboard, `sips`, `textutil`, and non-GUI `osascript` run for real inside the
-sandbox.
+The test runner uses a private pasteboard unless you pass `--system-clipboard`.
+Running a clipboard example directly replaces the system clipboard.
+`sips`, `textutil` and non-GUI `osascript` run inside the sandbox.
+The capture lesson only prints its plan, even when run interactively.
 
 Official references: `man open`, `man pbcopy`, `man say`, `man screencapture`,
 `man osascript`, `man sips`, `man textutil`.

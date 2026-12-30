@@ -20,9 +20,14 @@ print 'print "2 .zprofile"' > $zdot/.zprofile
 print 'print "3 .zshrc"'    > $zdot/.zshrc
 print 'print "4 .zlogin"'   > $zdot/.zlogin
 # endregion: write-startup
+# region: startup-script
+# focus: zsh -c
+print "== load order for a script:"
+ZDOTDIR=$zdot zsh -c 'print "5 -c body"'
 
+# endregion: startup-script
 # region: login-interactive
-# focus: ZDOTDIR
+# focus: zsh -ilc
 print "== load order for login+interactive:"
 ZDOTDIR=$zdot zsh -ilc 'print "5 -c body"'
 # endregion: login-interactive

@@ -1,4 +1,4 @@
-== cues by frequency for the puppet master:
+== cues by name for the puppet master:
     3 drummer repeat
     2 lion mask cue
     2 narrator enters left

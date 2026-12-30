@@ -3,26 +3,40 @@
   "source": "ferry_timetable.zsh",
   "steps": [
     {
-      "label": "Save the Saturday timetable into ferry-saturday.txt",
-      "api": "curl -o",
+      "label": "Read the port the ferry desk opened on this machine",
+      "api": "read -p",
       "regions": [
         {
-          "name": "save-timetable",
+          "name": "read-port",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Fetch quietly with -sS so only the body lands in the file",
-      "api": "curl -sS",
+      "label": "Save Saturday’s crossings under a local filename",
+      "api": "curl -o",
       "regions": [
         {
           "name": "save-timetable",
           "role": "primary"
         },
         {
+          "name": "read-port",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the header and the first sailing from the saved timetable",
+      "api": "head -n",
+      "regions": [
+        {
           "name": "show-body",
-          "role": "result"
+          "role": "primary"
+        },
+        {
+          "name": "save-timetable",
+          "role": "setup"
         }
       ]
     }

@@ -1,2 +1,2 @@
 == tea lot sheet
-  lot=nuwara-eliya-14 grade=pekoe
+  lot=93 estate=nuwara-eliya grade=OP weight=0.9t

@@ -30,4 +30,4 @@ features/18-macos-system-tools/06-cartagena-disk-check/disk_check.zsh
 tests/run-examples.zsh 06-cartagena-disk-check
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

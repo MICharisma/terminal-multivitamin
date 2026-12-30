@@ -2,7 +2,6 @@
 """Echo urlencoded festival ticket posts for the Dakar box office."""
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import parse_qs
-import sys
 
 
 class EchoForm(BaseHTTPRequestHandler):
@@ -25,4 +24,6 @@ class EchoForm(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("127.0.0.1", int(sys.argv[1])), EchoForm).serve_forever()
+    with HTTPServer(("127.0.0.1", 0), EchoForm) as server:
+        print(server.server_port, flush=True)
+        server.serve_forever()

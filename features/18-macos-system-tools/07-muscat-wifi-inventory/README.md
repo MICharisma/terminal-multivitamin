@@ -30,4 +30,4 @@ features/18-macos-system-tools/07-muscat-wifi-inventory/wifi_inventory.zsh
 tests/run-examples.zsh 07-muscat-wifi-inventory
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

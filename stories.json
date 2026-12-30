@@ -1,0 +1,396 @@
+[
+  {
+    "id": "auction-board",
+    "title": "The missing tea lot",
+    "intro": "A buyer in Colombo needs the weight and grade of lot 93. Start at the estate and follow the paperwork to the auction board.",
+    "stops": [
+      {
+        "slot": "F08E05",
+        "task": "Compare the currency and job-title edits. Which one keeps a copy of the field ledger?"
+      },
+      {
+        "slot": "F11E02",
+        "task": "Run the tasting helper at a clean desk. Which note stays in the parent shell?"
+      },
+      {
+        "slot": "F13E08",
+        "task": "Give the warehouse time to print the sheet. Read the grade after two busy responses."
+      },
+      {
+        "slot": "F17E02",
+        "task": "Replace lot 91 on the clipboard. Check which lot the clerk has already saved."
+      },
+      {
+        "slot": "F05E12",
+        "task": "Find the Nuwara Eliya entry again. How many lots are BOP once BOPF and FBOP are excluded?"
+      }
+    ]
+  },
+  {
+    "id": "christmas-counter",
+    "title": "Seven cakes for Belém",
+    "intro": "The Christmas orders are coming in out of order. The bakery needs a folder for each batch and a count for the shop window.",
+    "stops": [
+      {
+        "slot": "F01E01",
+        "task": "Set up the bolo-rei counter. Run the same preparation again without losing yesterday’s orders."
+      },
+      {
+        "slot": "F07E01",
+        "task": "Compare the seventeen runs of identical orders with the five cake varieties. Which one needs seven boxes?"
+      }
+    ]
+  },
+  {
+    "id": "first-crossing",
+    "title": "Before the Bosphorus rush",
+    "intro": "A ferry engineer has a pump to check, two engines to compare and an inspection to document.",
+    "stops": [
+      {
+        "slot": "F09E04",
+        "task": "Find out why the bilge check won’t start. Give it only the missing permission and read the pump rate."
+      },
+      {
+        "slot": "F03E03",
+        "task": "Follow both engine logs through the 09:55 crossing. How far apart are the two readings?"
+      },
+      {
+        "slot": "F06E02",
+        "task": "Pull the logs written since inspection. Why does a fresh copy make an old log look new?"
+      }
+    ]
+  },
+  {
+    "id": "berth-check",
+    "title": "Auckland’s departure order",
+    "intro": "The ferry desk wants answers in sailing order. Three berth checks have already started in another order.",
+    "stops": [
+      {
+        "slot": "F16E10",
+        "task": "Find where the schedule helper and its completion cache live before the shift begins."
+      },
+      {
+        "slot": "F10E06",
+        "task": "Follow the saved process IDs in timetable order. Which failed check sits between two good results?"
+      }
+    ]
+  },
+  {
+    "id": "back-label",
+    "title": "The last label in Gaia",
+    "intro": "Before the truck leaves the lodge, the tasting room needs a stock count, a list of Tawny bins and enough space for the longest note.",
+    "stops": [
+      {
+        "slot": "F10E01",
+        "task": "Wait for the three counts and follow the ten-year Tawny recount through to the last bottle."
+      },
+      {
+        "slot": "F05E02",
+        "task": "Match Tawny regardless of case. What does counting inventory lines tell you about the bottle count?"
+      },
+      {
+        "slot": "F07E10",
+        "task": "Measure the notes in lines, words and bytes. Find the one that will need the most room."
+      }
+    ]
+  },
+  {
+    "id": "night-desk",
+    "title": "A clearer sky over Tromsø",
+    "intro": "The night desk expects Kp 4 between nine and two. Follow the observer from login to the stronger activity reported at the end of the watch.",
+    "stops": [
+      {
+        "slot": "F11E08",
+        "task": "Compare a scheduled command with an interactive login. Which file sets the path for both?"
+      },
+      {
+        "slot": "F13E07",
+        "task": "Separate the forecast from the transfer measurements. Read the predicted index and viewing window."
+      },
+      {
+        "slot": "F17E13",
+        "task": "Turn the observation into an HTML report. Compare the clipboard alert with the earlier forecast."
+      }
+    ]
+  },
+  {
+    "id": "rotterdam-bound",
+    "title": "The Rotterdam handoff",
+    "intro": "The shipment leaves Busan with its documents in a zip. Follow the port team through arrival, a crane fault and the shift change.",
+    "stops": [
+      {
+        "slot": "F14E03",
+        "task": "Check the bill of lading before and after the zip round trip."
+      },
+      {
+        "slot": "F04E04",
+        "task": "Decode a container filename at the gate. Which arrival is on customs hold?"
+      },
+      {
+        "slot": "F06E07",
+        "task": "Find the heaviest telemetry dumps and total the evidence for crane STS-02."
+      },
+      {
+        "slot": "F09E09",
+        "task": "Prepare the shared drive for the next crew. Which directory keeps its sticky bit?"
+      }
+    ]
+  },
+  {
+    "id": "family-archive",
+    "title": "What the cousins kept",
+    "intro": "Five families have the same problem. Once everyone sends a different batch of scans, how do you know the right files got through?",
+    "stops": [
+      {
+        "slot": "F04E11",
+        "task": "Preserve a relative’s apostrophe when turning a holiday picture’s name into one safe argument."
+      },
+      {
+        "slot": "F06E06",
+        "task": "Count the Beirut scans twice. Where did the fifth one go when the first argument became the shell’s name?"
+      },
+      {
+        "slot": "F14E01",
+        "task": "Pack the Palermo birthday pictures together and check the table photo without unpacking the album."
+      },
+      {
+        "slot": "F12E03",
+        "task": "Follow the Douro photo into the family inbox over a local practice connection."
+      },
+      {
+        "slot": "F17E01",
+        "task": "In Quito, check which roll and which picture note Finder would open for the Sunday call."
+      }
+    ]
+  },
+  {
+    "id": "on-air",
+    "title": "The relief producer’s shift",
+    "intro": "A relief producer is learning the preflight checks that radio desks use. Work through the kit, the sound check and the copy that reaches the presenter.",
+    "stops": [
+      {
+        "slot": "F18E10",
+        "task": "Restore Radio La Voix from a saved preferences file and read back its frequency."
+      },
+      {
+        "slot": "F15E05",
+        "task": "Trace the two libraries that ffmpeg and sox share before returning the borrowed laptop."
+      },
+      {
+        "slot": "F10E02",
+        "task": "Read the three jingle jobs by number and clear the mix board before handoff."
+      },
+      {
+        "slot": "F11E09",
+        "task": "Choose a level for one jingle. Check which settings the next child process inherits."
+      },
+      {
+        "slot": "F17E04",
+        "task": "Convert both Belfast cue sheets to RTF. Does the second still name the live presenter?"
+      },
+      {
+        "slot": "F16E09",
+        "task": "Preview the two ends of the studio prompt. Where will the presenter see ON AIR?"
+      }
+    ]
+  },
+  {
+    "id": "first-friday",
+    "title": "A school laptop’s first week",
+    "intro": "Build a first-week checklist from classrooms around the world. Begin with an empty laptop and finish with Friday’s bulletin.",
+    "stops": [
+      {
+        "slot": "F15E02",
+        "task": "Audit the cohort’s Brewfile. How many apps are separate from the command-line tools?"
+      },
+      {
+        "slot": "F16E08",
+        "task": "Compare a student’s login with a plain script using the same startup files."
+      },
+      {
+        "slot": "F02E02",
+        "task": "Create audio, lesson and exam folders for six Quechua units before the students arrive."
+      },
+      {
+        "slot": "F04E06",
+        "task": "Preserve the free periods in Monday’s timetable. Which class has the first period open?"
+      },
+      {
+        "slot": "F14E02",
+        "task": "Unpack the algorithms course and find the lab on heapifying a tournament bracket."
+      },
+      {
+        "slot": "F18E11",
+        "task": "Check both science handout names before the teacher sends them."
+      },
+      {
+        "slot": "F17E05",
+        "task": "Assemble the Friday heading from three class names. Where does the count come from?"
+      }
+    ]
+  },
+  {
+    "id": "rehearsal-letter",
+    "title": "A rehearsal day in Vienna",
+    "intro": "Borrow a checklist from three Vienna music rooms. Check what came back from tour, protect the parts and give the players their cue.",
+    "stops": [
+      {
+        "slot": "F03E07",
+        "task": "Compare the two costume lists. Why does an equal count for Traviata hide a missing mask?"
+      },
+      {
+        "slot": "F09E03",
+        "task": "Give the ensemble access to the rehearsal scores while keeping the final parts locked."
+      },
+      {
+        "slot": "F16E05",
+        "task": "Load the cue helper on demand and call the strings in at letter B."
+      }
+    ]
+  },
+  {
+    "id": "release-desk",
+    "title": "What belongs in a release?",
+    "intro": "A release editor collects checks from hardware labs and software teams. Follow the evidence from a board revision to a short handoff note.",
+    "stops": [
+      {
+        "slot": "F13E04",
+        "task": "Send a board ID and revision in two headers. Which revision does the relay lab echo for gamma?"
+      },
+      {
+        "slot": "F06E13",
+        "task": "Compare the two controller images. Can the factory ship the same bytes for both revisions?"
+      },
+      {
+        "slot": "F03E06",
+        "task": "Keep the complete build log while counting the warnings the editor needs to read."
+      },
+      {
+        "slot": "F14E07",
+        "task": "Inspect the app archive and stop the release if a dependency directory made it in."
+      },
+      {
+        "slot": "F13E13",
+        "task": "Read the active channels in the release manifest. Which version is still a candidate?"
+      },
+      {
+        "slot": "F17E11",
+        "task": "Prepare the handoff on the clipboard and check whether the deployment includes a migration."
+      }
+    ]
+  },
+  {
+    "id": "print-room",
+    "title": "A proof for the wall",
+    "intro": "The exhibition desk needs an intake routine for names with spaces, repeated panel numbers and prints buried in archives.",
+    "stops": [
+      {
+        "slot": "F04E09",
+        "task": "Pass the restoration scan as one argument and prepare its crate label."
+      },
+      {
+        "slot": "F02E09",
+        "task": "Separate the batik motif from the scan resolution before naming the web proof."
+      },
+      {
+        "slot": "F02E13",
+        "task": "Find the two tablet filenames that would overwrite one another. Resolve the collision before renumbering."
+      },
+      {
+        "slot": "F14E11",
+        "task": "Review the exhibition archive and take out just the Comuna 13 print."
+      },
+      {
+        "slot": "F18E12",
+        "task": "Lint the night queue’s property list and inspect the planned service label without starting a job."
+      }
+    ]
+  },
+  {
+    "id": "roastery",
+    "title": "The Piazza stock page",
+    "intro": "A roaster has a Hamburg buyer asking for Yirgacheffe. Find the candidate lots and check the permissions behind the stock page.",
+    "stops": [
+      {
+        "slot": "F05E01",
+        "task": "Pull the matching cupping notes. What happens when a buyer asks for a lot that isn’t there?"
+      },
+      {
+        "slot": "F09E02",
+        "task": "Check which script the web server can run and which folder accepts a file without exposing its list."
+      }
+    ]
+  },
+  {
+    "id": "market-trays",
+    "title": "Ready for the Night Bazaar",
+    "intro": "The Chiang Mai workshop is sending work to market. Follow the order list to the finishing bench and then to the gallery’s loading dock.",
+    "stops": [
+      {
+        "slot": "F05E03",
+        "task": "Narrow the lacquer orders to bowls and trays. Find the gold-leaf tray for the cafe."
+      },
+      {
+        "slot": "F16E04",
+        "task": "Read the apprentice’s function before moving tray 14 from raw to sealed."
+      },
+      {
+        "slot": "F12E04",
+        "task": "Rehearse the gallery handoff on a local connection. Check that both crates kept their own inventories."
+      }
+    ]
+  },
+  {
+    "id": "fish-market",
+    "title": "Two landings in Dakar",
+    "intro": "The market and the smokehouse need different numbers. One wants the largest catch by weight and the other needs a count of deliveries.",
+    "stops": [
+      {
+        "slot": "F04E08",
+        "task": "Total the catch at Soumbédioune by species. Which fish goes to the front of the pricing queue?"
+      },
+      {
+        "slot": "F08E07",
+        "task": "At Yoff, extract just the thiof landings. Compare the number of crates with the kilograms in them."
+      }
+    ]
+  },
+  {
+    "id": "puppet-call",
+    "title": "A puppet stage manager’s notebook",
+    "intro": "Four puppet companies share their procedures for a clean rehearsal. Pick up the show settings, lay out a call sheet and check the empty stage.",
+    "stops": [
+      {
+        "slot": "F11E07",
+        "task": "Load the evening show in Yangon. Which change made after setup remains private to the shell?"
+      },
+      {
+        "slot": "F08E06",
+        "task": "Separate the cast list from the cue notes. Who handles the broom sweep?"
+      },
+      {
+        "slot": "F07E11",
+        "task": "Rank Jaipur’s cues by frequency and settle the tie for the second spot on the call sheet."
+      },
+      {
+        "slot": "F10E10",
+        "task": "End a rehearsal early in Riga. Confirm that all three stage hands are gone after the failure."
+      }
+    ]
+  },
+  {
+    "id": "carnival",
+    "title": "After the tide advisory",
+    "intro": "A late change reaches the Recife carnival office. Update the float notes before the bloco runs its street rehearsal.",
+    "stops": [
+      {
+        "slot": "F14E08",
+        "task": "Apply the refresh plan to the archive. What will light the crown on the eight-metre float?"
+      },
+      {
+        "slot": "F17E07",
+        "task": "Match the Portuguese calls to their voices and preview the rehearsal queue in headless mode."
+      }
+    ]
+  }
+]

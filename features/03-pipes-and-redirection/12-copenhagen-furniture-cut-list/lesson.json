@@ -3,8 +3,8 @@
   "source": "cut_list.zsh",
   "steps": [
     {
-      "label": "Save the clipboard and restore it on exit",
-      "api": "trap ... | pbcopy",
+      "label": "Save the original text in a file and restore it on exit",
+      "api": "trap EXIT",
       "regions": [
         {
           "name": "save-clipboard",

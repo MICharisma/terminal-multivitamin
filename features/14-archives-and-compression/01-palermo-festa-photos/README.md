@@ -14,6 +14,7 @@ every machine.
 
 1. Pack the three festa photos into a gzipped tar (`tar -czf`)
 2. List the archive members by name only (`tar -tf`)
+3. Stream just the table photo into cmp to check its contents (`tar -xOf`)
 
 **Files**
 

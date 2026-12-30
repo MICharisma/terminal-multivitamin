@@ -13,7 +13,7 @@ A carpet workshop in Baku edits PATH from portable `sh`: prepend the workshop bi
 
 1. Prepend the workshop bin to PATH (`PATH=dir:$PATH`)
 2. Restore the saved DEFAULT_PATH (`PATH`)
-3. Locate tools with command -v (`command -v`)
+3. Look up the system listing tool and the workshop knot counter (`command -v`)
 
 **Files**
 

@@ -4,14 +4,15 @@ Paddo Espresso's back-of-house Mac in Brisbane runs the till sync. Monday openin
 
 **What it teaches**
 
-- `brew outdated --json=v1` lists formulae with a newer stable version
-- a function wrapped in `emulate -L zsh` keeps `setopt` changes local
-- the report is read-only: nothing is upgraded on the cafe iPads' host Mac
+- `brew outdated --json=v2` puts formulae and casks in separate arrays.
+- `emulate -L zsh` keeps the function’s shell options local.
+- The checklist compares the first installed version with the available version.
 
 **Lesson steps**
 
-1. Wrap the report in emulate -L zsh so options stay local (`emulate -L zsh`)
-2. List outdated formulae as JSON and print a checklist (`brew outdated --json`)
+1. Keep the report’s error handling local to its function (`emulate -L zsh`)
+2. Select the formulae array and leave the kiosk cask off this list (`brew outdated --json=v2`)
+3. Print the opening checklist without upgrading the till (`report_outdated`)
 
 **Files**
 

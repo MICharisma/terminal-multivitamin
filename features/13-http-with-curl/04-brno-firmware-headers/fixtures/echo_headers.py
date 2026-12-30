@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Echo selected firmware headers for the Brno board desk."""
 from http.server import BaseHTTPRequestHandler, HTTPServer
-import sys
 
 
 class EchoHeaders(BaseHTTPRequestHandler):
@@ -20,4 +19,6 @@ class EchoHeaders(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("127.0.0.1", int(sys.argv[1])), EchoHeaders).serve_forever()
+    with HTTPServer(("127.0.0.1", 0), EchoHeaders) as server:
+        print(server.server_port, flush=True)
+        server.serve_forever()

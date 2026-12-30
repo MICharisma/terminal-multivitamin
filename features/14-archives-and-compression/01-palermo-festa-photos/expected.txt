@@ -3,3 +3,4 @@
 album/nonna-maria.jpg
 album/tavolata.jpg
 album/zio-paolo.jpg
+== the table photo matches the original

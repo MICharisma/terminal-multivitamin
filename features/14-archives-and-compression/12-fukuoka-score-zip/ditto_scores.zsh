@@ -33,10 +33,13 @@ print "== packed repertoire.zip with ditto"
 # focus: ditto -x -k
 mkdir -p restored
 ditto -x -k repertoire.zip restored
-print "== restored scores:"
-for score in restored/repertoire/koto/sakura-ostinato.mscz \
-             restored/repertoire/kuroda-bushi.mscz \
-             restored/repertoire/shamisen/sakura-a.mscz; do
-  [[ -f $score ]] && print "  $score"
-done
 # endregion: ditto-extract
+# region: compare-scores
+# focus: cmp "$score"
+print "== restored scores:"
+for score in repertoire/**/*.mscz(.); do
+  cmp "$score" "restored/$score"
+  print "  restored/$score"
+
+done
+# endregion: compare-scores

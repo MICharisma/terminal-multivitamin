@@ -28,13 +28,16 @@ for dump in cranes/*/*.bin; do
 done
 
 # region: detect-printf
-# focus: find . -maxdepth 0 -printf ''
+# focus: -printf ''
 if find . -maxdepth 0 -printf '' 2>/dev/null; then
   list_dumps() { find cranes -type f -name '*.bin' -printf '%s %TY-%Tm-%Td %p\n' }
+# endregion: detect-printf
+# region: bsd-stat
+# focus: stat -f
 else
   list_dumps() { find cranes -type f -name '*.bin' -exec stat -f '%z %Sm %N' -t '%Y-%m-%d' {} + }
 fi
-# endregion: detect-printf
+# endregion: bsd-stat
 
 # region: largest-dumps
 # focus: list_dumps | sort -rn | head -n 3

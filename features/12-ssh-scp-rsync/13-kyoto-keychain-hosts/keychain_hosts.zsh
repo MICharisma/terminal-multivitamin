@@ -32,13 +32,16 @@ Host washi-supplier
 EOF
 # endregion: write-keychain
 
-# region: resolve-keychain
-# focus: ssh -G -F ssh_config washi-supplier
 # Apple's ssh -G omits UseKeychain/AddKeysToAgent; read those from the config file.
+# region: resolve-keychain
+# focus: ssh -G -F
 typeset -A resolved
 while IFS= read -r line; do
   resolved[${line%% *}]=${line#* }
 done < <(ssh -G -F ssh_config washi-supplier 2>/dev/null)
+# endregion: resolve-keychain
+# region: keychain-value
+# focus: read -r word rest
 config_value() {
   local key=$1 word rest
   while IFS=$' \t' read -r word rest; do
@@ -47,10 +50,13 @@ config_value() {
     return
   done < ssh_config
 }
+# endregion: keychain-value
+# region: agent-value
+# focus: config_value AddKeysToAgent
 print "== washi-supplier:"
 print "HostName $resolved[hostname]"
 print "User $resolved[user]"
 print "IdentityFile ${resolved[identityfile]:t}"
 print "UseKeychain $(config_value UseKeychain)"
 print "AddKeysToAgent $(config_value AddKeysToAgent)"
-# endregion: resolve-keychain
+# endregion: agent-value

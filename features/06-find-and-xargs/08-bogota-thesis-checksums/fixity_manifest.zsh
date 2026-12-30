@@ -32,15 +32,20 @@ done
 # endregion: batches
 
 # region: parallel
-# focus: xargs -0 -n 2 -P 3 cksum
+# focus: xargs -0 -n 2 -P 3
 manifest() {
   find tesis -name '*.pdf' -print0 | xargs -0 -n 2 -P 3 cksum | sort -k 3
 }
 manifest > manifest-2026-11.txt
+# endregion: parallel
+# region: check-one
+# focus: cksum tesis/
+receipt=$(cksum tesis/medicina/2026-mejia.pdf)
+grep -Fqx -- "$receipt" manifest-2026-11.txt
 print "manifest lines: $(( $(wc -l < manifest-2026-11.txt) ))"
 print "== first entries, crc, bytes, path:"
 head -n 3 manifest-2026-11.txt
-# endregion: parallel
+# endregion: check-one
 
 # region: empty-input
 # focus: xargs_cmd+=( -r )

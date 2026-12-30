@@ -2,6 +2,7 @@
   "feature": "zsh-configuration-aliases-and-functions",
   "title": "zsh configuration, aliases, and functions",
   "covers": [
+    "( ... )",
     "()",
     "PROMPT",
     "RPROMPT",
@@ -25,6 +26,8 @@
     "typeset -f",
     "unalias",
     "unsetopt",
+    "zsh -c",
+    "zsh -ilc",
     "zstyle"
   ]
 }

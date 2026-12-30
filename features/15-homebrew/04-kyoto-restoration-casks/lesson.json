@@ -3,17 +3,31 @@
   "source": "sort_brewfile.zsh",
   "steps": [
     {
+      "label": "Separate the keyword from the quoted name in each simple declaration",
+      "api": "${line%% *}",
+      "regions": [
+        {
+          "name": "parse-entry",
+          "role": "primary"
+        }
+      ]
+    },
+    {
       "label": "Route each Brewfile line by brew, cask, or tap",
       "api": "case",
       "regions": [
         {
           "name": "case-router",
           "role": "primary"
+        },
+        {
+          "name": "parse-entry",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Show the packing lists for the scanner Mac",
+      "label": "Check the scanner, colour desk and tap lists side by side",
       "api": "Brewfile",
       "regions": [
         {

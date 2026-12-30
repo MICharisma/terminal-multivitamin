@@ -2,10 +2,14 @@
   "feature": "macos-desktop-bridges",
   "title": "macOS desktop bridges",
   "covers": [
+    "$#array",
     "${(kv)array}",
+    "[[ ... ]]",
+    "array",
     "case",
     "emulate -L zsh",
     "for f in glob",
+    "grep -q",
     "headless guard",
     "here-document",
     "open",
@@ -16,7 +20,7 @@
     "osascript -e",
     "pbcopy",
     "pbpaste",
-    "process substitution",
+    "print -l",
     "say -v",
     "screencapture",
     "sips -Z",
@@ -24,6 +28,7 @@
     "sips -s format",
     "textutil -convert",
     "textutil -stdin",
+    "textutil -stdout",
     "while read -r"
   ]
 }

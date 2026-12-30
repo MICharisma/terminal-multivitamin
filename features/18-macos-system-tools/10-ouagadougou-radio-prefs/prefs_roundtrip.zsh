@@ -19,8 +19,11 @@ trap 'defaults delete "$domain" 2>/dev/null || true; rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 mkdir -p "$HOME/Library/Preferences"
 
+# region: seed-radio
+# focus: defaults write
 defaults write $domain station -string "Radio La Voix"
 defaults write $domain frequency -string "101.1"
+# endregion: seed-radio
 
 # region: export-domain
 # focus: defaults export
@@ -28,8 +31,11 @@ defaults export $domain radio-prefs.plist
 print "exported: radio-prefs.plist"
 # endregion: export-domain
 
+# region: clear-radio
+# focus: defaults delete
 defaults delete $domain
 print "after delete, station missing: $(defaults read $domain station 2>/dev/null || print yes)"
+# endregion: clear-radio
 
 # region: import-domain
 # focus: defaults import

@@ -31,4 +31,4 @@ features/18-macos-system-tools/01-yerevan-prefs-scratchpad/prefs_scratchpad.zsh
 tests/run-examples.zsh 01-yerevan-prefs-scratchpad
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

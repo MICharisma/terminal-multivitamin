@@ -13,11 +13,11 @@
       ]
     },
     {
-      "label": "Match release images by full path with -regex",
+      "label": "Describe a full release path that rules out release candidates",
       "api": "find -regex",
       "regions": [
         {
-          "name": "find-images",
+          "name": "release-pattern",
           "role": "primary"
         },
         {
@@ -27,12 +27,16 @@
       ]
     },
     {
-      "label": "Prune build and cache copies and skip the last release",
-      "api": "find -prune -o -print",
+      "label": "Prune build and cache folders before checking the release timestamp",
+      "api": "find -prune -o -print0",
       "regions": [
         {
           "name": "find-images",
           "role": "primary"
+        },
+        {
+          "name": "release-pattern",
+          "role": "setup"
         }
       ]
     },

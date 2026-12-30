@@ -36,7 +36,7 @@ print "  printenv: $(printenv BATCH_NO)"
 # endregion: export
 
 # region: export-p
-# focus: export -p
+# focus: export -p | grep BATCH_NO
 print "== export -p (just our batch):"
 export -p | grep BATCH_NO | sed 's/^/  /'
 # endregion: export-p

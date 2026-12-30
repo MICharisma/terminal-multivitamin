@@ -12,6 +12,8 @@ trap 'rm -rf -- "$workdir"' EXIT
 cp -- ${0:A:h}/fixtures/facade-measures.tsv $workdir/
 cd -- "$workdir"
 
+# region: board-layout
+# focus: column -t -s $separator
 format_board() {
   local title=$1
   local separator=$2
@@ -22,6 +24,7 @@ format_board() {
     column -t facade-measures.tsv
   fi
 }
+# endregion: board-layout
 
 # region: column-table
 # focus: format_board "heights for the client PDF"

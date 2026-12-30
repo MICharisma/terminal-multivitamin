@@ -26,6 +26,7 @@ zmodload zsh/parameter
 for jingle in mix_sunrise mix_drive mix_news; do
   print -r -- '#!/usr/bin/env zsh
 trap "exit 0" TERM
+: > "${0:t}.ready"
 while true; do sleep 0.1; done' > $jingle
   chmod +x $jingle
 done
@@ -47,7 +48,10 @@ workers+=( $! )
 workers+=( $! )
 ./mix_news &
 workers+=( $! )
-sleep 0.1
+until [[ -e mix_sunrise.ready && -e mix_drive.ready && -e mix_news.ready ]]; do
+  (( SECONDS < 5 )) || { print -u2 "workers did not start"; exit 1; }
+  sleep 0.02
+done
 # endregion: start-jobs
 
 # region: list-jobs
@@ -60,7 +64,7 @@ show_board
 # focus: kill %?mix_news
 print "== stop the news jingle by substring:"
 kill %?mix_news
-sleep 0.15
+wait $workers[3]
 jobs >/dev/null 2>&1 || true
 print "  still running: ${(j:, :)${(@o)jobtexts}}"
 # endregion: kill-by-name
@@ -72,7 +76,7 @@ while (( $#jobtexts )); do
   n=${${(ko)jobtexts}[1]}
   print "  killing %$n (${jobtexts[$n]})"
   kill %$n
-  sleep 0.15
+  wait $workers[$n]
   jobs >/dev/null 2>&1 || true
 done
 workers=()

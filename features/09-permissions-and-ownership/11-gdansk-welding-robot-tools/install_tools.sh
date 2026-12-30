@@ -28,9 +28,18 @@ mode_of() { ls -ld -- "$1" | cut -c1-10; }
 # focus: while read -r mode kind src dest
 while read -r mode kind src dest; do
   case $kind in
+# endregion: manifest
+    # region: dest-dir
+    # focus: install -d -m
     dir)  install -d -m "$mode" "$dest" ;;
+    # endregion: dest-dir
+    # region: tool-mode
+    # focus: install -m
     file) install -m "$mode" "source/$src" "$dest" ;;
+    # endregion: tool-mode
   esac
+# region: plan
+# focus: 0750 dir
 done <<'MANIFEST'
 0755 dir  -                   opt/spawanie
 0755 dir  -                   opt/spawanie/bin
@@ -41,7 +50,7 @@ done <<'MANIFEST'
 0640 file cell3.conf          opt/spawanie/etc/cell3.conf
 0600 file service.secret      opt/spawanie/private/service.secret
 MANIFEST
-# endregion: manifest
+# endregion: plan
 
 # region: verify
 # focus: mode_of "$path"

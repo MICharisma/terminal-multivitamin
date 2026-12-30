@@ -12,8 +12,8 @@ A flamenco academy in Triana, Seville, films every pupil's rehearsals, one folde
 **Lesson steps**
 
 1. Count videos through a pipe and lose the count (`find | while read`)
-2. Read NUL-separated names in the current shell (`while IFS= read -r -d ''`)
-3. Collect the names into a bash 3.2 array (`array+=("$item")`)
+2. Read NUL-delimited paths in a loop that stays in this shell (`while IFS= read -r -d ''`)
+3. Append the full path and check the array still has every video (`array+=("$item")`)
 4. Flatten each path into a unique file name for the reel (`${var//pattern/replacement}`)
 
 **Files**

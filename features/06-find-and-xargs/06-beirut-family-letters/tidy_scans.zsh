@@ -29,10 +29,13 @@ print "scans handed over without it:    $(find rasael -type f -exec sh -c 'echo 
 # endregion: count-arguments
 
 # region: rename-batch
-# focus: -exec sh -c '
+# focus: -exec sh -c
 find rasael -type f \( -name '*.JPEG' -o -name '*.jpeg' -o -name '*.JPG' \) -exec sh -c '
   for scan do
     target=${scan%.*}.jpg
+# endregion: rename-batch
+    # region: protect-scan
+    # focus: [ -e "$target" ]
     if [ "$scan" -ef "$target" ]; then
       # On a case-insensitive volume, .JPG and .jpg name the same scan.
       mv "$scan" "$target"
@@ -43,9 +46,12 @@ find rasael -type f \( -name '*.JPEG' -o -name '*.jpeg' -o -name '*.JPG' \) -exe
     fi
   done
 ' sh {} +
+    # endregion: protect-scan
+# region: after-scans
+# focus: sort
 print "== after renaming:"
 find rasael -type f | sort
-# endregion: rename-batch
+# endregion: after-scans
 
 # region: execdir-captions
 # focus: -execdir sh -c

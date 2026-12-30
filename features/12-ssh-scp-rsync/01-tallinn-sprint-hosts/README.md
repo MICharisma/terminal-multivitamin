@@ -15,9 +15,9 @@ to — no daemon, no network.
 
 1. Keep the sprint Host aliases in an associative array (`Host`)
 2. Write HostName, User, and IdentityFile for each alias (`HostName`)
-3. Resolve the EU staging host without connecting (`ssh -G`)
-4. Confirm the US alias picks the matching IdentityFile (`IdentityFile`)
-5. Show the deploy User from the resolved US block (`User`)
+3. Read the effective EU settings without opening a connection (`ssh -G`)
+4. Compare the US identity filename with the EU selection (`IdentityFile`)
+5. Run the same check for both staging aliases (`function`)
 
 **Files**
 

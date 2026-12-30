@@ -13,9 +13,9 @@ in a workdir `known_hosts` via `StrictHostKeyChecking` and `UserKnownHostsFile`.
 **Lesson steps**
 
 1. Show grandmother's inbox before the transfer (`scp`)
-2. scp the Douro barco photo into the inbox over local sshd (`scp`)
-3. Record the host key with StrictHostKeyChecking accept-new (`StrictHostKeyChecking`)
-4. Keep the known_hosts file inside the workdir (`UserKnownHostsFile`)
+2. Copy the Douro boat photo into the inbox over the local connection (`scp`)
+3. Record a new host only for this disposable album transfer (`StrictHostKeyChecking`)
+4. Check the isolated host file contains a record (`UserKnownHostsFile`)
 5. List the inbox after the photo arrives (`scp`)
 
 **Files**

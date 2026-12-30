@@ -13,8 +13,8 @@
       ]
     },
     {
-      "label": "Appending to it is refused",
-      "api": "[[ -w ]]",
+      "label": "Try to append a line to the read-only recipe",
+      "api": ">>",
       "regions": [
         {
           "name": "append-fails",
@@ -55,20 +55,24 @@
       ]
     },
     {
-      "label": "Restore the original after every attempt",
-      "api": "{ } always { } restore",
+      "label": "Restore the same recipe after each attempt",
+      "api": "always",
       "regions": [
         {
-          "name": "append-fails",
+          "name": "restore-original",
           "role": "primary"
+        },
+        {
+          "name": "append-fails",
+          "role": "setup"
         },
         {
           "name": "replace-works",
-          "role": "primary"
+          "role": "setup"
         },
         {
           "name": "delete-works",
-          "role": "primary"
+          "role": "setup"
         }
       ]
     },
@@ -79,6 +83,10 @@
         {
           "name": "lock-folder",
           "role": "primary"
+        },
+        {
+          "name": "restore-original",
+          "role": "setup"
         }
       ]
     }

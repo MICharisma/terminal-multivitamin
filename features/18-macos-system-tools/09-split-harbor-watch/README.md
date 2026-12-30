@@ -10,7 +10,9 @@ A mechanical workshop on Split's harbor runs a one-shot tide log and must not le
 
 **Lesson steps**
 
-1. Prevent idle sleep around the watch (`caffeinate -i`)
+1. Keep the Mac awake just while the harbour watch logs the tide (`caffeinate -i`)
+2. Wait for the background watch and propagate a failed reading (`wait $pid`)
+3. Read the completed tide log for berth three (`$(< file)`)
 
 **Files**
 
@@ -29,4 +31,4 @@ features/18-macos-system-tools/09-split-harbor-watch/harbor_watch.zsh
 tests/run-examples.zsh 09-split-harbor-watch
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

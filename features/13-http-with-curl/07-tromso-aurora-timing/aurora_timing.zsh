@@ -2,38 +2,47 @@
 # HTTP with curl · 07 · Tromsø aurora forecast timing
 #
 # Teaches:
-#   - `curl -w` appends write-out fields after the body (use http_code,
-#     content_type, size_download — never time_total, which varies)
+#   - `curl -o` keeps the forecast in a file while `-w` sends the status, media type and byte count to standard output
+#   - `${(f)summary}` gives each measurement one line
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/tromso-aurora.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
 mkdir -p www
 cp "${0:A:h}/fixtures/forecast.json" www/forecast.json
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$workdir/www" &
+coproc python3 "${0:A:h:h}/serve_static.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
 
-# region: write-out
-# focus: -w
 print "== aurora forecast metrics"
-{
-  curl -sS -w '\nhttp_code=%{http_code}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n' \
-    "$base/forecast.json"
-} | while IFS= read -r line; do
-  case $line in
-    (http_code=*|content_type=*|size_download=*) print "  $line" ;;
-    ('') ;;
-    (*) print "  body:$line" ;;
-  esac
-done
+
+# region: write-out
+# focus: curl -q -fsS -w
+summary=$(curl -q -fsS -w 'http_code=%{http_code}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n' \
+  -o forecast.json "$base/forecast.json")
 # endregion: write-out
+
+# region: show-forecast
+# focus: sed
+sed 's/^/  body:/' forecast.json
+# endregion: show-forecast
+
+# region: show-metrics
+# focus: ${(f)summary}
+for metric in ${(f)summary}; do
+  print -r -- "  $metric"
+done
+# endregion: show-metrics

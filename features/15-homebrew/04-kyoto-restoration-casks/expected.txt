@@ -6,4 +6,4 @@ rawtherapee
 affinity-photo
 font-source-han-serif
 == taps:
-homebrew/cask-fonts
+mokuhanga/scanners

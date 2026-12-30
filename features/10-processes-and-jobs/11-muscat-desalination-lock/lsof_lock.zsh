@@ -3,7 +3,7 @@
 #
 # Teaches:
 #   - `lsof filename` lists every process that has that file open
-#   - hold a lock by keeping a file descriptor open: `exec {fd}<>lock` in a child
+#   - the child opens a marker file with `exec {fd}<>` and announces readiness
 #   - `lsof -t file` prints just the pid, handy for scripts
 #   - after the holder exits, `lsof` finds nobody; delete the lock file only then
 set -o errexit -o nounset -o pipefail
@@ -25,15 +25,15 @@ print -r -- '#!/usr/bin/env zsh
 lock=$1
 trap "exit 0" TERM
 exec {fd}<>$lock
-print "holding $lock on fd $fd" > holder.txt
-while true; do sleep 0.1; done' > hold_lock.zsh
+print "holding $lock open"
+read -r release' > hold_lock.zsh
 chmod +x hold_lock.zsh
 : > valve-7.lock
-./hold_lock.zsh valve-7.lock &
-workers+=( $! )
-holder=$workers[-1]
-sleep 0.2
-print "== holder says: $(< holder.txt)"
+coproc ./hold_lock.zsh valve-7.lock
+holder=$!
+workers+=( $holder )
+read -r -p -t 5 ready
+print "== holder says: $ready"
 # endregion: hold-lock
 
 # region: lsof-list
@@ -59,7 +59,6 @@ print "== lsof -t count: $(print -l -- $found | grep -c .)"
 kill -TERM $holder
 wait $holder
 workers=()
-sleep 0.1
 if lsof valve-7.lock >/dev/null 2>&1; then
   print "== lock still held"
 else

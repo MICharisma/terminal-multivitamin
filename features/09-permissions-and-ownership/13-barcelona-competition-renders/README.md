@@ -13,7 +13,7 @@ An architecture studio in Barcelona is entering the competition for the park ove
 **Lesson steps**
 
 1. Add a deny-delete entry to the final render (`chmod +a`)
-2. List the entries with ls -le (`ls -le`)
+2. Read the entry below the ordinary permissions in the long listing (`ls -le`)
 3. Watch the owner's rm get refused (`chmod +a`)
 4. Make new renders inherit the entry from their folder (`file_inherit,directory_inherit`)
 5. Remove one entry and delete the old version (`chmod -a`)

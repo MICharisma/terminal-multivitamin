@@ -6,40 +6,43 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/hobart-release.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
 mkdir -p www/releases
 cp "${0:A:h}/fixtures/manifest.json" www/releases/manifest.json
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$workdir/www" &
+coproc python3 "${0:A:h:h}/serve_static.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
+# region: release-headers
+# focus: -H "Authorization:
 token="harbour-desk-2026"
+headers=(-H "Authorization: Bearer $token" -H "Accept: application/json")
+# endregion: release-headers
 
 # region: fetch-manifest
-# focus: curl -fsSL
+# focus: curl -q -fsSL
 fetch_manifest() {
-  local url=$1 auth=$2 out=$3
-  curl -fsSL \
-    -H "Authorization: Bearer $auth" \
-    -H "Accept: application/json" \
-    -o "$out" \
-    -w '%{http_code}' \
-    "$url"
+  local url=$1 out=$2
+  curl -q -fsSL "$headers[@]" -o "$out" -w '%{http_code}' "$url"
 }
 # endregion: fetch-manifest
 
 # region: write-status
-# focus: http_code=
+# focus: code=$(fetch_manifest
 print "== release pull"
-code=$(fetch_manifest "$base/releases/manifest.json" "$token" manifest.json)
+code=$(fetch_manifest "$base/releases/manifest.json" manifest.json)
 print "  http_code=$code"
 # endregion: write-status
 

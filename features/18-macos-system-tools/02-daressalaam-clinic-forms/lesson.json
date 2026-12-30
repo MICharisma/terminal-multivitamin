@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Read FS name and size with mdls -name",
+      "label": "Read just the file name from Spotlight",
       "api": "mdls -name",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "loop-forms",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Confirm Spotlight returned a numeric size for each form",
+      "api": "<->",
+      "regions": [
+        {
+          "name": "size-check",
+          "role": "primary"
+        },
+        {
+          "name": "mdls-names",
           "role": "setup"
         }
       ]

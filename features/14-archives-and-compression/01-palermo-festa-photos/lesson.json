@@ -25,6 +25,20 @@
           "role": "setup"
         }
       ]
+    },
+    {
+      "label": "Stream just the table photo into cmp to check its contents",
+      "api": "tar -xOf",
+      "regions": [
+        {
+          "name": "recover-photo",
+          "role": "primary"
+        },
+        {
+          "name": "list-members",
+          "role": "setup"
+        }
+      ]
     }
   ]
 }

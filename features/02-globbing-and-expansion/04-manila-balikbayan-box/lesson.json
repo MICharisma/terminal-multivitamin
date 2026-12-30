@@ -3,7 +3,7 @@
   "source": "box_inventory.zsh",
   "steps": [
     {
-      "label": "Ask for folders, files, and symlinks by qualifier",
+      "label": "Map each kind of box entry to its own glob qualifier",
       "api": "(/)",
       "regions": [
         {
@@ -13,12 +13,16 @@
       ]
     },
     {
-      "label": "Glob a pattern stored in a variable",
+      "label": "Expand one stored pattern at a time and align the results",
       "api": "${~pattern}",
       "regions": [
         {
-          "name": "kinds-table",
+          "name": "expand-kind",
           "role": "primary"
+        },
+        {
+          "name": "kinds-table",
+          "role": "setup"
         }
       ]
     },
@@ -29,6 +33,10 @@
         {
           "name": "empty-folders",
           "role": "primary"
+        },
+        {
+          "name": "expand-kind",
+          "role": "setup"
         }
       ]
     },
@@ -39,6 +47,10 @@
         {
           "name": "no-match",
           "role": "primary"
+        },
+        {
+          "name": "empty-folders",
+          "role": "setup"
         }
       ]
     },
@@ -49,6 +61,10 @@
         {
           "name": "lists-inside",
           "role": "primary"
+        },
+        {
+          "name": "no-match",
+          "role": "setup"
         }
       ]
     }

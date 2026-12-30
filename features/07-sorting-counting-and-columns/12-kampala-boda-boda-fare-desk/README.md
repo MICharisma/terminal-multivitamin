@@ -10,8 +10,9 @@ A downtown boda stand logs pickup and drop-off roads in a tab-separated file. Th
 
 **Lesson steps**
 
-1. Show paired route columns from the log (`cut -f1,2`)
-2. Tally routes with sort and uniq -c (`cut -f1,2 | sort | uniq -c`)
+1. Drop the fare and keep each ride’s pickup and destination (`cut -f1,2`)
+2. Bring matching routes together before counting them (`uniq -c`)
+3. Normalize the count padding while preserving the route pair (`read -r`)
 
 **Files**
 

@@ -6,32 +6,42 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/brno-firmware.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 "${0:A:h}/fixtures/echo_headers.py" "$port" &
+coproc python3 "${0:A:h}/fixtures/echo_headers.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
+# region: boards
+# focus: probes=(
 typeset -a probes
 probes=(
   "alpha-relay|r12"
   "beta-sensor|r7"
   "gamma-motor|r9"
 )
+# endregion: boards
 
-# region: header-loop
-# focus: curl -sS -H
 print "== firmware probes"
 for probe in $probes; do
+  # region: parts
+  # focus: ${probe%%|*}
   board=${probe%%|*}
   rev=${probe#*|}
-  reply=$(curl -sS -H "X-Board-Id: $board" -H "X-Firmware-Rev: $rev" "$base/probe")
+  # endregion: parts
+  # region: header-loop
+  # focus: -H "X-Board-Id:
+  reply=$(curl -q -fsS -H "X-Board-Id: $board" -H "X-Firmware-Rev: $rev" "$base/probe")
   print "  $reply"
+  # endregion: header-loop
 done
-# endregion: header-loop

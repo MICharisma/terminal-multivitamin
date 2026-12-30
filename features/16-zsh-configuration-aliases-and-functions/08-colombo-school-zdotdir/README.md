@@ -11,7 +11,8 @@ An international school in Colombo images student MacBooks with a shared shell c
 **Lesson steps**
 
 1. Write the four startup files under a temp ZDOTDIR (`ZDOTDIR`)
-2. Run login+interactive zsh and watch the order (`ZDOTDIR`)
+2. Run a plain command and watch only .zshenv load (`zsh -c`)
+3. Compare the login shell’s four startup files with the script (`zsh -ilc`)
 
 **Files**
 

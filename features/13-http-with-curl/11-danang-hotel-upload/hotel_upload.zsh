@@ -6,32 +6,43 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/danang-hotel.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
+# region: folio
+# focus: guest-card.txt
 cp "${0:A:h}/fixtures/guest-card.txt" guest-card.txt
+# endregion: folio
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 "${0:A:h}/fixtures/echo_upload.py" "$port" &
+coproc python3 "${0:A:h}/fixtures/echo_upload.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
 
 # region: multipart-upload
-# focus: curl -sS -F
+# focus: curl -q -sS -F
 upload_folio() {
   emulate -L zsh
   setopt local_options err_return
   local card=$1
-  curl -sS -F "folio=@${card};type=text/plain" -F "desk=front-office" "$base/folios"
+  curl -q -sS -F "folio=@${card};type=text/plain" -F "desk=front-office" "$base/folios"
 }
 
+# endregion: multipart-upload
+
+# region: receipt
+# focus: upload_folio guest-card.txt
 print "== guest folio"
 upload_folio guest-card.txt | while IFS= read -r line; do
   print "  $line"
 done
-# endregion: multipart-upload
+# endregion: receipt

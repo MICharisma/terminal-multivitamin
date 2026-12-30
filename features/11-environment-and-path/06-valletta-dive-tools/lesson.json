@@ -3,7 +3,7 @@
   "source": "resolve_tools.zsh",
   "steps": [
     {
-      "label": "Locate tools with command -v",
+      "label": "Distinguish the nitrox tool, tank alias and built-in cd",
       "api": "command -v",
       "regions": [
         {
@@ -19,6 +19,10 @@
         {
           "name": "whence-v",
           "role": "primary"
+        },
+        {
+          "name": "command-v",
+          "role": "setup"
         }
       ]
     },
@@ -29,6 +33,10 @@
         {
           "name": "type-a",
           "role": "primary"
+        },
+        {
+          "name": "whence-v",
+          "role": "setup"
         }
       ]
     },
@@ -39,6 +47,10 @@
         {
           "name": "which",
           "role": "primary"
+        },
+        {
+          "name": "type-a",
+          "role": "setup"
         }
       ]
     }

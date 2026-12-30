@@ -2,6 +2,7 @@
   "feature": "searching-text-with-grep",
   "title": "Searching text with grep",
   "covers": [
+    "awk",
     "basic regex .",
     "find -exec grep",
     "grep",

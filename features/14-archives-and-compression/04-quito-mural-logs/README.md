@@ -12,7 +12,8 @@ re-read, `gzip -d` opens panel-b again.
 **Lesson steps**
 
 1. Gzip each panel journal before the scaffold comes down (`gzip`)
-2. Decompress panel-b when the pigment match needs a re-read (`gzip -d`)
+2. Reopen panel B to read its journal (`gzip -d`)
+3. Show only the journals that are still compressed (`*.gz(:t)`)
 
 **Files**
 

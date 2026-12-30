@@ -27,13 +27,13 @@ print "  cd         -> $(command -v cd)"
 # endregion: command-v
 
 # region: whence-v
-# focus: whence -v
+# focus: whence -v nitrox_mix
 print "== whence -v:"
 whence -v nitrox_mix tanks cd | sed "s|$workdir|WORK|; s/^/  /"
 # endregion: whence-v
 
 # region: type-a
-# focus: type -a
+# focus: type -a ls |
 print -r -- $'#!/bin/sh\necho shadow\n' > bin/ls
 chmod +x bin/ls
 print "== type -a ls (lab bin shadows the system):"

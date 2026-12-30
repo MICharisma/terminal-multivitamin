@@ -2,6 +2,8 @@
 
 The aurora desk at a Tromsø geophysics lab finishes the night by converting a plain report to HTML, copying a one-line alert to the pasteboard, and opening the HTML card — a small dispatch table picks each bridge. Capstone for the feature.
 
+Running the script directly replaces the system clipboard. Use the test runner to try it with a private clipboard.
+
 **What it teaches**
 
 - an associative dispatch table maps action names to bridge tools
@@ -31,4 +33,4 @@ features/17-macos-desktop-bridges/13-tromso-aurora-desk/aurora_desk.zsh
 tests/run-examples.zsh 13-tromso-aurora-desk
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

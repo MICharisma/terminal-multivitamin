@@ -2,6 +2,8 @@
 
 At the Ceylon Tea Brokers floor in Colombo, a clerk builds each lot line in Terminal and needs it on the pasteboard for the auctioneer's board app. `pbcopy` takes the line, `pbpaste` drops it into `lot-board.txt`, and a second copy replaces the first.
 
+Running the script directly replaces the system clipboard. Use the test runner to try it with a private clipboard.
+
 **What it teaches**
 
 - `print -n ... | pbcopy` puts text on the macOS pasteboard
@@ -31,4 +33,4 @@ features/17-macos-desktop-bridges/02-colombo-tea-lot-clipboard/lot_clipboard.zsh
 tests/run-examples.zsh 02-colombo-tea-lot-clipboard
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

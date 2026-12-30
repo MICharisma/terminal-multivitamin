@@ -55,6 +55,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # zsh is macOS's default shell, so there is nothing to install.
+      # Use the real pasteboard only on this disposable macOS runner.
       - name: Run macOS-only examples
-        run: zsh tests/run-examples.zsh --macos-only
+        run: zsh tests/run-examples.zsh --macos-only --system-clipboard

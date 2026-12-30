@@ -3,12 +3,40 @@
   "source": "aurora_timing.zsh",
   "steps": [
     {
-      "label": "Capture http_code, content_type, and size_download with -w",
+      "label": "Save the forecast and collect three measurements on standard output",
       "api": "curl -w",
       "regions": [
         {
           "name": "write-out",
           "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Prefix only the lines that came from the observatory",
+      "api": "sed",
+      "regions": [
+        {
+          "name": "show-forecast",
+          "role": "primary"
+        },
+        {
+          "name": "write-out",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Split the write-out on newlines and print each measurement",
+      "api": "${(f)name}",
+      "regions": [
+        {
+          "name": "show-metrics",
+          "role": "primary"
+        },
+        {
+          "name": "show-forecast",
+          "role": "setup"
         }
       ]
     }

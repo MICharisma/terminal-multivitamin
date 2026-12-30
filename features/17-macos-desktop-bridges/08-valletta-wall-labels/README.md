@@ -4,14 +4,15 @@ Heritage Malta's maritime museum in Valletta stages wall labels before a gallery
 
 **What it teaches**
 
-- an array of capture specs drives the shot list
-- `screencapture -x -o` would save silently without shutter sound or shadow
-- headless mode prints the full command instead of touching the display
+- An array keeps each label next to its output path.
+- The plan builds a quiet capture command with `-x` and omits window shadows with `-o`.
+- Both terminal modes print the plan. Neither mode takes a screenshot.
 
 **Lesson steps**
 
-1. Build each capture from the shot list (`screencapture`)
-2. Print the guarded command instead of prompting (`headless guard`)
+1. Record the gallery and destination together for each wall label (`array`)
+2. Split each entry and assemble the capture arguments (`screencapture`)
+3. Render the actual command array as a dry run (`headless guard`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/17-macos-desktop-bridges/08-valletta-wall-labels/label_captures.zsh
 tests/run-examples.zsh 08-valletta-wall-labels
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

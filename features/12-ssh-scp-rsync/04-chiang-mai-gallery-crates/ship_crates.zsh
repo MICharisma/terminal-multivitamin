@@ -51,7 +51,7 @@ for _ in {1..50}; do
   sleep 0.05
 done
 
-ssh_opts=(-i $client -o IdentitiesOnly=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=$workdir/known_hosts -P $port)
+ssh_opts=(-i $client -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$workdir/known_hosts -P $port)
 
 # region: empty-dock
 # focus: ls -1 loading-dock
@@ -65,7 +65,12 @@ for crate in crate-lanterns crate-silk; do
   scp -r "${ssh_opts[@]}" $crate ${login}@127.0.0.1:$workdir/loading-dock/
 done
 # endregion: ship-crates
-
+# region: check-crates
+# focus: diff -r
+for crate in crate-lanterns crate-silk; do
+  diff -r "$crate" "loading-dock/$crate"
+done
+# endregion: check-crates
 # region: dock-listing
 # focus: ls -1 loading-dock
 print "== loading dock after:"

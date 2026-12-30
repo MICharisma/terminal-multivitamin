@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Show the caller's nomatch is unchanged",
+      "label": "Check the caller’s nomatch option after listing spares",
       "api": "emulate -L zsh",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "local-fn",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try the empty glob in a subshell so the caller can report the error",
+      "api": "( ... )",
+      "regions": [
+        {
+          "name": "unmatched-glob",
+          "role": "primary"
+        },
+        {
+          "name": "caller-options",
           "role": "setup"
         }
       ]

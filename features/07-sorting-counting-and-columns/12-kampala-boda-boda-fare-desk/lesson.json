@@ -3,7 +3,7 @@
   "source": "route_tally.sh",
   "steps": [
     {
-      "label": "Show paired route columns from the log",
+      "label": "Drop the fare and keep each ride’s pickup and destination",
       "api": "cut -f1,2",
       "regions": [
         {
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "label": "Tally routes with sort and uniq -c",
-      "api": "cut -f1,2 | sort | uniq -c",
+      "label": "Bring matching routes together before counting them",
+      "api": "uniq -c",
       "regions": [
         {
           "name": "route-tally",
@@ -22,6 +22,20 @@
         },
         {
           "name": "route-fields",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Normalize the count padding while preserving the route pair",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "route-display",
+          "role": "primary"
+        },
+        {
+          "name": "route-tally",
           "role": "setup"
         }
       ]

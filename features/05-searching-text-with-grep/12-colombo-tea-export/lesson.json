@@ -3,42 +3,68 @@
   "source": "grade_check.sh",
   "steps": [
     {
-      "label": "Match a whole line with -x",
+      "label": "Read each grade just before the weight, even after a two-word estate",
+      "api": "awk",
+      "regions": [
+        {
+          "name": "grades",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Count BOP without counting BOPF or FBOP",
       "api": "grep -x",
       "regions": [
         {
           "name": "whole-line-grade",
           "role": "primary"
+        },
+        {
+          "name": "grades",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "OR fixed grades with -F -e",
+      "label": "Select three grades for the London buyer",
       "api": "grep -F -e",
       "regions": [
         {
           "name": "fixed-or",
           "role": "primary"
+        },
+        {
+          "name": "whole-line-grade",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Drop Dust with -v",
+      "label": "Drop Dust but keep the broken leaf",
       "api": "grep -v",
       "regions": [
         {
           "name": "invert-dust",
           "role": "primary"
+        },
+        {
+          "name": "fixed-or",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Handle no-match with if grep -q",
+      "label": "Distinguish an absent grade from a search error",
       "api": "grep -q",
       "regions": [
         {
           "name": "no-match-status",
           "role": "primary"
+        },
+        {
+          "name": "invert-dust",
+          "role": "setup"
         }
       ]
     }

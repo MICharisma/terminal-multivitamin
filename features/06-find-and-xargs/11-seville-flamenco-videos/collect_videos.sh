@@ -31,13 +31,16 @@ echo "counted through a pipe: $count (the loop ran in a subshell)"
 # endregion: lost-count
 
 # region: process-substitution
-# focus: done < <(find academia -name '*.mov' -print0)
+# focus: read -r -d ''
 videos=()
 while IFS= read -r -d '' video; do
+# endregion: process-substitution
+  # region: collect-video
+  # focus: videos+=("$video")
   videos+=("$video")
 done < <(find academia -name '*.mov' -print0)
 echo "counted with process substitution: ${#videos[@]}"
-# endregion: process-substitution
+  # endregion: collect-video
 
 # region: flatten-names
 # focus: ${rel//\//__}

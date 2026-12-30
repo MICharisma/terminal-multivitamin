@@ -26,3 +26,8 @@ print "== packed festa-2026.tgz"
 print "== members:"
 tar -tf festa-2026.tgz | sort
 # endregion: list-members
+# region: recover-photo
+# focus: tar -xOf
+tar -xOf festa-2026.tgz album/tavolata.jpg | cmp - album/tavolata.jpg
+print "== the table photo matches the original"
+# endregion: recover-photo

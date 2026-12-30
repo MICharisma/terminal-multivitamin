@@ -1,17 +1,18 @@
 # Homebrew · 08 · Bucharest museum digitization doctor
 
-The National History Museum of Romania's digitization NGO in Bucharest checks the scan-room Mac with `brew doctor` each quarter. Warnings are filtered via process substitution for standup; repairs are a separate ticket.
+The National History Museum of Romania's digitization NGO in Bucharest checks the scan-room Mac with `brew doctor` each quarter. The desk saves both output streams for standup and leaves repairs for a separate ticket.
 
 **What it teaches**
 
-- `brew doctor` prints diagnostics; a healthy prefix still exits 0 with "ready to brew"
-- process substitution `<( )` feeds the doctor log into `grep` without a temp file
-- the museum run is read-only: warnings are listed, nothing is repaired here
+- A warning can arrive on standard error with a nonzero exit code.
+- `grep -Ei` matches the two kinds of warning in the sample log.
+- A clean check, a warning and an unrecognized failure get different reports.
 
 **Lesson steps**
 
-1. Run brew doctor and capture its log (`brew doctor`)
-2. Filter warnings with process substitution (`brew doctor`)
+1. Capture the exit code and both output streams for the scan room (`brew doctor`)
+2. Pick out warning headings and unexpected library files (`grep -Ei`)
+3. Strip the label from each finding and surface unrecognized errors (`${warning#prefix}`)
 
 **Files**
 

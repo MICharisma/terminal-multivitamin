@@ -12,6 +12,7 @@ Checks, for the whole catalog:
     of that region
   - every region a lesson names exists in the source, and every region in the
     source is used by some step
+  - each step leads to a distinct primary region with an exact focus marker
   - every step api is in the feature's covers, and every covers entry is used
 
 Usage: python3 tests/check_metadata.py   (needs `pip install jsonschema`)
@@ -81,6 +82,8 @@ def parse_regions(script: Path) -> dict[str, list[str]]:
     if open_name is not None:
         fail(script, f"region {open_name!r} is never closed")
     for name, focuses in pending_focus.items():
+        if len(focuses) != 1:
+            fail(script, f"region {name!r} needs exactly one focus marker")
         for focus in focuses:
             if not any(focus in code for code in regions[name]):
                 fail(script, f"focus {focus!r} does not appear in region {name!r}")
@@ -106,13 +109,20 @@ def check_example(example: Path, covers: set[str], used_apis: set[str]) -> None:
         fail(example / "lesson.json", f"source is {lesson.get('source')!r}, script is {script.name!r}")
     regions = parse_regions(script)
     referenced = set()
+    primary_steps = {}
     for index, step in enumerate(lesson.get("steps", []), start=1):
         api = step.get("api")
         used_apis.add(api)
         if api not in covers:
             fail(example / "lesson.json", f"step {index} api {api!r} is not in feature.json covers")
-        if not any(r["role"] == "primary" for r in step.get("regions", [])):
-            fail(example / "lesson.json", f"step {index} needs a primary region")
+        targets = [r["name"].split("#")[-1] for r in step.get("regions", []) if r["role"] == "primary"]
+        if len(targets) != 1:
+            fail(example / "lesson.json", f"step {index} needs one primary region")
+        elif targets[0] in primary_steps:
+            first = primary_steps[targets[0]]
+            fail(example / "lesson.json", f"steps {first} and {index} repeat primary {targets[0]!r}")
+        else:
+            primary_steps[targets[0]] = index
         for region in step.get("regions", []):
             name = region["name"].split("#")[-1]
             referenced.add(name)

@@ -13,7 +13,7 @@ A fashion school in Medellín has a lab `dxf_plot` that should override the syst
 
 1. Search PATH with the system bin first (`PATH`)
 2. Prepend the lab bin so it wins (`PATH`)
-3. Plant a stale hash entry and clear it (`hash -r`)
+3. Flush a cached plotter path and restore the system version (`hash -r`)
 
 **Files**
 

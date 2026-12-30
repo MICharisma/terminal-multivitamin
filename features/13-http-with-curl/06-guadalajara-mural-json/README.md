@@ -6,11 +6,14 @@ shot and prints the confirmation body.
 
 **What it teaches**
 
-- `curl --json` POSTs a JSON body and sets Content-Type: application/json
+- `jq -n` builds JSON with quoted text and a numeric panel count
+- `curl --json` posts the record with JSON request and response headers
 
 **Lesson steps**
 
-1. POST the barrio mural fields as JSON (`curl --json`)
+1. Name the wall, district and panel count (`typeset -A`)
+2. Quote two text fields and keep the panel count numeric (`jq -n`)
+3. Submit one JSON object and inspect the registry receipt (`curl --json`)
 
 **Files**
 

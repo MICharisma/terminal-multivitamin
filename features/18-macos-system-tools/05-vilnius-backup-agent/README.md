@@ -12,6 +12,7 @@ A co-op in Vilnius drafts a LaunchAgent that would run a nightly backup. The pli
 
 1. Write the agent plist from a here-document (`here-document`)
 2. Lint the plist with plutil (`plutil -lint`)
+3. Print the load and removal commands without registering an agent (`launchctl bootstrap`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/18-macos-system-tools/05-vilnius-backup-agent/lint_agent.zsh
 tests/run-examples.zsh 05-vilnius-backup-agent
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

@@ -28,7 +28,7 @@
       "regions": [
         {
           "name": "roster-loop",
-          "role": "primary"
+          "role": "setup"
         },
         {
           "name": "roster-end",

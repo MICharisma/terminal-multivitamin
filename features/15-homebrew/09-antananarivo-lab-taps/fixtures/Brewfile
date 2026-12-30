@@ -1,4 +1,4 @@
-tap "homebrew/cask-fonts"
+tap "homebrew/cask"
 tap "dart-lang/dart"
 brew "dart"
 cask "font-fira-code"

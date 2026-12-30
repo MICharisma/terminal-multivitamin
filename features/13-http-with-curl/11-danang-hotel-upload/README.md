@@ -10,7 +10,9 @@ field and desk stamp travel together.
 
 **Lesson steps**
 
-1. Upload the guest card as a multipart folio field (`curl -F`)
+1. Copy the guest card into the front desk’s temporary folder (`cp`)
+2. Send the folio as a file alongside the desk field (`curl -F`)
+3. Check the field name and filename in the hotel’s reply (`while read`)
 
 **Files**
 

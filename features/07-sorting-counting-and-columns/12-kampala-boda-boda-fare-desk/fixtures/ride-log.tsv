@@ -1,6 +1,7 @@
-entebbe-road	jinja-road
-nateete-road	entebbe-road
-wandegeya-ring	entebbe-road
-jinja-road	nateete-road
-entebbe-road	entebbe-road
-wandegeya-ring	jinja-road
+entebbe-road	jinja-road	5000
+nateete-road	entebbe-road	7000
+wandegeya-ring	entebbe-road	5500
+jinja-road	nateete-road	6000
+entebbe-road	entebbe-road	2000
+wandegeya-ring	jinja-road	3500
+entebbe-road	jinja-road	5500

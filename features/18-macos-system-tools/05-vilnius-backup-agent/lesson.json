@@ -25,6 +25,20 @@
           "role": "setup"
         }
       ]
+    },
+    {
+      "label": "Print the load and removal commands without registering an agent",
+      "api": "launchctl bootstrap",
+      "regions": [
+        {
+          "name": "plan-launch",
+          "role": "primary"
+        },
+        {
+          "name": "plutil-lint",
+          "role": "setup"
+        }
+      ]
     }
   ]
 }

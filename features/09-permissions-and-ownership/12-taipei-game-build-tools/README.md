@@ -13,8 +13,8 @@ An indie studio in Taipei gets the build tools for its game "Night Market Runner
 **Lesson steps**
 
 1. Count what came out of the zip executable (`find -perm -0100`)
-2. Walk every file safely, spaces and all (`find -print0`)
-3. Treat files that start with #! as scripts (`#! line`)
+2. Feed the loop file paths without splitting them at spaces (`find -print0`)
+3. Read the first line before adding a file to the list of scripts (`#! line`)
 4. Give every script its execute bit back (`chmod a+x`)
 5. Test before running the release build (`[[ -x ]]`)
 6. See chmod +x follow the umask (`chmod +x`)

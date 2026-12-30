@@ -63,7 +63,7 @@ for logpath in $logpaths; print "  ${logpath:h:h:t}  (${logpath:t})"
 # endregion: modifiers-walk
 
 # region: prompt-escapes
-# focus: ${(%)line}
+# focus: expanded=${(%)line}
 role=api
 line="joynpay ${role} @ ${(P)${:-${role}_host}}  [%D{%Y-%m-%d}]"
 # ${(%)line} expands %D{%Y-%m-%d} to today; pin the printed date so the

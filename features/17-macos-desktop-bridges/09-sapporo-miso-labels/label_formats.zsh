@@ -29,8 +29,12 @@ print "before: aka-miso-label.png format=$before"
 # region: convert-jpeg
 # focus: sips -s format jpeg
 sips -s format jpeg --out aka-miso-label.jpg aka-miso-label.png >/dev/null
+# endregion: convert-jpeg
+# region: verify-format
+# focus: $after == jpeg
 after=$(sips -g format aka-miso-label.jpg | awk '/format:/{print tolower($2)}')
 print "after:  aka-miso-label.jpg format=$after"
-# endregion: convert-jpeg
 
+[[ $before == png && $after == jpeg ]] || { print -u2 "unexpected label format"; exit 1; }
 print "proof ready for the Otaru printer"
+# endregion: verify-format

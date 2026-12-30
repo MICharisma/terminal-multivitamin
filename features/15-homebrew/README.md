@@ -8,8 +8,8 @@ declaring a machine with a `Brewfile` (`brew bundle check`, `brew bundle list`,
 `brew bundle dump`), listing services, and reading `brew doctor` without
 changing the system.
 
-Every scenario stubs `brew` with a fixture script under `$workdir/bin` and a fake
-prefix tree. Nothing is installed, upgraded, or linked outside the temp folder.
+The examples read local Brewfiles or use a fixture script under `$workdir/bin`.
+The sample taps include fictional lab repositories. Nothing is installed, upgraded, or linked outside the temp folder.
 That keeps the examples safe on CI Linux runners and on a real Mac alike.
 
 | Idea | Command | Notes |
@@ -50,8 +50,8 @@ Official references: `man brew`, [docs.brew.sh](https://docs.brew.sh), and
 | 04 | Print lab (art) | `case` router over Brewfile kinds; formula vs cask |
 | 05 | Recording studio (music) | `brew deps`, `brew uses`, associative dependency map |
 | 06 | Shipyard (mechanical) | `brew leaves` vs `brew list`, `comm` set comparison |
-| 07 | Cafe POS (business) | `brew outdated --json`, function with `emulate -L zsh` |
-| 08 | Museum NGO (nonprofit) | `brew doctor` stub, process substitution filter |
+| 07 | Cafe POS (business) | `brew outdated --json=v2`, function with `emulate -L zsh` |
+| 08 | Museum NGO (nonprofit) | `brew doctor` stub, diagnostics and exit codes |
 | 09 | University lab (education) | `brew tap` listing, unique tap array from Brewfile |
 | 10 | SaaS startup (tech) | `brew services list`, status table in an associative array |
 | 11 | Conservatory (music) | `brew bundle dump --file`, diff against the committed Brewfile |

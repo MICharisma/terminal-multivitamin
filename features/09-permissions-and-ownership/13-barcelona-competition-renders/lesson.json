@@ -13,12 +13,20 @@
       ]
     },
     {
-      "label": "List the entries with ls -le",
+      "label": "Read the entry below the ordinary permissions in the long listing",
       "api": "ls -le",
       "regions": [
         {
-          "name": "deny-delete",
+          "name": "list-aces",
           "role": "primary"
+        },
+        {
+          "name": "deny-delete",
+          "role": "setup"
+        },
+        {
+          "name": "inspect-aces",
+          "role": "result"
         }
       ]
     },
@@ -43,6 +51,10 @@
         {
           "name": "inherit",
           "role": "primary"
+        },
+        {
+          "name": "owner-blocked",
+          "role": "setup"
         }
       ]
     },

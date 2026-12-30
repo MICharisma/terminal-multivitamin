@@ -13,8 +13,8 @@
       ]
     },
     {
-      "label": "Resolve HostName/User/IdentityFile and show UseKeychain from the config",
-      "api": "UseKeychain",
+      "label": "Ask the client for the effective host settings without connecting",
+      "api": "ssh -G",
       "regions": [
         {
           "name": "resolve-keychain",
@@ -27,15 +27,33 @@
       ]
     },
     {
-      "label": "Confirm AddKeysToAgent is enabled on the same host",
-      "api": "AddKeysToAgent",
+      "label": "Read the Keychain preference from the configuration itself",
+      "api": "read -r",
       "regions": [
         {
-          "name": "resolve-keychain",
+          "name": "keychain-value",
           "role": "primary"
         },
         {
-          "name": "write-keychain",
+          "name": "resolve-keychain",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the agent setting alongside the resolved account and identity filename",
+      "api": "AddKeysToAgent",
+      "regions": [
+        {
+          "name": "agent-value",
+          "role": "primary"
+        },
+        {
+          "name": "keychain-value",
+          "role": "setup"
+        },
+        {
+          "name": "resolve-keychain",
           "role": "setup"
         }
       ]

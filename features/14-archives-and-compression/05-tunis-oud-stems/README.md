@@ -12,7 +12,7 @@ when the mix needs the uncompressed take again.
 
 **Lesson steps**
 
-1. Measure each stem's byte size before compression (`xz`)
+1. Measure each stem's byte size before compression (`wc -c`)
 2. Compress every stem with xz and confirm each archive is smaller (`xz`)
 3. Decompress the taksim stem when the mix needs the raw take (`xz -d`)
 

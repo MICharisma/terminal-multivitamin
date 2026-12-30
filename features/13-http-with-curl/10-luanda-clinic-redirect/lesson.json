@@ -3,7 +3,7 @@
   "source": "clinic_redirect.zsh",
   "steps": [
     {
-      "label": "See the bare 302 when redirects are not followed",
+      "label": "Inspect the old clinic address without following the move",
       "api": "curl -w",
       "regions": [
         {
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Follow the intake Location with curl -L",
+      "label": "Follow one redirect and save the new intake sheet",
       "api": "curl -L",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "without-follow",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the ward and nurse from the redirected response",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "intake",
+          "role": "primary"
+        },
+        {
+          "name": "follow-redirect",
           "role": "setup"
         }
       ]

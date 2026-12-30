@@ -10,8 +10,9 @@ patient line comes through.
 
 **Lesson steps**
 
-1. See the bare 302 when redirects are not followed (`curl -w`)
-2. Follow the intake Location with curl -L (`curl -L`)
+1. Inspect the old clinic address without following the move (`curl -w`)
+2. Follow one redirect and save the new intake sheet (`curl -L`)
+3. Read the ward and nurse from the redirected response (`read -r`)
 
 **Files**
 

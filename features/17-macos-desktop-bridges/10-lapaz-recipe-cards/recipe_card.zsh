@@ -32,9 +32,13 @@ RECIPE
 # focus: textutil -stdin
 print -r -- "$recipe_text" | textutil -stdin -format txt -convert html -output saltena-card.html
 print "card: saltena-card.html"
+# endregion: stdin-convert
+        # region: title-check
+        # focus: grep -q 'abuela Rosa'
         if grep -q 'abuela Rosa' saltena-card.html; then
           print "html contains the title: yes"
         else
-          print "html contains the title: no"
+  print -u2 "missing title in the HTML card"
+  exit 1
         fi
-# endregion: stdin-convert
+        # endregion: title-check

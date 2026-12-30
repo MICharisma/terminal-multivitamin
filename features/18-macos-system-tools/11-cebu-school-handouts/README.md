@@ -1,17 +1,18 @@
 # macOS system tools · 11 · Cebu school handout metadata
 
-A science teacher in Cebu checks that each handout PDF-as-text carries the right display name before AirDrop. Process substitution builds the path list into a file immediately (`cat < <(...)`); `mdls -raw` then reads each name.
+A science teacher in Cebu checks the science handouts before sharing them over AirDrop. The loop reads each path from an open descriptor and checks its name with `mdls -raw`.
 
 **What it teaches**
 
-- process substitution builds the handout path list (`cat < <(...)`)
-- `mdls -raw -name kMDItemFSName` prints only the value, no key prefix
-- consume `<(...)` immediately; a stored `/dev/fd` goes stale
+- `exec {list}< <(...)` opens a file descriptor for the generated list.
+- `mdls -raw` prints the value of a single attribute.
+- `exec {list}<&-` closes the descriptor once the list is exhausted.
 
 **Lesson steps**
 
-1. Build the handout list with process substitution (`process substitution`)
-2. Print raw FS names with mdls -raw (`mdls -raw`)
+1. Open the science handout list with process substitution (`process substitution`)
+2. Read one complete path at a time from the open descriptor (`IFS= read -r`)
+3. Check each raw name against its path and close the descriptor (`mdls -raw`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/18-macos-system-tools/11-cebu-school-handouts/handout_names.zsh
 tests/run-examples.zsh 11-cebu-school-handouts
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

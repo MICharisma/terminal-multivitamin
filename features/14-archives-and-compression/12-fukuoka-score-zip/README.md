@@ -12,7 +12,8 @@ extracts it back.
 **Lesson steps**
 
 1. Zip the repertoire folder with ditto for Finder (`ditto -c -k`)
-2. Extract the zip with ditto and list the scores (`ditto -x -k`)
+2. Restore the repertoire under a fresh folder (`ditto -x -k`)
+3. Compare each restored score byte for byte with its original (`cmp`)
 
 **Files**
 

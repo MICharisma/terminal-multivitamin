@@ -33,21 +33,21 @@ for card in routes/tuyuk-su.pdf routes/kok-jailau.html routes/big-almaty.gpx; do
     (pdf)
       # region: open-preview
       # focus: open -a Preview
-      if (( headless )); then
-        print "would: open -a Preview -- $card"
-      else
+      if (( ! headless )); then
         open -a Preview -- $card
+      else
+        print "would: open -a Preview -- $card"
       fi
       print "pdf -> Preview: ${card:t}"
       # endregion: open-preview
       ;;
     (html)
       # region: open-file-url
-      # focus: open file://
-      if (( headless )); then
-        print "would: open file://\$workdir/$card"
-      else
+      # focus: open "file://$workdir/$card"
+      if (( ! headless )); then
         open "file://$workdir/$card"
+      else
+        print "would: open file://\$workdir/$card"
       fi
       print "html -> file url: ${card:t}"
       # endregion: open-file-url

@@ -3,17 +3,31 @@
   "source": "course_headers.zsh",
   "steps": [
     {
-      "label": "Probe syllabus and reading-list status lines with HEAD",
-      "api": "curl -I",
+      "label": "Stage a syllabus and a reading list with different media types",
+      "api": "cp",
       "regions": [
         {
-          "name": "head-probe",
+          "name": "stage-course",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Read Content-Type quietly and route each file",
+      "label": "Check both status lines without downloading either book list",
+      "api": "curl -I",
+      "regions": [
+        {
+          "name": "head-probe",
+          "role": "primary"
+        },
+        {
+          "name": "stage-course",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use Content-Type to send each file to the right reader",
       "api": "curl -sI",
       "regions": [
         {

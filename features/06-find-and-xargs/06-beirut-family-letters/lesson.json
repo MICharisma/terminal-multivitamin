@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Rename a batch of scans to .jpg inside one sh -c loop",
+      "label": "Pass each batch to a single shell and build the .jpg target",
       "api": "find -exec sh -c",
       "regions": [
         {
@@ -27,12 +27,20 @@
       ]
     },
     {
-      "label": "Check for an existing target before mv",
+      "label": "Distinguish a change of case from a different scan with the same name",
       "api": "[ -e \"$target\" ]",
       "regions": [
         {
-          "name": "rename-batch",
+          "name": "protect-scan",
           "role": "primary"
+        },
+        {
+          "name": "rename-batch",
+          "role": "setup"
+        },
+        {
+          "name": "after-scans",
+          "role": "result"
         }
       ]
     },
@@ -45,7 +53,7 @@
           "role": "primary"
         },
         {
-          "name": "rename-batch",
+          "name": "after-scans",
           "role": "setup"
         }
       ]

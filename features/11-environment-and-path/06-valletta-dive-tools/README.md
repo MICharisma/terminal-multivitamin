@@ -11,7 +11,7 @@ A dive school in Valletta asks the shell where each tool lives: `command -v` for
 
 **Lesson steps**
 
-1. Locate tools with command -v (`command -v`)
+1. Distinguish the nitrox tool, tank alias and built-in cd (`command -v`)
 2. Classify them with whence -v (`whence -v`)
 3. List every ls on PATH with type -a (`type -a`)
 4. Use which interactively (`which`)

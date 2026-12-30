@@ -12,8 +12,9 @@ options for every crate.
 **Lesson steps**
 
 1. Show the empty loading dock before the crates leave (`scp -r`)
-2. scp -r each crate folder to the loading dock over local sshd (`scp -r`)
-3. List the dock and the contents of each crate (`scp -r`)
+2. Send each crate and its contents to the same loading dock (`scp -r`)
+3. Compare both folder trees with their originals before unpacking (`diff -r`)
+4. List the unpacked files by crate (`scp -r`)
 
 **Files**
 

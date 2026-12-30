@@ -20,7 +20,14 @@ cd -- "$workdir"
 # region: caffeinate-i
 # focus: caffeinate -i
 caffeinate -i zsh -c 'print "tide mark: +0.4m at riva berth 3" > tide-log.txt' &
-wait
-print "watch complete"
-print "$(< tide-log.txt)"
 # endregion: caffeinate-i
+# region: join-watch
+# focus: wait "$watch"
+watch=$!
+wait "$watch"
+print "watch complete"
+# endregion: join-watch
+# region: read-tide
+# focus: $(< tide-log.txt)
+print "$(< tide-log.txt)"
+# endregion: read-tide

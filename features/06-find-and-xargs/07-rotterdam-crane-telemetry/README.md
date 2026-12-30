@@ -11,8 +11,8 @@ At a container terminal on the Maasvlakte, each ship-to-shore crane writes a PLC
 
 **Lesson steps**
 
-1. Detect -printf once and define one listing function (`find -printf`)
-2. Fall back to stat -f on BSD find (`find -exec stat -f {} +`)
+1. Probe for GNU find and request one record per dump (`find -printf`)
+2. Run BSD stat in batches when find lacks -printf (`find -exec stat -f {} +`)
 3. Rank the dumps by size (`sort -rn`)
 4. Pick out the day of the brake trip (`grep`)
 5. Total the dumps per crane in a while-read loop (`while read -r`)

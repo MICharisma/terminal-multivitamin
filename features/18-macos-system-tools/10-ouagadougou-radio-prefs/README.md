@@ -10,8 +10,10 @@ Community radio in Ouagadougou clones a throwaway defaults domain from a mentor 
 
 **Lesson steps**
 
-1. Export the radio domain to a plist (`defaults export`)
-2. Import the plist back after a delete (`defaults import`)
+1. Save the station name and frequency under a disposable domain (`defaults write`)
+2. Export the radio domain to a plist (`defaults export`)
+3. Clear the temporary domain and check that the station is gone (`defaults delete`)
+4. Import the plist back after a delete (`defaults import`)
 
 **Files**
 
@@ -30,4 +32,4 @@ features/18-macos-system-tools/10-ouagadougou-radio-prefs/prefs_roundtrip.zsh
 tests/run-examples.zsh 10-ouagadougou-radio-prefs
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

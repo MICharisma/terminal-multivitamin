@@ -3,12 +3,40 @@
   "source": "harbor_watch.zsh",
   "steps": [
     {
-      "label": "Prevent idle sleep around the watch",
+      "label": "Keep the Mac awake just while the harbour watch logs the tide",
       "api": "caffeinate -i",
       "regions": [
         {
           "name": "caffeinate-i",
           "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Wait for the background watch and propagate a failed reading",
+      "api": "wait $pid",
+      "regions": [
+        {
+          "name": "join-watch",
+          "role": "primary"
+        },
+        {
+          "name": "caffeinate-i",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the completed tide log for berth three",
+      "api": "$(< file)",
+      "regions": [
+        {
+          "name": "read-tide",
+          "role": "primary"
+        },
+        {
+          "name": "join-watch",
+          "role": "setup"
         }
       ]
     }

@@ -42,7 +42,7 @@ echo "== after hash -r: $(gcode_send)"
 # endregion: switch
 
 # region: type-a
-# focus: type -a gcode_send
+# focus: type -a gcode_send |
 PATH="$workdir/cnc/bin:$workdir/laser/bin:/usr/bin:/bin"
 hash -r
 echo "== type -a gcode_send:"

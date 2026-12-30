@@ -3,7 +3,7 @@
   "source": "doctor_filter.zsh",
   "steps": [
     {
-      "label": "Run brew doctor and capture its log",
+      "label": "Capture the exit code and both output streams for the scan room",
       "api": "brew doctor",
       "regions": [
         {
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "label": "Filter warnings with process substitution",
-      "api": "brew doctor",
+      "label": "Pick out warning headings and unexpected library files",
+      "api": "grep -Ei",
       "regions": [
         {
           "name": "filter-warnings",
@@ -22,6 +22,20 @@
         },
         {
           "name": "run-doctor",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Strip the label from each finding and surface unrecognized errors",
+      "api": "${warning#prefix}",
+      "regions": [
+        {
+          "name": "display-warnings",
+          "role": "primary"
+        },
+        {
+          "name": "filter-warnings",
           "role": "setup"
         }
       ]

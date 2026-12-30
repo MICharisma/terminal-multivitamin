@@ -4,14 +4,10 @@
   "steps": [
     {
       "label": "Measure each stem's byte size before compression",
-      "api": "xz",
+      "api": "wc -c",
       "regions": [
         {
           "name": "sizes-before",
-          "role": "setup"
-        },
-        {
-          "name": "xz-each",
           "role": "primary"
         }
       ]

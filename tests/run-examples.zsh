@@ -5,6 +5,7 @@
 #   tests/run-examples.zsh                  run everything this machine can run
 #   tests/run-examples.zsh 02-globbing      only examples whose path contains a filter
 #   tests/run-examples.zsh --macos-only     only scripts marked `# requires: macos`
+#   tests/run-examples.zsh --system-clipboard    exercise the real macOS pasteboard (replaces clipboard)
 #   tests/run-examples.zsh --update [...]   rewrite expected.txt from the current output
 #                                           (read the diff before committing it)
 #
@@ -17,13 +18,14 @@ emulate -R zsh
 setopt extended_glob pipe_fail no_unset
 
 root=${0:A:h:h}
-update=0 macos_only=0 time_limit=60
+update=0 macos_only=0 system_clipboard=0 time_limit=60
 typeset -a filters
 for arg in "$@"; do
   case $arg in
     (--update)     update=1 ;;
+    (--system-clipboard) system_clipboard=1 ;;
     (--macos-only) macos_only=1 ;;
-    (-h|--help)    sed -n '2,15p' $0; exit 0 ;;
+    (-h|--help)    sed -n '2,16p' $0; exit 0 ;;
     (*)            filters+=( $arg ) ;;
   esac
 done
@@ -73,12 +75,23 @@ for example in $root/features/*/*(/); do
   mkdir -p $sandbox/{home,tmp,cwd}
   before=$(snapshot $example)
 
+  # A private pasteboard for each clipboard lesson keeps the user's clipboard intact.
+  example_path=$PATH
+  if (( ! system_clipboard && on_macos )) && grep -Eq 'pb(copy|paste)' "$script"; then
+    : > "$sandbox/home/pasteboard" || exit 1
+    mkdir "$sandbox/bin" || exit 1
+    print -l '#!/bin/sh' 'cat > "$HOME/next" && mv "$HOME/next" "$HOME/pasteboard"' > "$sandbox/bin/pbcopy" || exit 1
+    print -l '#!/bin/sh' 'cat "$HOME/pasteboard"' > "$sandbox/bin/pbpaste" || exit 1
+    chmod +x "$sandbox/bin"/{pbcopy,pbpaste} || exit 1
+    example_path=$sandbox/bin:$PATH
+  fi
+
   # setsid gives the script a process group of its own, so anything it leaves
   # running can be found (pgrep -g) and killed afterwards; alarm survives exec
   # and stops a script that hangs. perl ships with macOS and Ubuntu; pgrep -g
   # is portable, pgrep -s (session) is Linux-only.
   ( cd $sandbox/cwd && umask 022 &&
-    exec env -i HOME=$sandbox/home TMPDIR=$sandbox/tmp PATH=$PATH LC_ALL=C TERM=dumb \
+    exec env -i HOME=$sandbox/home TMPDIR=$sandbox/tmp PATH=$example_path LC_ALL=C TERM=dumb \
       perl -MPOSIX -e 'POSIX::setsid() != -1 or die "setsid: $!\n";
                        alarm shift; exec { $ARGV[0] } @ARGV or die "exec: $!\n"' $time_limit $script
   ) < /dev/null > $sandbox/stdout 2> $sandbox/stderr &

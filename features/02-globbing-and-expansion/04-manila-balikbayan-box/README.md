@@ -12,8 +12,8 @@ A family in Quezon City coordinates balikbayan boxes from relatives in Dubai, To
 
 **Lesson steps**
 
-1. Ask for folders, files, and symlinks by qualifier (`(/)`)
-2. Glob a pattern stored in a variable (`${~pattern}`)
+1. Map each kind of box entry to its own glob qualifier (`(/)`)
+2. Expand one stored pattern at a time and align the results (`${~pattern}`)
 3. Find empty folders by combining qualifiers (`(/^F)`)
 4. Get an empty list instead of an error (`(N)`)
 5. Read only regular files one level down (`(.)`)

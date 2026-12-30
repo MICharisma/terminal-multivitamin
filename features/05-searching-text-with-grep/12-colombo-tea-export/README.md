@@ -4,17 +4,18 @@ A tea export desk in Colombo grades lots as BOP, BOPF, FBOP, OP and Dust. Portab
 
 **What it teaches**
 
-- POSIX `grep` has `-F` `-E` `-i` `-v` `-c` `-l` `-n` `-x`; it does not require GNU extensions
-- `grep -x` matches a whole line only: grade `BOP` does not match `BOPF`
-- `grep -e` in a loop builds an OR of fixed grades without needing `-E` alternation
-- exit status under `set -e` needs `grep … || test $? = 1` (or `if grep`) so "no match" is not a failure
+- `awk` can count backwards from the weight when an estate name contains spaces
+- `grep -x` matches the complete grade and `-c` counts those matches
+- Several `-e` patterns accept any listed grade. Spaces on both sides keep the grade a complete field.
+- `grep -v` leaves out Dust. A status of 1 from `grep -q` means no matches.
 
 **Lesson steps**
 
-1. Match a whole line with -x (`grep -x`)
-2. OR fixed grades with -F -e (`grep -F -e`)
-3. Drop Dust with -v (`grep -v`)
-4. Handle no-match with if grep -q (`grep -q`)
+1. Read each grade just before the weight, even after a two-word estate (`awk`)
+2. Count BOP without counting BOPF or FBOP (`grep -x`)
+3. Select three grades for the London buyer (`grep -F -e`)
+4. Drop Dust but keep the broken leaf (`grep -v`)
+5. Distinguish an absent grade from a search error (`grep -q`)
 
 **Files**
 

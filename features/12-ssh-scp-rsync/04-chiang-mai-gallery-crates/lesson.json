@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "scp -r each crate folder to the loading dock over local sshd",
+      "label": "Send each crate and its contents to the same loading dock",
       "api": "scp -r",
       "regions": [
         {
@@ -27,7 +27,21 @@
       ]
     },
     {
-      "label": "List the dock and the contents of each crate",
+      "label": "Compare both folder trees with their originals before unpacking",
+      "api": "diff -r",
+      "regions": [
+        {
+          "name": "check-crates",
+          "role": "primary"
+        },
+        {
+          "name": "ship-crates",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "List the unpacked files by crate",
       "api": "scp -r",
       "regions": [
         {

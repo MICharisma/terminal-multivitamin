@@ -7,7 +7,7 @@
 #   - `cmd | pbcopy` copies a command's output, ready to paste into Mail or Numbers
 #   - `pbcopy < file` copies a file without opening it; `pbpaste > file` saves the clipboard
 #   - `pbpaste | sort -u | pbcopy` tidies whatever is on the clipboard in place
-#   - saving the clipboard first and restoring it in the `EXIT` trap leaves it as the user had it
+#   - a file preserves trailing newlines when the `EXIT` trap restores the saved text
 set -o errexit -o nounset -o pipefail
 
 if [[ $OSTYPE != darwin* ]]; then
@@ -15,13 +15,19 @@ if [[ $OSTYPE != darwin* ]]; then
   exit 2
 fi
 
-# region: save-clipboard
-# focus: print -rn -- "$saved_clipboard" | pbcopy
-saved_clipboard=$(pbpaste 2>/dev/null || true)
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/snedkeri-norrebro.XXXXXX")
-trap 'print -rn -- "$saved_clipboard" | pbcopy; rm -rf -- "$workdir"' EXIT
-# endregion: save-clipboard
+trap 'rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
+
+# region: save-clipboard
+# focus: pbcopy < saved.txt
+pbpaste > saved.txt
+restore_clipboard() {
+  pbcopy < saved.txt || print -u2 "Could not restore clipboard text"
+  rm -rf -- "$workdir"
+}
+trap restore_clipboard EXIT
+# endregion: save-clipboard
 
 print -l "top    oak        1800 x 450 x 25" \
          "side   oak         720 x 450 x 25" \

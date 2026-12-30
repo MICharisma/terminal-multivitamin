@@ -15,8 +15,8 @@ On a case-insensitive volume, a scan ending in `.JPG` already answers to
 **Lesson steps**
 
 1. Count the names each sh -c call receives, with and without $0 (`find -exec sh -c`)
-2. Rename a batch of scans to .jpg inside one sh -c loop (`find -exec sh -c`)
-3. Check for an existing target before mv (`[ -e "$target" ]`)
+2. Pass each batch to a single shell and build the .jpg target (`find -exec sh -c`)
+3. Distinguish a change of case from a different scan with the same name (`[ -e "$target" ]`)
 4. Write a caption beside each scan with -execdir (`find -execdir`)
 
 **Files**

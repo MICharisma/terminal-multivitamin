@@ -17,7 +17,7 @@ workdir=$(mktemp -d "${TMPDIR:-/tmp}/colombo-tea-auction.XXXXXX")
 trap 'rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 
-lot_line="lot-2184 uva OP1 1.2kg  Rs 1840/kg"
+lot_line="lot-91 uva BOP 2.0t  Rs 1840/kg"
 
 # region: copy-lot
 # focus: pbcopy
@@ -32,7 +32,7 @@ print "board file: $(< lot-board.txt)"
 # endregion: paste-board
 
 # region: replace-clip
-# focus: lot-2185 nuwara-eliya
-print -n -- "lot-2185 nuwara-eliya BOPF 0.8kg  Rs 1920/kg" | pbcopy
+# focus: lot-93 nuwara-eliya
+print -n -- "lot-93 nuwara-eliya OP 0.9t  Rs 1920/kg" | pbcopy
 print "pasteboard now: $(pbpaste)"
 # endregion: replace-clip

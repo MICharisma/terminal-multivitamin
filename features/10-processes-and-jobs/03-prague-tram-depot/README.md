@@ -4,17 +4,18 @@ The night dispatcher at a Prague tram depot checks which trams are still looping
 
 **What it teaches**
 
-- `ps -o pid,ppid,state,command` picks the columns; keep `LC_ALL=C` for a stable header
-- `ps -p $pid` asks about one process; `ps -p $pid,$pid` about several
-- state letters: `S` sleeping, `T` stopped (and `R` running, `Z` zombie)
-- filter with a pid list, never with `ps aux | grep`: that race-matches itself
+- `exec -a` names each tram process for the duration of this exercise
+- `ps -o` selects columns and `ps -p` restricts the report to one or more known PIDs
+- `S` identifies a sleeping job and `T` a stopped one. Wait for the requested state before printing the row.
 
 **Lesson steps**
 
-1. Pick the columns with ps -o (`ps -o`)
-2. Ask about one tram with ps -p (`ps -p`)
-3. Freeze a tram and read state T (`kill -STOP`)
-4. Filter by pid list, never by grep (`ps -p`)
+1. Give each tram a name the dispatcher can recognize in ps (`exec -a`)
+2. Wait until each tram is sleeping before taking a reading (`ps -o state=`)
+3. Read the state and command, then sort by tram name (`ps -o`)
+4. Narrow the list to tram 15 (`ps -p`)
+5. Stop tram 22, observe state T and resume the job (`kill -STOP`)
+6. Count just the processes started for this shift (`ps -p`)
 
 **Files**
 

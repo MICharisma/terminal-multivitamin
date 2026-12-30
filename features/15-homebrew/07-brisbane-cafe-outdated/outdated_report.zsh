@@ -2,9 +2,9 @@
 # Homebrew · 07 · Brisbane cafe POS outdated report
 #
 # Teaches:
-#   - `brew outdated --json=v1` lists formulae with a newer stable version
-#   - a function wrapped in `emulate -L zsh` keeps `setopt` changes local
-#   - the report is read-only: nothing is upgraded on the cafe iPads' host Mac
+#   - `brew outdated --json=v2` puts formulae and casks in separate arrays.
+#   - `emulate -L zsh` keeps the function’s shell options local.
+#   - The checklist compares the first installed version with the available version.
 set -o errexit -o nounset -o pipefail
 
 here=${0:A:h}
@@ -18,20 +18,21 @@ PATH=$workdir/bin:$PATH
 # focus: emulate -L zsh
 report_outdated() {
   emulate -L zsh
-  setopt local_options err_return
-  local json
-  json=$(brew outdated --json=v1)
-  print "$json" | python3 -c '
+  setopt err_return pipe_fail
+  # endregion: report-fn
+
+  # region: formula-report
+  # focus: json.load(sys.stdin)["formulae"]
+  brew outdated --json=v2 | python3 -c '
 import json, sys
-rows = json.load(sys.stdin)
+rows = json.load(sys.stdin)["formulae"]
 if not rows:
     print("all formulae current")
-else:
-    for row in rows:
-        print(f"{row["name"]}: {row["installed_versions"][0]} -> {row["current_version"]}")
+for row in rows:
+    print("{name}: {installed_versions[0]} -> {current_version}".format(**row))
 '
+  # endregion: formula-report
 }
-# endregion: report-fn
 
 # region: run-report
 # focus: report_outdated

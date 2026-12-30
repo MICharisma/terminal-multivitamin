@@ -3,17 +3,17 @@
   "source": "deploy_notes.zsh",
   "steps": [
     {
-      "label": "Build release notes through process substitution",
-      "api": "process substitution",
+      "label": "Write one service per line between the release and migration notes",
+      "api": "print -l",
       "regions": [
         {
-          "name": "process-sub",
+          "name": "render-notes",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Load the pasteboard from that stream",
+      "label": "Feed the release notes to the clipboard through process substitution",
       "api": "pbcopy",
       "regions": [
         {
@@ -21,13 +21,13 @@
           "role": "primary"
         },
         {
-          "name": "process-sub",
+          "name": "render-notes",
           "role": "setup"
         }
       ]
     },
     {
-      "label": "Confirm with pbpaste before Slack",
+      "label": "Read the summary back before pasting it into Slack",
       "api": "pbpaste",
       "regions": [
         {

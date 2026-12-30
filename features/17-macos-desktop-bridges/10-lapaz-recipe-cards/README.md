@@ -12,6 +12,7 @@ The Mamani family in La Paz keeps salteña recipes as Terminal here-documents an
 
 1. Feed the salteña recipe from a here-document (`here-document`)
 2. Convert stdin text to an HTML card (`textutil -stdin`)
+3. Fail the export if the HTML loses the family name (`grep -q`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/17-macos-desktop-bridges/10-lapaz-recipe-cards/recipe_card.zsh
 tests/run-examples.zsh 10-lapaz-recipe-cards
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

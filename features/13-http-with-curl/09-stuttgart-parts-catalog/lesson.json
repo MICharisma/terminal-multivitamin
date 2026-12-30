@@ -3,18 +3,32 @@
   "source": "parts_catalog.zsh",
   "steps": [
     {
-      "label": "Download each sheet with the remote file name",
-      "api": "curl -O",
+      "label": "Choose the bearing and seal sheets before opening the catalog",
+      "api": "array assignment",
       "regions": [
         {
-          "name": "remote-name",
+          "name": "parts-list",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "List the sheets that landed in the workdir",
+      "label": "Keep each supplier filename in the local folder",
       "api": "curl -O",
+      "regions": [
+        {
+          "name": "remote-name",
+          "role": "primary"
+        },
+        {
+          "name": "parts-list",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the downloaded names against the parts list",
+      "api": "ls -1",
       "regions": [
         {
           "name": "list-saved",

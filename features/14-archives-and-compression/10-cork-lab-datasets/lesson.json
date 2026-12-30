@@ -4,14 +4,10 @@
   "steps": [
     {
       "label": "Map each river station to its raw CSV in an associative array",
-      "api": "gzip",
+      "api": "typeset -A",
       "regions": [
         {
           "name": "dataset-table",
-          "role": "setup"
-        },
-        {
-          "name": "gzip-copies",
           "role": "primary"
         }
       ]

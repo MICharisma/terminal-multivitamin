@@ -20,7 +20,7 @@ chmod +x puppeteer.zsh
 
 rehearse() {
   : > worker.pids
-
+  rm -f -- kaspar.ready buratino.ready marionette.ready
   # region: install-trap
   # focus: trap stop_workers EXIT
   stop_workers() {
@@ -40,14 +40,17 @@ rehearse() {
     ./puppeteer.zsh $role &
     print $! >> worker.pids
   done
-  sleep 0.15
+  until [[ -s kaspar.ready && -s buratino.ready && -s marionette.ready ]]; do
+    (( SECONDS < 5 )) || return 1
+    sleep 0.02
+  done
   print "  stage hands up: $(( $(wc -l < worker.pids) ))"
   # endregion: start-workers
 
   if [[ $1 == fail ]]; then
+    print "  rope snaps: return 1, trap must clean up"
     # region: fail-exit
     # focus: return 1
-    print "  rope snaps: return 1, trap must clean up"
     return 1
     # endregion: fail-exit
   fi
@@ -62,8 +65,7 @@ print "== evening rehearsal:"
 rehearse ok
 print "== afternoon rehearsal that fails:"
 rehearse fail || print "  outer shell saw exit $?"
-sleep 0.15
-if pgrep -f 'puppeteer.zsh' >/dev/null; then
+if pgrep -P $$ -f 'puppeteer.zsh' >/dev/null; then
   print "  orphans left behind"
 else
   print "  no puppeteer processes left"

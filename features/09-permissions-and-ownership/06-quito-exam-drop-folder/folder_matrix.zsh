@@ -28,7 +28,7 @@ can_delete() { rm -- $1/borrador.txt && : > $1/borrador.txt }
 # endregion: operations
 
 # region: matrix
-# focus: can_$op $folder 2>/dev/null
+# focus: chmod $mode
 printf '%-6s %-10s' mode ""; printf ' %7s' list enter read create delete; print
 for mode in 700 500 300 100 600 400; do
   folder=entregas-$mode
@@ -37,12 +37,15 @@ for mode in 700 500 300 100 600 400; do
   print "draft" > $folder/borrador.txt
   chmod $mode $folder
   printf '%-6s %-10s' $mode $(ls -ld -- $folder | cut -c1-10)
+# endregion: matrix
+  # region: try-operation
+  # focus: can_$op $folder
   for op in list enter read create delete; do
     if can_$op $folder 2>/dev/null; then printf ' %7s' yes; else printf ' %7s' no; fi
   done
   print
 done
-# endregion: matrix
+  # endregion: try-operation
 
 # region: drop-box
 # focus: chmod 300 buzon

@@ -6,6 +6,8 @@ can show each one with its source highlighted step by step. This is the Terminal
 [RubyLLM Multivitamin](https://github.com/MICharisma/rubyllm-multivitamin) and
 [Stimulus Multivitamin](https://github.com/MICharisma/stimulus-multivitamin).
 
+[Read the highlighted examples](https://micharisma.github.io/terminal-multivitamin/) · [Follow the missing tea lot](https://micharisma.github.io/terminal-multivitamin/#/stories?catalog=terminal&story=auction-board) · [Explore all the stories](https://micharisma.github.io/terminal-multivitamin/#/stories?catalog=terminal)
+
 | Supplement Facts | |
 | --- | --- |
 | Serving size | 1 scenario (one runnable script) |
@@ -30,7 +32,10 @@ technique in the same shape. Names are real (no `foo`, `bar`, or `hello world`).
 
 ## Running the examples safely
 
-Every script is self-contained and only touches a folder it creates for itself:
+For a first run, try `tests/run-examples.zsh 01-lisbon-pastelaria-orders`.
+The runner creates a fresh home, uses a private test clipboard and previews
+interactive desktop actions. The scripts keep their working files in a disposable
+folder like this one.
 
 ```zsh
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/pastelaria-belem.XXXXXX")
@@ -38,14 +43,16 @@ trap 'rm -rf -- "$workdir"' EXIT
 cd -- "$workdir"
 ```
 
-So it is safe to run any script from anywhere:
+To see how the bakery script behaves in your own shell, run it from the repository root.
 
 ```sh
 features/01-navigation-and-files/01-lisbon-pastelaria-orders/christmas_orders.zsh
 ```
 
-Still, read a script before running it. That is a good habit with any script from
-the internet, and here reading it is the lesson. Some more habits that help:
+Read each script before running it directly. The SSH and HTTP exercises use
+local services. Some macOS scripts call Finder, speak aloud or replace the
+system clipboard. The system tools chapter reads machine settings and uses
+temporary preference domains that it removes on exit.
 
 - `zsh -n script.zsh` checks syntax without running commands. (It still tries
   `$(< file)` reads, so it may complain about files that only exist at run time.)
@@ -82,8 +89,9 @@ in bash or POSIX `sh` on purpose, to show where the shells differ.
 
 ## Features
 
-Each feature folder holds thirteen numbered scenarios. Built features link to
-their folder; the rest are planned.
+Each feature folder holds thirteen numbered scenarios. The eighteen stories
+in [stories.json](stories.json) connect examples across chapters. Each stop
+has its own fixtures, so you can start anywhere.
 
 | # | Feature | What it covers | Status |
 | --- | --- | --- | --- |
@@ -106,7 +114,7 @@ their folder; the rest are planned.
 | 17 | [macOS desktop bridges](features/17-macos-desktop-bridges/) | `open` (apps, URLs, `-R`), `pbcopy`/`pbpaste`, `say`, `screencapture`, `osascript`, `sips`, `textutil` | 13 of 13 built (macOS only) |
 | 18 | [macOS system tools](features/18-macos-system-tools/) | `defaults`, `mdfind`/`mdls`, `caffeinate`, `pmset`, `launchctl` and launch agents, `diskutil`, `networksetup` | 13 of 13 built (macOS only) |
 
-Planned titles and contents are proposals; see [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) to add or revise a lesson.
 
 ## Layout
 
@@ -153,8 +161,9 @@ tests/run-examples.zsh globbing   # only paths containing "globbing"
 python3 tests/check_metadata.py   # needs: pip install jsonschema
 ```
 
-Some macOS bridge lessons write the system clipboard. For a private test run,
-put test doubles for `pbcopy` and `pbpaste` on `PATH` before the system tools.
+The runner uses private copies of `pbcopy` and `pbpaste` by default.
+`--system-clipboard` replaces the real pasteboard. The macOS CI job uses it
+on a disposable runner.
 
 The runner gives each script an empty working folder, a fresh `HOME` and `TMPDIR`,
 and `LC_ALL=C`, then checks four things: it exits 0, its output matches

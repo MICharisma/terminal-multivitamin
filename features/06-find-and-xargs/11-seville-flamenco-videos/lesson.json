@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Read NUL-separated names in the current shell",
+      "label": "Read NUL-delimited paths in a loop that stays in this shell",
       "api": "while IFS= read -r -d ''",
       "regions": [
         {
@@ -27,12 +27,16 @@
       ]
     },
     {
-      "label": "Collect the names into a bash 3.2 array",
+      "label": "Append the full path and check the array still has every video",
       "api": "array+=(\"$item\")",
       "regions": [
         {
-          "name": "process-substitution",
+          "name": "collect-video",
           "role": "primary"
+        },
+        {
+          "name": "process-substitution",
+          "role": "setup"
         }
       ]
     },
@@ -45,7 +49,7 @@
           "role": "primary"
         },
         {
-          "name": "process-substitution",
+          "name": "collect-video",
           "role": "setup"
         }
       ]

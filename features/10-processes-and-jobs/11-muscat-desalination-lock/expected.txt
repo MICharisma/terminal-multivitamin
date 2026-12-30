@@ -1,8 +1,6 @@
-== holder says: holding valve-7.lock on fd 11
+== holder says: holding valve-7.lock open
 == who has valve-7.lock open:
   pid=PID
   command=zsh
-  pid=PID
-  command=sleep
-== lsof -t count: 2
+== lsof -t count: 1
 == lock free; removing valve-7.lock

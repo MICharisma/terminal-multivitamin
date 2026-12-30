@@ -40,29 +40,27 @@ done
 # endregion: write-config
 
 # region: resolve-eu
-# focus: ssh -G -F $config staging-eu
-print "== staging-eu"
-ssh -G -F $config staging-eu | while IFS= read -r line; do
-  key=${line%% *}
-  value=${line#* }
-  case $key in
-    (hostname) print "HostName $value" ;;
-    (user) print "User $value" ;;
-    (identityfile) print "IdentityFile ${value:t}" ;;
-  esac
-done
+# focus: ssh -G -F
+show_host() {
+  local alias=$1 line key value
+  print "== $alias"
+  ssh -G -F $config "$alias" | while IFS= read -r line; do
+    key=${line%% *}
+    value=${line#* }
+    case $key in
 # endregion: resolve-eu
+      # region: resolve-us
+      # focus: (identityfile)
+      (hostname) print "HostName $value" ;;
+      (user) print "User $value" ;;
+      (identityfile) print "IdentityFile ${value:t}" ;;
+    esac
+  done
+}
+      # endregion: resolve-us
 
-# region: resolve-us
-# focus: ssh -G -F $config staging-us
-print "== staging-us"
-ssh -G -F $config staging-us | while IFS= read -r line; do
-  key=${line%% *}
-  value=${line#* }
-  case $key in
-    (hostname) print "HostName $value" ;;
-    (user) print "User $value" ;;
-    (identityfile) print "IdentityFile ${value:t}" ;;
-  esac
-done
-# endregion: resolve-us
+# region: user-us
+# focus: show_host staging-us
+show_host staging-eu
+show_host staging-us
+# endregion: user-us

@@ -10,8 +10,9 @@ At the Rangmahal puppet theatre in Jaipur, the call sheet for tonight's show is 
 
 **Lesson steps**
 
-1. Tally cues with sort and uniq -c (`sort | uniq -c`)
-2. Save ranked tallies in a bash 3.2 array (`array+=("$item")`)
+1. Count each cue once and save the alphabetical list (`sort | uniq -c`)
+2. Sort the counts numerically and break ties by cue name (`array+=("$item")`)
+3. Read the first two rows without splitting multiword cues (`${array[@]:offset:length}`)
 
 **Files**
 

@@ -3,17 +3,45 @@
   "source": "spool_agent.zsh",
   "steps": [
     {
-      "label": "Lint the spool agent plist",
-      "api": "plutil -lint",
+      "label": "Create a property list with the print shop’s service label",
+      "api": "plutil -create",
       "regions": [
         {
-          "name": "lint-spool",
+          "name": "draft-spool",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Show the launchctl print target",
+      "label": "Check the completed property list before inspecting the service",
+      "api": "plutil -lint",
+      "regions": [
+        {
+          "name": "lint-spool",
+          "role": "primary"
+        },
+        {
+          "name": "draft-spool",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Build the argument array and confirm the label round-trips",
+      "api": "plutil -insert",
+      "regions": [
+        {
+          "name": "spool-args",
+          "role": "primary"
+        },
+        {
+          "name": "lint-spool",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preview the service target without loading an agent",
       "api": "launchctl print",
       "regions": [
         {

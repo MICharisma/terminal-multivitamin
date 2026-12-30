@@ -1,11 +1,11 @@
 # Processes and jobs · 11 · Muscat desalination plant, finding who holds the valve lock
 
-At a desalination plant outside Muscat, a valve lock file must not be removed while anyone holds it open. A child keeps a file descriptor on the lock with `exec {fd}<>`, `lsof` names the holders, and only after `TERM` does the script delete the file.
+At a desalination plant outside Muscat, a valve lock file must not be removed while anyone holds it open. A child keeps a file descriptor on the lock with `exec {fd}<>`, `lsof` names the holders, and only after `TERM` does the script delete the file. The two processes coordinate over a pipe. This exercise inspects open descriptors. Use a locking primitive for real mutual exclusion.
 
 **What it teaches**
 
 - `lsof filename` lists every process that has that file open
-- hold a lock by keeping a file descriptor open: `exec {fd}<>lock` in a child
+- the child opens a marker file with `exec {fd}<>` and announces readiness
 - `lsof -t file` prints just the pid, handy for scripts
 - after the holder exits, `lsof` finds nobody; delete the lock file only then
 

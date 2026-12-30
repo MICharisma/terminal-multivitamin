@@ -11,13 +11,15 @@ board. The clerk pulls it once with `curl -sS -o` so the body lands in
 
 **Lesson steps**
 
-1. Save the Saturday timetable into ferry-saturday.txt (`curl -o`)
-2. Fetch quietly with -sS so only the body lands in the file (`curl -sS`)
+1. Read the port the ferry desk opened on this machine (`read -p`)
+2. Save Saturday’s crossings under a local filename (`curl -o`)
+3. Read the header and the first sailing from the saved timetable (`head -n`)
 
 **Files**
 
 | File | Role |
 | --- | --- |
+| [`serve_static.py`](../serve_static.py) | Local server for the copied files |
 | [`ferry_timetable.zsh`](ferry_timetable.zsh) | The runnable script, with `# region:` markers for the lesson steps |
 | [`fixtures/saturday.txt`](fixtures/saturday.txt) | Sample crossing sheet served by the local http.server |
 | [`lesson.json`](lesson.json) | Lesson steps for multivitamin-web: label, command, and highlighted regions |

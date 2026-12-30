@@ -13,7 +13,7 @@ A fab lab in Penang switches between laser and CNC `gcode_send` tools in bash. A
 
 1. Point PATH at the laser tools (`PATH`)
 2. See gcode_send land in the hash table (`hash`)
-3. Plant a stale hash entry and clear it (`hash -p`)
+3. Clear the laser sender from Bash’s cache after switching to CNC (`hash -p`)
 4. List every match with type -a (`type -a`)
 
 **Files**

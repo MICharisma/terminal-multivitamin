@@ -1,7 +1,7 @@
-tap:     "homebrew/cask-fonts"
+tap:     "cohort/tools"
 formula: "git"
 formula: "node"
 formula: "postgresql@16"
 cask:    "visual-studio-code"
 cask:    "figma"
-== cohort laptop still needs: 1 taps, 3 formulae, 2 casks (1 comments/blank)
+== cohort laptop requirements: taps=1 formulae=3 casks=2 skipped=1

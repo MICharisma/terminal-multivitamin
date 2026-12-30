@@ -11,9 +11,10 @@ The ferry desk in Auckland starts berth checks for Waiheke, Devonport, and Baysw
 
 **Lesson steps**
 
-1. Start the checks in launch order (`&`)
-2. Wait in timetable order and read each exit status (`wait $pid`)
-3. Refuse wait on a pid that is not a child (`wait`)
+1. Write a berth result and return the check’s exit code (`exit`)
+2. Launch Waiheke first and save each sailing’s process ID by name (`$!`)
+3. Wait in timetable order and read each exit status (`wait $pid`)
+4. Refuse wait on a pid that is not a child (`wait 1`)
 
 **Files**
 

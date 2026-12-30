@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Try every operation against six folder modes",
+      "label": "Give each exam folder a different combination of mode bits",
       "api": "folder mode matrix",
       "regions": [
         {
@@ -27,12 +27,20 @@
       ]
     },
     {
-      "label": "See that w does nothing without x",
+      "label": "Compare create and delete on folders with and without search permission",
       "api": "folder r w x",
       "regions": [
         {
-          "name": "matrix",
+          "name": "try-operation",
           "role": "primary"
+        },
+        {
+          "name": "operations",
+          "role": "setup"
+        },
+        {
+          "name": "matrix",
+          "role": "setup"
         }
       ]
     },
@@ -45,7 +53,7 @@
           "role": "primary"
         },
         {
-          "name": "matrix",
+          "name": "try-operation",
           "role": "setup"
         }
       ]

@@ -11,8 +11,9 @@ names through `--data-urlencode` so spaces and apostrophes survive.
 
 **Lesson steps**
 
-1. Post a soundcheck hold with plain -d fields (`curl -d`)
-2. Encode each artist name from the plan file (`--data-urlencode`)
+1. Hold one soundcheck seat with simple fields (`curl -d`)
+2. Read the artist, night and seats from each line of the plan (`read -r`)
+3. Keep spaces and the apostrophe in the submitted artist name (`--data-urlencode`)
 
 **Files**
 

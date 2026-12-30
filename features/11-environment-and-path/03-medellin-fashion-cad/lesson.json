@@ -27,12 +27,16 @@
       ]
     },
     {
-      "label": "Plant a stale hash entry and clear it",
+      "label": "Flush a cached plotter path and restore the system version",
       "api": "hash -r",
       "regions": [
         {
           "name": "stale-hash",
           "role": "primary"
+        },
+        {
+          "name": "lab-first",
+          "role": "setup"
         }
       ]
     }

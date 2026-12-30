@@ -3,17 +3,31 @@
   "source": "catalog_queries.zsh",
   "steps": [
     {
-      "label": "Walk shelf and query pairs",
-      "api": "${(kv)array}",
+      "label": "Choose a text query for woodblocks and a filename query for thangkas",
+      "api": "typeset -A",
       "regions": [
         {
-          "name": "kv-queries",
+          "name": "shelf-queries",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Run each catalog query with mdfind",
+      "label": "Copy each query with its shelf key",
+      "api": "${(kv)array}",
+      "regions": [
+        {
+          "name": "kv-queries",
+          "role": "primary"
+        },
+        {
+          "name": "shelf-queries",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Run both searches inside the sample archive only",
       "api": "mdfind",
       "regions": [
         {

@@ -13,8 +13,8 @@ A physics lecturer at a university in Quito wants a hand-in folder for a midterm
 **Lesson steps**
 
 1. Write one small test per folder operation (`folder r w x`)
-2. Try every operation against six folder modes (`folder mode matrix`)
-3. See that w does nothing without x (`folder r w x`)
+2. Give each exam folder a different combination of mode bits (`folder mode matrix`)
+3. Compare create and delete on folders with and without search permission (`folder r w x`)
 4. Hand in exams through a -wx drop box (`chmod 300`)
 
 **Files**

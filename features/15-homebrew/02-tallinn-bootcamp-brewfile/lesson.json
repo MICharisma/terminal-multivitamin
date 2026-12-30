@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Classify taps, formulae, and casks from the Brewfile",
+      "label": "Count each kind of entry and strip its keyword for the report",
       "api": "Brewfile",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "read-brewfile",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Report the laptop requirements separately from skipped lines",
+      "api": "typeset -i",
+      "regions": [
+        {
+          "name": "audit-count",
+          "role": "primary"
+        },
+        {
+          "name": "classify-lines",
           "role": "setup"
         }
       ]

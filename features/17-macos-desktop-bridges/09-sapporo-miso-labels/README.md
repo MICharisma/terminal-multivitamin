@@ -12,6 +12,7 @@ A family miso brewery near Sapporo ships jar labels as PNG and needs JPEG proofs
 
 1. Read the master label's format (`sips -g`)
 2. Convert a copy to JPEG for the printer (`sips -s format`)
+3. Check the proof’s actual format before sending it to print (`[[ ... ]]`)
 
 **Files**
 
@@ -31,4 +32,4 @@ features/17-macos-desktop-bridges/09-sapporo-miso-labels/label_formats.zsh
 tests/run-examples.zsh 09-sapporo-miso-labels
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

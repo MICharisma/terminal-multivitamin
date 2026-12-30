@@ -29,7 +29,16 @@ report() {
   local mode=$(ls -l -- $recipe 2>/dev/null | cut -c1-10)
   print "  ${1}: ${mode:-file is gone}, first line: ${$(head -n 1 -- $recipe 2>/dev/null):-(none)}"
 }
+# region: restore-original
+# focus: cp -- archive/thieboudienne.txt
 
+restore_original() {
+  rm -f -- $recipe
+  cp -- archive/thieboudienne.txt $recipe
+  chmod a-w $recipe
+}
+
+# endregion: restore-original
 # region: lock-file
 # focus: chmod a-w $recipe
 cp -- archive/thieboudienne.txt $recipe
@@ -46,7 +55,7 @@ chmod a-w $recipe
     report "cousin Ousmane's append was refused"
   fi
 } always {
-  rm -f -- $recipe && cp -- archive/thieboudienne.txt $recipe && chmod a-w $recipe
+  restore_original
 }
 # endregion: append-fails
 
@@ -57,7 +66,7 @@ chmod a-w $recipe
   mv -f thieboudienne.new $recipe
   report "nephew Cheikh replaced it with mv"
 } always {
-  rm -f -- $recipe && cp -- archive/thieboudienne.txt $recipe && chmod a-w $recipe
+  restore_original
 }
 # endregion: replace-works
 
@@ -67,7 +76,7 @@ chmod a-w $recipe
   rm -- $recipe < /dev/null
   report "rm without a terminal did not ask"
 } always {
-  rm -f -- $recipe && cp -- archive/thieboudienne.txt $recipe && chmod a-w $recipe
+  restore_original
 }
 # endregion: delete-works
 

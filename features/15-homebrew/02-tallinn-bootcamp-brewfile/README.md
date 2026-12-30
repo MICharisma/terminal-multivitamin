@@ -11,7 +11,8 @@ The kood/Jõhvi web track in Tallinn ships each cohort a Brewfile. Before imagin
 **Lesson steps**
 
 1. Walk each Brewfile line without word-splitting (`while IFS= read -r`)
-2. Classify taps, formulae, and casks from the Brewfile (`Brewfile`)
+2. Count each kind of entry and strip its keyword for the report (`Brewfile`)
+3. Report the laptop requirements separately from skipped lines (`typeset -i`)
 
 **Files**
 

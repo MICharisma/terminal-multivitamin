@@ -2,15 +2,19 @@
 
 The Colombo tea warehouse API answers 503 twice while the lot sheet is still
 printing, then returns the Nuwara Eliya grade line. `curl --retry` keeps asking
-until the 200 lands; a subshell pipes the final body into the report.
+until the 200 lands. The desk prints the grade from the saved response.
 
 **What it teaches**
 
-- `curl --retry` repeats the request after transient HTTP failures (503 here)
+- `curl --retry` handles the two temporary 503 responses
+- `--retry-delay` sets the interval and `--retry-max-time` limits when a retry can start
+- `-o lot.txt` leaves the successful response ready for the auction desk
 
 **Lesson steps**
 
-1. Retry the flaky warehouse until the lot sheet arrives (`curl --retry`)
+1. Limit how long the desk keeps retrying a busy warehouse (`--retry-max-time`)
+2. Request the lot sheet through two temporary 503 responses (`curl --retry`)
+3. Read the final grade from the successful response (`$(< file)`)
 
 **Files**
 

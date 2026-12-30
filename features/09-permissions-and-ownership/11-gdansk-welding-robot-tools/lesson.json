@@ -3,32 +3,44 @@
   "source": "install_tools.sh",
   "steps": [
     {
-      "label": "Read the install plan from a here-doc manifest",
+      "label": "Read a manifest row into mode, kind, source and destination",
       "api": "while read -r",
       "regions": [
         {
           "name": "manifest",
           "role": "primary"
+        },
+        {
+          "name": "plan",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Create folders with exact modes",
+      "label": "Create the cabinet directories with their exact modes",
       "api": "install -d -m",
       "regions": [
         {
-          "name": "manifest",
+          "name": "dest-dir",
           "role": "primary"
+        },
+        {
+          "name": "manifest",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Copy files and set their modes in one step",
+      "label": "Install each tool or configuration file with the requested mode",
       "api": "install -m",
       "regions": [
         {
-          "name": "manifest",
+          "name": "tool-mode",
           "role": "primary"
+        },
+        {
+          "name": "manifest",
+          "role": "setup"
         },
         {
           "name": "verify",
@@ -45,7 +57,7 @@
           "role": "primary"
         },
         {
-          "name": "manifest",
+          "name": "tool-mode",
           "role": "setup"
         }
       ]
@@ -57,6 +69,10 @@
         {
           "name": "cp-compared",
           "role": "primary"
+        },
+        {
+          "name": "run-installed",
+          "role": "setup"
         }
       ]
     }

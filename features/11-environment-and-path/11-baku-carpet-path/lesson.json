@@ -27,12 +27,16 @@
       ]
     },
     {
-      "label": "Locate tools with command -v",
+      "label": "Look up the system listing tool and the workshop knot counter",
       "api": "command -v",
       "regions": [
         {
           "name": "command-v",
           "role": "primary"
+        },
+        {
+          "name": "restore",
+          "role": "setup"
         }
       ]
     }

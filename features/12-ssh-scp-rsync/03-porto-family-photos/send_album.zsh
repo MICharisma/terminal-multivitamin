@@ -52,7 +52,10 @@ for _ in {1..50}; do
   sleep 0.05
 done
 
+# region: host-options
+# focus: StrictHostKeyChecking=accept-new
 ssh_opts=(-i $client -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$workdir/known_hosts -P $port)
+# endregion: host-options
 
 # region: before-inbox
 # focus: ls -1 avo-inbox
@@ -66,7 +69,7 @@ scp "${ssh_opts[@]}" fotos-douro/barco-rabelo.jpg ${login}@127.0.0.1:$workdir/av
 # endregion: scp-photo
 
 # region: known-hosts
-# focus: UserKnownHostsFile
+# focus: -s $workdir/known_hosts
 print "== UserKnownHostsFile: known_hosts"
 print "== known hosts recorded: $([[ -s $workdir/known_hosts ]] && print yes || print no)"
 print "== StrictHostKeyChecking: accept-new"

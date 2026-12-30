@@ -3,7 +3,7 @@
   "source": "ticket_form.zsh",
   "steps": [
     {
-      "label": "Post a soundcheck hold with plain -d fields",
+      "label": "Hold one soundcheck seat with simple fields",
       "api": "curl -d",
       "regions": [
         {
@@ -13,7 +13,21 @@
       ]
     },
     {
-      "label": "Encode each artist name from the plan file",
+      "label": "Read the artist, night and seats from each line of the plan",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "read-plan",
+          "role": "primary"
+        },
+        {
+          "name": "post-fields",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep spaces and the apostrophe in the submitted artist name",
       "api": "--data-urlencode",
       "regions": [
         {
@@ -21,7 +35,7 @@
           "role": "primary"
         },
         {
-          "name": "post-fields",
+          "name": "read-plan",
           "role": "setup"
         }
       ]

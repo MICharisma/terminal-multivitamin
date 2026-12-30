@@ -12,9 +12,9 @@ The welding cell at a Gdańsk shipyard runs two calibration scripts on its robot
 
 **Lesson steps**
 
-1. Read the install plan from a here-doc manifest (`while read -r`)
-2. Create folders with exact modes (`install -d -m`)
-3. Copy files and set their modes in one step (`install -m`)
+1. Read a manifest row into mode, kind, source and destination (`while read -r`)
+2. Create the cabinet directories with their exact modes (`install -d -m`)
+3. Install each tool or configuration file with the requested mode (`install -m`)
 4. Run the installed tools (`install -m`)
 5. Compare with cp, which keeps the source mode (`cp`)
 

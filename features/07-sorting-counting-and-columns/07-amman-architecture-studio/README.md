@@ -10,8 +10,9 @@ Jabal Al-Weibdeh studio measures tower and plaza facades in a tab-separated log 
 
 **Lesson steps**
 
-1. Print an aligned table from the TSV (`column -t`)
-2. Repeat with an explicit tab separator (`column -t -s $'\t'`)
+1. Choose the column separator inside the layout function (`column -s`)
+2. Check how the default separator breaks up a two-word site (`column -t`)
+3. Keep Jabal Lweibdeh together by splitting only at tabs (`column -t -s $'\t'`)
 
 **Files**
 

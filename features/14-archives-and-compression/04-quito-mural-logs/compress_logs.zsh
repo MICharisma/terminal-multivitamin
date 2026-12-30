@@ -25,10 +25,13 @@ done
 # endregion: gzip-each
 
 # region: gunzip-one
-# focus: gzip -d journals/panel-b.log.gz
+# focus: gzip -d
 gzip -d journals/panel-b.log.gz
 print "== reopened panel-b:"
 print "  $(< journals/panel-b.log)"
-print "== still compressed:"
-ls -1 journals
 # endregion: gunzip-one
+# region: remaining
+# focus: *.gz
+print "== still compressed:"
+print -rl -- journals/*.gz(:t)
+# endregion: remaining

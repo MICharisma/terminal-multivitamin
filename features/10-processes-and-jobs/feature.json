@@ -2,6 +2,7 @@
   "feature": "processes-and-jobs",
   "title": "Processes and jobs",
   "covers": [
+    "$!",
     "%?string",
     "%n",
     "&",
@@ -9,6 +10,7 @@
     "caffeinate -w",
     "exec -a",
     "exec {fd}<>",
+    "exit",
     "jobs -l",
     "kill -- -pgid",
     "kill -HUP",
@@ -23,6 +25,7 @@
     "pkill",
     "ps -o",
     "ps -o pgid=",
+    "ps -o state=",
     "ps -p",
     "return",
     "setsid",
@@ -30,6 +33,7 @@
     "trap",
     "trap EXIT",
     "wait",
-    "wait $pid"
+    "wait $pid",
+    "wait 1"
   ]
 }

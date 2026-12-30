@@ -2,6 +2,8 @@
   "feature": "homebrew",
   "title": "Homebrew",
   "covers": [
+    "${line%% *}",
+    "${warning#prefix}",
     "()",
     "Brewfile",
     "PATH",
@@ -17,14 +19,18 @@
     "brew info --json=v1",
     "brew leaves",
     "brew list",
-    "brew outdated --json",
+    "brew outdated --json=v2",
     "brew services list",
     "brew tap",
     "brew uses",
     "case",
     "comm",
+    "diff -u",
     "emulate -L zsh",
+    "grep -Ei",
+    "report_outdated",
     "typeset -A",
+    "typeset -i",
     "while IFS= read -r"
   ]
 }

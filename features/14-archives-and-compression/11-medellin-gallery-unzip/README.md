@@ -12,7 +12,7 @@ just that member onto the wall.
 **Lesson steps**
 
 1. List exhibition.zip members by name only (`unzip -Z1`)
-2. Pick the Comuna 13 mural with a case router (`unzip`)
+2. Pick the Comuna 13 mural with a case router (`case`)
 3. Extract only the chosen print onto the wall (`unzip`)
 
 **Files**

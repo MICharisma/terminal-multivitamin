@@ -4,14 +4,14 @@ EAFIT's conservatory lab in Medellín keeps a committed Brewfile for practice-ro
 
 **What it teaches**
 
-- `brew bundle dump --file PATH --force` writes a Brewfile from what is installed
-- dumping into the temp folder keeps the repo's committed Brewfile untouched
-- `diff` shows drift between the committed file and the live machine
+- The dump goes to a temporary copy, leaving the original Brewfile intact.
+- `diff` returns 0 for identical files, 1 for differences and a higher value for an error.
 
 **Lesson steps**
 
-1. Dump the live machine's Brewfile into the temp folder (`brew bundle dump`)
-2. Diff the dump against the committed Brewfile (`brew bundle dump`)
+1. Write the practice room’s live inventory to a separate file (`brew bundle dump`)
+2. Find the extra formula in the live Brewfile (`diff -u`)
+3. Distinguish a match, a difference and a failed comparison (`case`)
 
 **Files**
 

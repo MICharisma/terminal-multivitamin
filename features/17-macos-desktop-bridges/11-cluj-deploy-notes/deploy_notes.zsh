@@ -3,9 +3,9 @@
 # macOS desktop bridges · 11 · Cluj-Napoca deploy notes on the pasteboard
 #
 # Teaches:
-#   - process substitution `<(...)` exposes a command's output as a file
-#   - `pbcopy < <(print ...)` loads the pasteboard without a leftover notes file
-#   - `pbpaste` confirms the deploy summary before anyone hits paste in Slack
+#   - `print -l` writes one service name per line
+#   - `pbcopy < <(release_notes)` reads the summary without a temporary notes file
+#   - `pbpaste` displays what the next paste will contain
 set -o errexit -o nounset -o pipefail
 
 if [[ $OSTYPE != darwin* ]]; then
@@ -20,20 +20,19 @@ cd -- "$workdir"
 release=2026.11.26-transilvania
 services=( api-gateway billing-worker )
 
-# region: process-sub
-# focus: <(
-# Consume the /dev/fd from process substitution immediately; do not store it.
-pbcopy < <(
+# region: render-notes
+# focus: print -l -- $services
+release_notes() {
   print "release: $release"
   print "services:"
   print -l -- $services
   print "migrate: yes"
-)
-# endregion: process-sub
+}
+# endregion: render-notes
 
 # region: copy-notes
-# focus: pbcopy
-# The copy already ran via `pbcopy < <(...)` above.
+# focus: pbcopy < <(release_notes)
+pbcopy < <(release_notes)
 print "deploy notes copied with pbcopy"
 # endregion: copy-notes
 

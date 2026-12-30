@@ -10,13 +10,15 @@ same flags stream the recipe to stdout.
 
 **Lesson steps**
 
-1. Fail loud when the recipe card is still missing (`curl -fsSL`)
-2. Fetch auntie Mei's laksa card once it is posted (`curl -fsSL`)
+1. Place just the laksa card on the kitchen board (`cp`)
+2. Distinguish a missing recipe from a failed connection (`curl -fsSL`)
+3. Stream the available recipe one ingredient at a time (`while read`)
 
 **Files**
 
 | File | Role |
 | --- | --- |
+| [`serve_static.py`](../serve_static.py) | Local server for the copied files |
 | [`family_recipe.zsh`](family_recipe.zsh) | The runnable script, with `# region:` markers for the lesson steps |
 | [`fixtures/laksa-nyonya.txt`](fixtures/laksa-nyonya.txt) | The family recipe text |
 | [`lesson.json`](lesson.json) | Lesson steps for multivitamin-web: label, command, and highlighted regions |

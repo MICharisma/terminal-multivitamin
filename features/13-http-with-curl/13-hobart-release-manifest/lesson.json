@@ -3,31 +3,31 @@
   "source": "release_manifest.zsh",
   "steps": [
     {
-      "label": "Fetch the manifest with -fsSL and auth headers",
-      "api": "curl -fsSL",
+      "label": "Keep the sample bearer value and the requested media type in separate headers",
+      "api": "curl -H",
       "regions": [
         {
-          "name": "fetch-manifest",
+          "name": "release-headers",
           "role": "primary"
         }
       ]
     },
     {
-      "label": "Send Authorization and Accept headers",
-      "api": "curl -H",
+      "label": "Write the manifest to a file and fail if the request is refused",
+      "api": "curl -fsSL",
       "regions": [
         {
           "name": "fetch-manifest",
           "role": "primary"
         },
         {
-          "name": "write-status",
-          "role": "result"
+          "name": "release-headers",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Capture the HTTP status with -w while saving the body",
+      "label": "Capture only the HTTP status in the shell variable",
       "api": "curl -w",
       "regions": [
         {
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "label": "List active release channels with jq",
+      "label": "List the name and version of each active channel",
       "api": "jq -r",
       "regions": [
         {

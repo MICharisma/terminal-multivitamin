@@ -123,6 +123,7 @@ Follow the multivitamin format (the same one rubyllm-multivitamin uses):
   sentence in the scenario's words), an `api` (the command, flag, or idiom), and
   `regions` with a `role`: `primary` (the step's own code), `setup` (what it
   builds on), or `result` (where its effect shows).
+- Give each step its own `primary` region. Reference a prior command as `setup` or a later check as `result`. Put the focus on the command itself so a printed heading cannot take its place.
 - Every step's `api` must appear in the feature's `feature.json` `covers`, and every
   `covers` entry must be taught by some step. Keep `covers` sorted.
 - Every region in the script must be used by a step.

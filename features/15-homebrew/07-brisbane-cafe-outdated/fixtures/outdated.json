@@ -1,14 +1,29 @@
-[
-  {
-    "name": "node",
-    "installed_versions": ["22.11.0"],
-    "current_version": "22.14.0",
-    "pinned": false
-  },
-  {
-    "name": "postgresql@16",
-    "installed_versions": ["16.4"],
-    "current_version": "16.6",
-    "pinned": false
-  }
-]
+{
+  "formulae": [
+    {
+      "name": "node",
+      "installed_versions": [
+        "22.11.0"
+      ],
+      "current_version": "22.14.0",
+      "pinned": false
+    },
+    {
+      "name": "postgresql@16",
+      "installed_versions": [
+        "16.4"
+      ],
+      "current_version": "16.6",
+      "pinned": false
+    }
+  ],
+  "casks": [
+    {
+      "name": "example-kiosk",
+      "installed_versions": [
+        "1.2"
+      ],
+      "current_version": "1.3"
+    }
+  ]
+}

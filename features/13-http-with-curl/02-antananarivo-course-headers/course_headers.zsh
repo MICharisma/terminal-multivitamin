@@ -7,35 +7,43 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/antananarivo-course.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
+# region: stage-course
+# focus: syllabus.json
 mkdir -p www
 cp "${0:A:h}/fixtures/syllabus.json" www/syllabus.json
 cp "${0:A:h}/fixtures/reading-list.txt" www/reading-list.txt
+# endregion: stage-course
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$workdir/www" &
+coproc python3 "${0:A:h:h}/serve_static.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
 
 # region: head-probe
-# focus: curl -I
+# focus: curl -q -I
 print "== status lines"
-curl -I "$base/syllabus.json" 2>/dev/null | tr -d '\r' | head -n 1 | sed 's/^/  /'
-curl -I "$base/reading-list.txt" 2>/dev/null | tr -d '\r' | head -n 1 | sed 's/^/  /'
+for asset in syllabus.json reading-list.txt; do
+  curl -q -I "$base/$asset" 2>/dev/null | awk 'NR == 1 {sub(/\r$/, ""); print "  " $0}'
+done
 # endregion: head-probe
 
 # region: branch-type
-# focus: curl -sI
+# focus: curl -q -sI
 print "== route by content-type"
 for asset in syllabus.json reading-list.txt; do
-  ctype=$(curl -sI "$base/$asset" | tr -d '\r' | awk -F': ' 'tolower($1)=="content-type" {print tolower($2); exit}')
+  ctype=$(curl -q -sI "$base/$asset" | tr -d '\r' | awk -F': ' 'tolower($1)=="content-type" {print tolower($2); exit}')
   case $ctype in
     (application/json*) print "  $asset -> parse as json ($ctype)" ;;
     (text/plain*)       print "  $asset -> show as text ($ctype)" ;;

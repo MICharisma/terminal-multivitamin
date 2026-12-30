@@ -26,14 +26,17 @@ printf 'cd "build scripts" && ./"release build.sh"\n' > night-market-runner/READ
 echo "== executable after unzip: $(find night-market-runner -type f -perm -0100 | wc -l | tr -d ' ') files"
 # endregion: what-unzip-gave
 
-# region: find-scripts
-# focus: while IFS= read -r -d '' file
+# region: script-line
+# focus: == '#!'*
 scripts=()
 while IFS= read -r -d '' file; do
   IFS= read -r first_line < "$file" || true
   if [[ $first_line == '#!'* ]]; then
     scripts+=( "$file" )
   fi
+# endregion: script-line
+# region: find-scripts
+# focus: -print0
 done < <(find night-market-runner -type f -print0)
 # endregion: find-scripts
 

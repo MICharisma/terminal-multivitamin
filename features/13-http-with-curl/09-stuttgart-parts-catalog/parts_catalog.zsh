@@ -7,32 +7,39 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/stuttgart-parts.XXXXXX")
-trap 'kill ${server_pid:-} 2>/dev/null; rm -rf -- "$workdir"' EXIT
+server_pid=
+cleanup() {
+  if [[ -n $server_pid ]]; then
+    kill "$server_pid" 2>/dev/null || true
+    wait "$server_pid" 2>/dev/null || true
+  fi
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
 cd -- "$workdir"
 
 mkdir -p www/catalog
 cp "${0:A:h}/fixtures/bearing-6204.txt" www/catalog/bearing-6204.txt
 cp "${0:A:h}/fixtures/seal-nitrile.txt" www/catalog/seal-nitrile.txt
 
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0)); print(s.getsockname()[1]); s.close()')
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$workdir/www" &
+coproc python3 "${0:A:h:h}/serve_static.py"
 server_pid=$!
-for _ in {1..50}; do
-  python3 -c "import socket; s=socket.socket(); s.settimeout(0.1); s.connect(('127.0.0.1',$port))" 2>/dev/null && break
-  sleep 0.05
-done
-
+read -p -t 5 port || { print -u2 "The local server did not start"; exit 1; }
+export no_proxy=127.0.0.1
 base="http://127.0.0.1:${port}"
+# region: parts-list
+# focus: parts=
 parts=(bearing-6204.txt seal-nitrile.txt)
+# endregion: parts-list
 
 # region: remote-name
-# focus: curl -sS -O
+# focus: curl -q -fsS -O
 print "== catalog downloads"
 () {
   emulate -L zsh
   local part
   for part in "$@"; do
-    curl -sS -O "$base/catalog/$part"
+    curl -q -fsS -O "$base/catalog/$part"
     print "  saved ${part:t}"
   done
 } $parts

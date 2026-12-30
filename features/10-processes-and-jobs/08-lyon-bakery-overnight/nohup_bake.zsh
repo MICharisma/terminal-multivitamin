@@ -31,7 +31,10 @@ chmod +x overnight_bake.zsh
 nohup ./overnight_bake.zsh > bake.log 2>&1 &
 workers+=( $! )
 bake=$workers[-1]
-sleep 0.2
+until grep -q '^dough folded$' bake.log 2>/dev/null; do
+  (( SECONDS < 5 )) || { print -u2 "bake did not start"; exit 1; }
+  sleep 0.02
+done
 print "== bake pid running under nohup"
 # endregion: nohup-start
 
@@ -47,7 +50,7 @@ fi
 # endregion: nohup-ignores-hup
 
 # region: read-log
-# focus: bake.log
+# focus: sed 's/^/  /' bake.log
 print "== so far in bake.log:"
 sed 's/^/  /' bake.log
 # endregion: read-log

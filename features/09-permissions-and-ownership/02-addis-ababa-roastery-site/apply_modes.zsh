@@ -66,9 +66,9 @@ print "== after applying the plan:"
 check_drift
 # endregion: check-drift
 
+print "== the uploads form failed, and someone ran chmod -R 777 shop:"
 # region: panic-fix
 # focus: chmod -R 777 shop
-print "== the uploads form failed, and someone ran chmod -R 777 shop:"
 chmod -R 777 shop
 print "%PDF-1.4 order 1043, 3 kg Guji natural" > shop/uploads/order-1043.pdf
 check_drift

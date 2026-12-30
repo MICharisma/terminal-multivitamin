@@ -25,6 +25,20 @@
           "role": "setup"
         }
       ]
+    },
+    {
+      "label": "Derive the title and class count from the same roster",
+      "api": "$#array",
+      "regions": [
+        {
+          "name": "class-count",
+          "role": "primary"
+        },
+        {
+          "name": "osascript-join",
+          "role": "setup"
+        }
+      ]
     }
   ]
 }

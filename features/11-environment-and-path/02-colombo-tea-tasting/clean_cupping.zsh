@@ -25,13 +25,13 @@ print "== ordinary run inherits the desk laptop:"
 # endregion: inherited
 
 # region: env-i
-# focus: env -i
+# focus: env -i HOME=$workdir
 print "== env -i with only what the score sheet needs:"
 env -i HOME=$workdir PATH=/usr/bin:/bin ./score_cup.sh | sed -E "s|^HOME=.*|HOME=WORK|; s/^/  /"
 # endregion: env-i
 
 # region: env-list
-# focus: env
+# focus: env | grep '^CUPPING_'
 print "== env | grep CUPPING (still in this shell):"
 env | grep '^CUPPING_' | sed 's/^/  /'
 # endregion: env-list

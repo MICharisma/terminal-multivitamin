@@ -10,7 +10,9 @@ both custom headers so the local echo desk can confirm them.
 
 **Lesson steps**
 
-1. Probe each board with X-Board-Id and X-Firmware-Rev headers (`curl -H`)
+1. Pair three boards with their firmware revisions (`typeset -a`)
+2. Split the board and revision on opposite sides of the bar (`${name%%pattern}`)
+3. Send both headers on each probe and read the echo (`curl -H`)
 
 **Files**
 

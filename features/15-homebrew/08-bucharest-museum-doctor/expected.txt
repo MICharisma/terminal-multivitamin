@@ -1,3 +1,4 @@
-doctor exit note: Your system is ready to brew.
+doctor exit code: 1
 == warnings the digitization desk will raise at standup:
-Warning: Unbrewed header files were found in /usr/local/include.
+  Unbrewed header files were found in /usr/local/include.
+  Unexpected .dylib files were found in /usr/local/lib.

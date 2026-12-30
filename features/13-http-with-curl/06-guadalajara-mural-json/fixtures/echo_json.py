@@ -2,7 +2,6 @@
 """Accept JSON mural submissions and echo a confirmation."""
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
-import sys
 
 
 class EchoJson(BaseHTTPRequestHandler):
@@ -34,4 +33,6 @@ class EchoJson(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    HTTPServer(("127.0.0.1", int(sys.argv[1])), EchoJson).serve_forever()
+    with HTTPServer(("127.0.0.1", 0), EchoJson) as server:
+        print(server.server_port, flush=True)
+        server.serve_forever()

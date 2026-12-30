@@ -5,9 +5,10 @@
   jinja-road	nateete-road
   entebbe-road	entebbe-road
   wandegeya-ring	jinja-road
+  entebbe-road	jinja-road
 == tally for the evening tariff board:
     1 entebbe-road	entebbe-road
-    1 entebbe-road	jinja-road
+    2 entebbe-road	jinja-road
     1 jinja-road	nateete-road
     1 nateete-road	entebbe-road
     1 wandegeya-ring	entebbe-road

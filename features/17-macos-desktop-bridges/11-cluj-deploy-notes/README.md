@@ -1,18 +1,18 @@
 # macOS desktop bridges · 11 · Cluj-Napoca deploy notes on the pasteboard
 
-A small platform co-op in Cluj-Napoca pastes release notes into Slack from Terminal. Process substitution builds the notes file, then `pbcopy < <(...)` or piping from the process substitution loads the pasteboard in one step.
+A small platform co-op in Cluj-Napoca pastes release notes into Slack from Terminal. The release function streams the summary directly into `pbcopy`. Running this script directly replaces the system clipboard.
 
 **What it teaches**
 
-- process substitution `<(...)` exposes a command's output as a file
-- `pbcopy < <(print ...)` loads the pasteboard without a leftover notes file
-- `pbpaste` confirms the deploy summary before anyone hits paste in Slack
+- `print -l` writes one service name per line
+- `pbcopy < <(release_notes)` reads the summary without a temporary notes file
+- `pbpaste` displays what the next paste will contain
 
 **Lesson steps**
 
-1. Build release notes through process substitution (`process substitution`)
-2. Load the pasteboard from that stream (`pbcopy`)
-3. Confirm with pbpaste before Slack (`pbpaste`)
+1. Write one service per line between the release and migration notes (`print -l`)
+2. Feed the release notes to the clipboard through process substitution (`pbcopy`)
+3. Read the summary back before pasting it into Slack (`pbpaste`)
 
 **Files**
 
@@ -31,4 +31,4 @@ features/17-macos-desktop-bridges/11-cluj-deploy-notes/deploy_notes.zsh
 tests/run-examples.zsh 11-cluj-deploy-notes
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

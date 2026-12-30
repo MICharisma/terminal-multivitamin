@@ -11,7 +11,7 @@ associative array maps each station to its file; the script copies into
 
 **Lesson steps**
 
-1. Map each river station to its raw CSV in an associative array (`gzip`)
+1. Map each river station to its raw CSV in an associative array (`typeset -A`)
 2. Copy each dataset and gzip the copy (`gzip`)
 3. Show that raw CSVs remain beside the .gz files (`gzip`)
 

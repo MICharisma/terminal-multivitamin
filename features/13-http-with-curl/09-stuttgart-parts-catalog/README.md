@@ -10,13 +10,15 @@ saves each body under the remote file name in the workdir.
 
 **Lesson steps**
 
-1. Download each sheet with the remote file name (`curl -O`)
-2. List the sheets that landed in the workdir (`curl -O`)
+1. Choose the bearing and seal sheets before opening the catalog (`array assignment`)
+2. Keep each supplier filename in the local folder (`curl -O`)
+3. Check the downloaded names against the parts list (`ls -1`)
 
 **Files**
 
 | File | Role |
 | --- | --- |
+| [`serve_static.py`](../serve_static.py) | Local server for the copied files |
 | [`parts_catalog.zsh`](parts_catalog.zsh) | The runnable script, with `# region:` markers for the lesson steps |
 | [`fixtures/bearing-6204.txt`](fixtures/bearing-6204.txt) | Bearing stock sheet |
 | [`fixtures/seal-nitrile.txt`](fixtures/seal-nitrile.txt) | Seal stock sheet |

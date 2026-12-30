@@ -26,13 +26,18 @@ print "cues/1900-news.txt rtf/1900-news.rtf\ncues/1908-orla.txt rtf/1908-orla.rt
 # focus: while read -r src dest
 # Default IFS splits the two columns; `IFS=` would glue them into $src.
 while read -r src dest; do
-  # endregion: read-plan
+# endregion: read-plan
   # region: convert
   # focus: textutil -convert rtf
   textutil -convert rtf -output $dest -- $src
-  print "converted ${src:t} -> ${dest:t}"
   # endregion: convert
+  # region: verify-copy
+  # focus: textutil -convert txt
+  extracted=$(textutil -convert txt -stdout -- "$dest")
+  [[ $extracted == "$(< "$src")" ]] || { print -u2 "cue changed: $src"; exit 1; }
+  print "converted ${src:t} -> ${dest:t}"
 done < convert.plan
+  # endregion: verify-copy
 
 print "== rtf desk:"
 ls -1 rtf

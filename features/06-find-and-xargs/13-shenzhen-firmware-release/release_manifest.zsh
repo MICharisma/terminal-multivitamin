@@ -40,13 +40,17 @@ else
   before_paths=( -E )
 fi
 # endregion: regex-flavor
+# region: release-pattern
+# focus: fw-v[0-9]+
 
+release_pattern='.*/fw-v[0-9]+\.[0-9]+\.[0-9]+-rev-[a-c]\.bin'
+# endregion: release-pattern
 # region: find-images
-# focus: -regex '.*/fw-v[0-9]+\.[0-9]+\.[0-9]+-rev-[a-c]\.bin'
+# focus: -prune -o
 release_images() {
   find $before_paths firmware $after_paths \
     \( -name build -o -name .cache \) -prune -o \
-    -type f -regex '.*/fw-v[0-9]+\.[0-9]+\.[0-9]+-rev-[a-c]\.bin' \
+    -type f -regex "$release_pattern" \
     -newer last-release.stamp -print0
 }
 print "== images for this release (no rc builds, maps, build or cache copies):"

@@ -13,7 +13,7 @@
       ]
     },
     {
-      "label": "Decompress panel-b when the pigment match needs a re-read",
+      "label": "Reopen panel B to read its journal",
       "api": "gzip -d",
       "regions": [
         {
@@ -22,6 +22,20 @@
         },
         {
           "name": "gzip-each",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show only the journals that are still compressed",
+      "api": "*.gz(:t)",
+      "regions": [
+        {
+          "name": "remaining",
+          "role": "primary"
+        },
+        {
+          "name": "gunzip-one",
           "role": "setup"
         }
       ]

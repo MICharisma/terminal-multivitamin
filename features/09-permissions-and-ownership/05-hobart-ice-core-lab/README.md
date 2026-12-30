@@ -13,8 +13,8 @@ An ice core lab in Hobart, Tasmania, stores measurements from the Law Dome drill
 **Lesson steps**
 
 1. List the masks the lab is choosing between (`umask`)
-2. Predict each mode, then create a core folder in a subshell (`umask 027`)
-3. Read the same mask as the bits that are kept (`umask -S`)
+2. Create an ice core folder and compare both modes with their octal predictions (`umask 027`)
+3. Read the permissions each mask keeps in symbolic form (`umask -S`)
 4. Check that the subshells left the script's umask alone (`umask in a subshell`)
 5. See that a umask only takes bits away (`mkdir -m`)
 

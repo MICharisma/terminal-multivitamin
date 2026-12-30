@@ -19,14 +19,14 @@ zstyle ':vcs_info:git:*' actionformats '%b|%a'
 # endregion: set-zstyles
 
 # region: read-back
-# focus: zstyle
+# focus: zstyle -g
 local_matcher=
 zstyle -g local_matcher ':completion:*' matcher-list
 print "completion matcher: $local_matcher"
 # endregion: read-back
 
 # region: list-zstyles
-# focus: zstyle
+# focus: zstyle -L
 print "== desk zstyles as assignable lines:"
 zstyle -L ':completion:*' matcher-list
 zstyle -L ':vcs_info:git:*'

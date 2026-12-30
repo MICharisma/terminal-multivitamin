@@ -13,22 +13,30 @@
       ]
     },
     {
-      "label": "Walk every file safely, spaces and all",
+      "label": "Feed the loop file paths without splitting them at spaces",
       "api": "find -print0",
       "regions": [
         {
           "name": "find-scripts",
           "role": "primary"
+        },
+        {
+          "name": "what-unzip-gave",
+          "role": "setup"
         }
       ]
     },
     {
-      "label": "Treat files that start with #! as scripts",
+      "label": "Read the first line before adding a file to the list of scripts",
       "api": "#! line",
       "regions": [
         {
-          "name": "find-scripts",
+          "name": "script-line",
           "role": "primary"
+        },
+        {
+          "name": "find-scripts",
+          "role": "setup"
         }
       ]
     },
@@ -41,7 +49,7 @@
           "role": "primary"
         },
         {
-          "name": "find-scripts",
+          "name": "script-line",
           "role": "setup"
         }
       ]
@@ -67,6 +75,10 @@
         {
           "name": "umask-gotcha",
           "role": "primary"
+        },
+        {
+          "name": "run-script",
+          "role": "setup"
         }
       ]
     }

@@ -14,15 +14,15 @@
     },
     {
       "label": "Pick the Comuna 13 mural with a case router",
-      "api": "unzip",
+      "api": "case",
       "regions": [
         {
           "name": "pick-member",
-          "role": "setup"
+          "role": "primary"
         },
         {
-          "name": "extract-one",
-          "role": "primary"
+          "name": "list-names",
+          "role": "setup"
         }
       ]
     },

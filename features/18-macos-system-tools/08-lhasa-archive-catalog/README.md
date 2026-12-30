@@ -4,14 +4,15 @@ A manuscript archive in Lhasa keeps Spotlight query strings for recurring catalo
 
 **What it teaches**
 
-- an associative array holds shelf → query pairs
-- `mdfind` runs each query; empty results are fine in a temp sandbox
-- the ledger records query text and exit status, never fluctuating hit lists
+- An associative array pairs each shelf with a query.
+- `mdfind -onlyin` limits the search to the example’s temporary archive.
+- Spotlight may skip temporary files. Check the query status independently of its hit count.
 
 **Lesson steps**
 
-1. Walk shelf and query pairs (`${(kv)array}`)
-2. Run each catalog query with mdfind (`mdfind`)
+1. Choose a text query for woodblocks and a filename query for thangkas (`typeset -A`)
+2. Copy each query with its shelf key (`${(kv)array}`)
+3. Run both searches inside the sample archive only (`mdfind`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/18-macos-system-tools/08-lhasa-archive-catalog/catalog_queries.zsh
 tests/run-examples.zsh 08-lhasa-archive-catalog
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

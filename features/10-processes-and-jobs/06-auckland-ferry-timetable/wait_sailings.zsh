@@ -9,16 +9,18 @@
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/fullers-auckland.XXXXXX")
-typeset -a workers=()
+typeset -A pid_of=()
 cleanup() {
   local pid
-  for pid in $workers; kill -TERM $pid 2>/dev/null || true
+  for pid in $pid_of; kill -TERM $pid 2>/dev/null || true
   wait 2>/dev/null || true
   rm -rf -- "$workdir"
 }
 trap cleanup EXIT
 cd -- "$workdir"
 
+# region: result-file
+# focus: exit $outcome
 mkdir results
 check_sailing() {
   local name=$1 delay=$2 outcome=$3
@@ -26,19 +28,16 @@ check_sailing() {
   print "$name berth check" > results/$name.txt
   exit $outcome
 }
+# endregion: result-file
 
 # region: launch-order
-# focus: check_sailing waiheke 0.30 0 &
-typeset -A pid_of
-check_sailing waiheke 0.30 0 &
-workers+=( $! )
-pid_of[waiheke]=$workers[-1]
-check_sailing devonport 0.10 0 &
-workers+=( $! )
-pid_of[devonport]=$workers[-1]
-check_sailing bayswater 0.20 1 &
-workers+=( $! )
-pid_of[bayswater]=$workers[-1]
+# focus: pid_of[$sailing]="$!"
+# Quote $! in a subscript assignment to expand the background PID.
+for sailing delay outcome in waiheke 0.30 0 devonport 0.10 0 bayswater 0.20 1; do
+  check_sailing "$sailing" "$delay" "$outcome" &
+  pid_of[$sailing]="$!"
+done
+
 print "started in launch order: waiheke, devonport, bayswater"
 # endregion: launch-order
 
@@ -51,8 +50,9 @@ for sailing in devonport bayswater waiheke; do
   else
     print "  $sailing: FAILED (exit $?)"
   fi
+  unset "pid_of[$sailing]"
 done
-workers=()
+
 # endregion: wait-timetable
 
 # region: not-a-child

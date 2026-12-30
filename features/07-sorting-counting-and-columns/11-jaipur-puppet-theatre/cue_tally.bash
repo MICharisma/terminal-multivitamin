@@ -15,14 +15,11 @@ cd -- "$workdir"
 
 # region: tally-bash
 # focus: sort show-cues.txt | uniq -c
-print_rank() {
-  local count label
-  while read -r count label; do
-    printf '  %3s %s\n' "$count" "$label"
-  done
-}
-echo "== cues by frequency for the puppet master:"
-sort show-cues.txt | uniq -c | print_rank
+sort show-cues.txt | uniq -c > counts.txt
+echo "== cues by name for the puppet master:"
+while read -r count label; do
+  printf '  %3s %s\n' "$count" "$label"
+done < counts.txt
 # endregion: tally-bash
 
 # region: ranked-array
@@ -30,13 +27,14 @@ sort show-cues.txt | uniq -c | print_rank
 ranked=()
 while IFS= read -r row; do
   ranked+=("$row")
-done < <(sort show-cues.txt | uniq -c | sort -k1,1nr -k2,2)
+done < <(sort -k1,1nr -k2 counts.txt)
+# endregion: ranked-array
+
+# region: call-sheet
+# focus: "${ranked[@]:0:2}"
 echo "== top two cues saved for the call sheet:"
-i=0
-for row in "${ranked[@]}"; do
-  [ "$i" -eq 2 ] && break
+for row in "${ranked[@]:0:2}"; do
   read -r count label <<<"$row"
   printf '  %s x %s\n' "$count" "$label"
-  i=$((i + 1))
 done
-# endregion: ranked-array
+# endregion: call-sheet

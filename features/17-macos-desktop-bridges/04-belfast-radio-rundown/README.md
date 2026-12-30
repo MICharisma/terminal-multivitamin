@@ -12,6 +12,7 @@ Downtown Radio's evening desk in Belfast keeps cue sheets as plain text next to 
 
 1. Read each convert line from the plan (`while read -r`)
 2. Convert the cue sheet to RTF (`textutil -convert`)
+3. Read the RTF back as text and check every cue against the original (`textutil -stdout`)
 
 **Files**
 
@@ -30,4 +31,4 @@ features/17-macos-desktop-bridges/04-belfast-radio-rundown/convert_rundown.zsh
 tests/run-examples.zsh 04-belfast-radio-rundown
 ```
 
-The script creates its own folder with `mktemp -d`, works only inside it, and deletes it on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.
+The script creates a temporary folder for its files and deletes that folder on exit. It needs macOS; on Linux it prints a message and exits 2, and the test runner skips it.

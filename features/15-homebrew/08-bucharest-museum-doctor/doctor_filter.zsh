@@ -2,9 +2,9 @@
 # Homebrew · 08 · Bucharest museum digitization doctor
 #
 # Teaches:
-#   - `brew doctor` prints diagnostics; a healthy prefix still exits 0 with "ready to brew"
-#   - process substitution `<( )` feeds the doctor log into `grep` without a temp file
-#   - the museum run is read-only: warnings are listed, nothing is repaired here
+#   - A warning can arrive on standard error with a nonzero exit code.
+#   - `grep -Ei` matches the two kinds of warning in the sample log.
+#   - A clean check, a warning and an unrecognized failure get different reports.
 set -o errexit -o nounset -o pipefail
 
 here=${0:A:h}
@@ -15,14 +15,28 @@ cd -- "$workdir"
 PATH=$workdir/bin:$PATH
 
 # region: run-doctor
-# focus: brew doctor
-doctor_log=$workdir/doctor.log
-brew doctor > $doctor_log
-print "doctor exit note: $(tail -n 1 $doctor_log)"
+# focus: brew doctor > doctor.log 2>&1
+doctor_code=0
+brew doctor > doctor.log 2>&1 || doctor_code=$?
+print "doctor exit code: $doctor_code"
 # endregion: run-doctor
 
 # region: filter-warnings
-# focus: grep -E
+# focus: grep -Ei
 print "== warnings the digitization desk will raise at standup:"
-grep -E 'Warning:|unexpected' <(cat $doctor_log) || print "(none)"
-# endregion: filter-warnings
+if grep -Ei '^(Warning:|Unexpected )' doctor.log > warnings.txt; then
+  # endregion: filter-warnings
+  # region: display-warnings
+  # focus: ${warning#Warning: }
+  while IFS= read -r warning; do
+    print -r -- "  ${warning#Warning: }"
+  done < warnings.txt
+else
+  (( $? == 1 )) || exit 2
+  if (( doctor_code )); then
+    cat doctor.log >&2
+    exit "$doctor_code"
+  fi
+  print "  (none)"
+fi
+# endregion: display-warnings

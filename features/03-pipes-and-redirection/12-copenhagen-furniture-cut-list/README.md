@@ -1,6 +1,6 @@
 # Pipes and redirection · 12 · Copenhagen furniture workshop, pasting a cut list
 
-A furniture workshop in Copenhagen is building an oak sideboard for a café in Nørrebro. The cabinetmaker pipes the cut list into the clipboard to paste into an email to the timber yard, counts parts straight from the clipboard, and tidies it in place. `pbcopy` and `pbpaste` are macOS tools, so the Linux test job skips this one; the script restores whatever the clipboard held before.
+A furniture workshop in Copenhagen is building an oak sideboard for a café in Nørrebro. The cabinetmaker pipes the cut list into the clipboard to paste into an email to the timber yard, counts parts straight from the clipboard, and tidies it in place. `pbcopy` and `pbpaste` are macOS tools, so the Linux test job skips this one; the script restores plain text on exit. Run it with the test runner to protect images, rich text and other pasteboard formats.
 
 **What it teaches**
 
@@ -8,11 +8,11 @@ A furniture workshop in Copenhagen is building an oak sideboard for a café in N
 - `cmd | pbcopy` copies a command's output, ready to paste into Mail or Numbers
 - `pbcopy < file` copies a file without opening it; `pbpaste > file` saves the clipboard
 - `pbpaste | sort -u | pbcopy` tidies whatever is on the clipboard in place
-- saving the clipboard first and restoring it in the `EXIT` trap leaves it as the user had it
+- a file preserves trailing newlines when the `EXIT` trap restores the saved text
 
 **Lesson steps**
 
-1. Save the clipboard and restore it on exit (`trap ... | pbcopy`)
+1. Save the original text in a file and restore it on exit (`trap EXIT`)
 2. Copy a command's output to the clipboard (`| pbcopy`)
 3. Pipe the clipboard into another command (`pbpaste |`)
 4. Copy a file and paste it back (`pbcopy < file`)

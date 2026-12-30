@@ -30,14 +30,17 @@ list_spares() {
 # endregion: local-fn
 
 # region: caller-options
-# focus: list_spares
+# focus: [[ -o nomatch ]]
 print "== inside the function (null_glob local):"
 list_spares
 print "== caller still has nomatch: $([[ -o nomatch ]] && print yes || print no)"
+# endregion: caller-options
+# region: unmatched-glob
+# focus: if ( parts=
 print "== unmatched glob still errors for the caller:"
 if ( parts=( bikes/*.spare ) ) 2>/dev/null; then
   print "unexpected match"
 else
   print "nomatch rejected bikes/*.spare"
 fi
-# endregion: caller-options
+# endregion: unmatched-glob
