@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "time_exposures.zsh": {
+      "regions": [
+        {
+          "name": "timefmt",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "time-one",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "time-pipeline",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "compare",
+          "startLine": 36,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 30
+          }
+        }
+      ]
+    }
+  }
+}

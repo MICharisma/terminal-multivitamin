@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "archive_rehearsal.zsh": {
+      "regions": [
+        {
+          "name": "source-takes",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "rsync-archive",
+          "startLine": 19,
+          "endLine": 25,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 10,
+            "endLine": 19,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "archive-listing",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "marionette_cast.zsh": {
+      "regions": [
+        {
+          "name": "field-number",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "fs",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "ofs-nf",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 10,
+            "endLine": 24,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

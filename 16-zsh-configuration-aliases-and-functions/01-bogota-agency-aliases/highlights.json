@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "agency_aliases.zsh": {
+      "regions": [
+        {
+          "name": "define-aliases",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 0,
+            "endLine": 14,
+            "endColumn": 5
+          }
+        },
+        {
+          "name": "list-aliases",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "retire-alias",
+          "startLine": 23,
+          "endLine": 30,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 7
+          }
+        }
+      ]
+    }
+  }
+}

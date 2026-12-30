@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "place_cards.zsh": {
+      "regions": [
+        {
+          "name": "capitalize",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 49,
+            "endLine": 24,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "upper-lower",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 20,
+            "endLine": 28,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "whole-array",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 41,
+            "endLine": 33,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "dot-leaders",
+          "startLine": 35,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 11,
+            "endLine": 37,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

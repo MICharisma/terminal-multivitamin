@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "contact_sheets.zsh": {
+      "regions": [
+        {
+          "name": "loop-stones",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "resize",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "read-width",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 10,
+            "endLine": 29,
+            "endColumn": 28
+          }
+        }
+      ]
+    }
+  }
+}

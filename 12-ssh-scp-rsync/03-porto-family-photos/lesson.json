@@ -1,0 +1,72 @@
+{
+  "title": "Porto family photos to grandmother's inbox",
+  "source": "send_album.zsh",
+  "steps": [
+    {
+      "label": "Show grandmother's inbox before the transfer",
+      "api": "scp",
+      "regions": [
+        {
+          "name": "before-inbox",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Copy the Douro boat photo into the inbox over the local connection",
+      "api": "scp",
+      "regions": [
+        {
+          "name": "scp-photo",
+          "role": "primary"
+        },
+        {
+          "name": "before-inbox",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record a new host only for this disposable album transfer",
+      "api": "StrictHostKeyChecking",
+      "regions": [
+        {
+          "name": "host-options",
+          "role": "primary"
+        },
+        {
+          "name": "scp-photo",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the isolated host file contains a record",
+      "api": "UserKnownHostsFile",
+      "regions": [
+        {
+          "name": "known-hosts",
+          "role": "primary"
+        },
+        {
+          "name": "host-options",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "List the inbox after the photo arrives",
+      "api": "scp",
+      "regions": [
+        {
+          "name": "after-inbox",
+          "role": "primary"
+        },
+        {
+          "name": "scp-photo",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

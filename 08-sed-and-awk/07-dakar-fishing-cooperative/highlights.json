@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "catch_log.zsh": {
+      "regions": [
+        {
+          "name": "regex-pattern",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 9,
+            "endLine": 23,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "comparison-pattern",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "action-block",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

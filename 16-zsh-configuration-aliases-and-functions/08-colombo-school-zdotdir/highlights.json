@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "load_order.zsh": {
+      "regions": [
+        {
+          "name": "write-startup",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 7,
+            "endLine": 16,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "startup-script",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 14,
+            "endLine": 21,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "login-interactive",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 14,
+            "endLine": 24,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

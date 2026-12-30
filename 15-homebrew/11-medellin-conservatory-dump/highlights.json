@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "dump_brewfile.zsh": {
+      "regions": [
+        {
+          "name": "dump-live",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 0,
+            "endLine": 16,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "diff-committed",
+          "startLine": 19,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "drift-status",
+          "startLine": 23,
+          "endLine": 27,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

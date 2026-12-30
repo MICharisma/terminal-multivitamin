@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "startup_order.zsh": {
+      "regions": [
+        {
+          "name": "every-shell",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 5,
+            "endLine": 30,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "interactive",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 5,
+            "endLine": 32,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "login",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 5,
+            "endLine": 34,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "login-interactive",
+          "startLine": 36,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 5,
+            "endLine": 36,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

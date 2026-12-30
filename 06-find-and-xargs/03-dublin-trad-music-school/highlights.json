@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "exam_ready.zsh": {
+      "regions": [
+        {
+          "name": "split-on-blanks",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 61,
+            "endLine": 28,
+            "endColumn": 84
+          }
+        },
+        {
+          "name": "apostrophe-stops-xargs",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 5,
+            "endLine": 30,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "null-separated",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 30,
+            "endLine": 35,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "exec-plus",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 30,
+            "endLine": 38,
+            "endColumn": 71
+          }
+        }
+      ]
+    }
+  }
+}

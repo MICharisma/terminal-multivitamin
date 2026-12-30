@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "keychain_hosts.zsh": {
+      "regions": [
+        {
+          "name": "write-keychain",
+          "startLine": 23,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "resolve-keychain",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 9,
+            "endLine": 36,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "keychain-value",
+          "startLine": 37,
+          "endLine": 44,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 19,
+            "endLine": 39,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "agent-value",
+          "startLine": 45,
+          "endLine": 50,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 24,
+            "endLine": 50,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

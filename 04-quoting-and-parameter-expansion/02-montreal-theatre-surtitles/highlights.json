@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "surtitle_cues.zsh": {
+      "regions": [
+        {
+          "name": "tab-or-not",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 16,
+            "endLine": 16,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "bytes-not-code-points",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "build-cues",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 12,
+            "endLine": 24,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "split-on-tab",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 6,
+            "endLine": 29,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "two-line-surtitle",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 9,
+            "endLine": 33,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

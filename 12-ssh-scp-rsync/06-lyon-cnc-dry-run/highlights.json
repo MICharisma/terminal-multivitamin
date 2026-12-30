@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "dry_run_programmes.zsh": {
+      "regions": [
+        {
+          "name": "empty-share",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "dry-run-plan",
+          "startLine": 20,
+          "endLine": 27,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "still-empty",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

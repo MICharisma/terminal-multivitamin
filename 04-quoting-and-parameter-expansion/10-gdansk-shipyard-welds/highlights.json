@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "weld_records.sh": {
+      "regions": [
+        {
+          "name": "split-record",
+          "startLine": 24,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "glob-off",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "trim-fields",
+          "startLine": 37,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 10,
+            "endLine": 42,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "join-with-ifs",
+          "startLine": 46,
+          "endLine": 51,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 8,
+            "endLine": 48,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "required-field",
+          "startLine": 53,
+          "endLine": 58,
+          "focus": {
+            "startLine": 53,
+            "startColumn": 20,
+            "endLine": 53,
+            "endColumn": 58
+          }
+        }
+      ]
+    }
+  }
+}

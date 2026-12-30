@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "on_air_prompt.zsh": {
+      "regions": [
+        {
+          "name": "set-prompt",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "set-rprompt",
+          "startLine": 19,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 2,
+            "endLine": 20,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "preview",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 23,
+            "endLine": 25,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

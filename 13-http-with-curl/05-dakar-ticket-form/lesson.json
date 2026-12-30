@@ -1,0 +1,44 @@
+{
+  "title": "Dakar festival ticket form",
+  "source": "ticket_form.zsh",
+  "steps": [
+    {
+      "label": "Hold one soundcheck seat with simple fields",
+      "api": "curl -d",
+      "regions": [
+        {
+          "name": "post-fields",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the artist, night and seats from each line of the plan",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "read-plan",
+          "role": "primary"
+        },
+        {
+          "name": "post-fields",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep spaces and the apostrophe in the submitted artist name",
+      "api": "--data-urlencode",
+      "regions": [
+        {
+          "name": "encode-plan",
+          "role": "primary"
+        },
+        {
+          "name": "read-plan",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

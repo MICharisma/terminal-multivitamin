@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "lab_keys.zsh": {
+      "regions": [
+        {
+          "name": "mint-key",
+          "startLine": 17,
+          "endLine": 27,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "issue-hana",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "issue-dawit",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "lab-roster",
+          "startLine": 33,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 6,
+            "endLine": 34,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

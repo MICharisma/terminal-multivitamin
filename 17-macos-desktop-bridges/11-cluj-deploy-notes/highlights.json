@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "deploy_notes.zsh": {
+      "regions": [
+        {
+          "name": "render-notes",
+          "startLine": 23,
+          "endLine": 28,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 2,
+            "endLine": 26,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "copy-notes",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "confirm-paste",
+          "startLine": 33,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 7
+          }
+        }
+      ]
+    }
+  }
+}

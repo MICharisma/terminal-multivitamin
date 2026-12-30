@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "campus_tunnel.zsh": {
+      "regions": [
+        {
+          "name": "write-forward",
+          "startLine": 16,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "resolve-tunnel",
+          "startLine": 24,
+          "endLine": 34,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

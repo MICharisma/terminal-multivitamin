@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "deliver_finals.zsh": {
+      "regions": [
+        {
+          "name": "scoped-option",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "exclude-drafts",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 14,
+            "endLine": 31,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "negate-raw",
+          "startLine": 34,
+          "endLine": 38,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 27,
+            "endLine": 36,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "deliver",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 0,
+            "endLine": 41,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "alternation",
+          "startLine": 45,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 9,
+            "endLine": 47,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

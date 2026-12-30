@@ -1,0 +1,44 @@
+{
+  "title": "Almaty university course pack",
+  "source": "unpack_course.zsh",
+  "steps": [
+    {
+      "label": "Build the handout without including the staging folder",
+      "api": "tar -C",
+      "regions": [
+        {
+          "name": "stage-pack",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Extract the course pack into the unpacked folder",
+      "api": "tar -xzf",
+      "regions": [
+        {
+          "name": "extract-pack",
+          "role": "primary"
+        },
+        {
+          "name": "stage-pack",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "List every extracted file, including nested labs",
+      "api": "**/*(.)",
+      "regions": [
+        {
+          "name": "show-tree",
+          "role": "primary"
+        },
+        {
+          "name": "extract-pack",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

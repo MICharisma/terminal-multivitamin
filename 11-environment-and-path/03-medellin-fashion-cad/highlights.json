@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "path_order.zsh": {
+      "regions": [
+        {
+          "name": "system-first",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "lab-first",
+          "startLine": 25,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "stale-hash",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 7
+          }
+        }
+      ]
+    }
+  }
+}

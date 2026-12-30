@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "renew_loans.zsh": {
+      "regions": [
+        {
+          "name": "swallowed-stdin",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "truncate-log",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "dev-null-stdin",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 2,
+            "endLine": 40,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "loop-on-fd3",
+          "startLine": 44,
+          "endLine": 49,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 0,
+            "endLine": 47,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "status-only",
+          "startLine": 51,
+          "endLine": 56,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 30,
+            "endLine": 51,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

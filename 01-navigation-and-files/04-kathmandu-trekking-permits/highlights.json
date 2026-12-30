@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "permit_desk.zsh": {
+      "regions": [
+        {
+          "name": "read-header",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 18,
+            "endLine": 18,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "count-trekkers",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 15,
+            "endLine": 20,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "latest-permits",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "middle-window",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "number-lines",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 25,
+            "endLine": 30,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

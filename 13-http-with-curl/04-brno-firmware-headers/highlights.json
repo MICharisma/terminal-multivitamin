@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "firmware_headers.zsh": {
+      "regions": [
+        {
+          "name": "boards",
+          "startLine": 25,
+          "endLine": 30,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "parts",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 8,
+            "endLine": 34,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "header-loop",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 23,
+            "endLine": 36,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

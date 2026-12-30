@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "process_group.zsh": {
+      "regions": [
+        {
+          "name": "new-session",
+          "startLine": 29,
+          "endLine": 41,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 17,
+            "endLine": 29,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "confirm-group",
+          "startLine": 43,
+          "endLine": 51,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 7,
+            "endLine": 43,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "kill-group",
+          "startLine": 53,
+          "endLine": 64,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 0,
+            "endLine": 54,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

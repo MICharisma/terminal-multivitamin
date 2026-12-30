@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "label_batch.zsh": {
+      "regions": [
+        {
+          "name": "plain-assign",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "export",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "export-p",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "unset",
+          "startLine": 35,
+          "endLine": 38,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

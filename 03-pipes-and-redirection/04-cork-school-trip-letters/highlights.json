@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "trip_letters.zsh": {
+      "regions": [
+        {
+          "name": "literal-script",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "tab-stripped",
+          "startLine": 24,
+          "endLine": 30,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 1,
+            "endLine": 25,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "roster-loop",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "expanding-letter",
+          "startLine": 33,
+          "endLine": 40,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 6,
+            "endLine": 33,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "roster-end",
+          "startLine": 41,
+          "endLine": 46,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "show-letter",
+          "startLine": 48,
+          "endLine": 51,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

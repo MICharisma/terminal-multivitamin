@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "night_kit.zsh": {
+      "regions": [
+        {
+          "name": "logger-pref",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "stamp-awake",
+          "startLine": 25,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "mdls-sample",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 7,
+            "endLine": 30,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

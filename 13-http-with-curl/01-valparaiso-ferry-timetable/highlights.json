@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ferry_timetable.zsh": {
+      "regions": [
+        {
+          "name": "read-port",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 7
+          }
+        },
+        {
+          "name": "save-timetable",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 13,
+            "endLine": 30,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "show-body",
+          "startLine": 34,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

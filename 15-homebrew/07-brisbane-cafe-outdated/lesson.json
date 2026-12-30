@@ -1,0 +1,44 @@
+{
+  "title": "Brisbane cafe POS outdated report",
+  "source": "outdated_report.zsh",
+  "steps": [
+    {
+      "label": "Keep the report’s error handling local to its function",
+      "api": "emulate -L zsh",
+      "regions": [
+        {
+          "name": "report-fn",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Select the formulae array and leave the kiosk cask off this list",
+      "api": "brew outdated --json=v2",
+      "regions": [
+        {
+          "name": "formula-report",
+          "role": "primary"
+        },
+        {
+          "name": "report-fn",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Print the opening checklist without upgrading the till",
+      "api": "report_outdated",
+      "regions": [
+        {
+          "name": "run-report",
+          "role": "primary"
+        },
+        {
+          "name": "formula-report",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Lyon bicycle cooperative local options",
+  "source": "local_options.zsh",
+  "steps": [
+    {
+      "label": "Scope null_glob with emulate -L and local_options",
+      "api": "setopt local_options",
+      "regions": [
+        {
+          "name": "local-fn",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the caller’s nomatch option after listing spares",
+      "api": "emulate -L zsh",
+      "regions": [
+        {
+          "name": "caller-options",
+          "role": "primary"
+        },
+        {
+          "name": "local-fn",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try the empty glob in a subshell so the caller can report the error",
+      "api": "( ... )",
+      "regions": [
+        {
+          "name": "unmatched-glob",
+          "role": "primary"
+        },
+        {
+          "name": "caller-options",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

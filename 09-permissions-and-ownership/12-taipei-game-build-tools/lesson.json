@@ -1,0 +1,86 @@
+{
+  "title": "Taipei game studio, restoring execute bits after a Windows zip, in bash",
+  "source": "restore_exec_bits.sh",
+  "steps": [
+    {
+      "label": "Count what came out of the zip executable",
+      "api": "find -perm -0100",
+      "regions": [
+        {
+          "name": "what-unzip-gave",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Feed the loop file paths without splitting them at spaces",
+      "api": "find -print0",
+      "regions": [
+        {
+          "name": "find-scripts",
+          "role": "primary"
+        },
+        {
+          "name": "what-unzip-gave",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the first line before adding a file to the list of scripts",
+      "api": "#! line",
+      "regions": [
+        {
+          "name": "script-line",
+          "role": "primary"
+        },
+        {
+          "name": "find-scripts",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give every script its execute bit back",
+      "api": "chmod a+x",
+      "regions": [
+        {
+          "name": "restore-bits",
+          "role": "primary"
+        },
+        {
+          "name": "script-line",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Test before running the release build",
+      "api": "[[ -x ]]",
+      "regions": [
+        {
+          "name": "run-script",
+          "role": "primary"
+        },
+        {
+          "name": "restore-bits",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See chmod +x follow the umask",
+      "api": "chmod +x",
+      "regions": [
+        {
+          "name": "umask-gotcha",
+          "role": "primary"
+        },
+        {
+          "name": "run-script",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

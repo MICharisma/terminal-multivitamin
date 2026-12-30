@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "clean_cupping.zsh": {
+      "regions": [
+        {
+          "name": "inherited",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "env-i",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "env-list",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

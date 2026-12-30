@@ -1,0 +1,72 @@
+{
+  "title": "Bogotá university library, fixity checksums for the thesis repository",
+  "source": "fixity_manifest.zsh",
+  "steps": [
+    {
+      "label": "See how xargs -n 4 splits ten theses into batches",
+      "api": "xargs -n",
+      "regions": [
+        {
+          "name": "batches",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Run three checksum workers and sort by thesis path",
+      "api": "xargs -P",
+      "regions": [
+        {
+          "name": "parallel",
+          "role": "primary"
+        },
+        {
+          "name": "batches",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Recompute one checksum and look it up in the saved manifest",
+      "api": "cksum",
+      "regions": [
+        {
+          "name": "check-one",
+          "role": "primary"
+        },
+        {
+          "name": "parallel",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Skip the command on empty input with -r where xargs accepts it",
+      "api": "xargs -r",
+      "regions": [
+        {
+          "name": "empty-input",
+          "role": "primary"
+        },
+        {
+          "name": "parallel",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Find the thesis that changed since the deposit",
+      "api": "diff",
+      "regions": [
+        {
+          "name": "verify",
+          "role": "primary"
+        },
+        {
+          "name": "parallel",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

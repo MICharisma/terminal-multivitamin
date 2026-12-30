@@ -1,0 +1,72 @@
+{
+  "title": "Quezon City family balikbayan box lists",
+  "source": "box_inventory.zsh",
+  "steps": [
+    {
+      "label": "Map each kind of box entry to its own glob qualifier",
+      "api": "(/)",
+      "regions": [
+        {
+          "name": "kinds-table",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Expand one stored pattern at a time and align the results",
+      "api": "${~pattern}",
+      "regions": [
+        {
+          "name": "expand-kind",
+          "role": "primary"
+        },
+        {
+          "name": "kinds-table",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Find empty folders by combining qualifiers",
+      "api": "(/^F)",
+      "regions": [
+        {
+          "name": "empty-folders",
+          "role": "primary"
+        },
+        {
+          "name": "expand-kind",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Get an empty list instead of an error",
+      "api": "(N)",
+      "regions": [
+        {
+          "name": "no-match",
+          "role": "primary"
+        },
+        {
+          "name": "empty-folders",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read only regular files one level down",
+      "api": "(.)",
+      "regions": [
+        {
+          "name": "lists-inside",
+          "role": "primary"
+        },
+        {
+          "name": "no-match",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

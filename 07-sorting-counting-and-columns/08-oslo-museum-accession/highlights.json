@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "photo_reconcile.zsh": {
+      "regions": [
+        {
+          "name": "comm-only-first",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 20,
+            "endLine": 21,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "comm-only-second",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 21,
+            "endLine": 24,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "comm-both",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 14,
+            "endLine": 27,
+            "endColumn": 55
+          }
+        }
+      ]
+    }
+  }
+}

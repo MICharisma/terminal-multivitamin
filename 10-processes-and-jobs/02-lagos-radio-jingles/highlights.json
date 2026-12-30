@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "mix_jingles.zsh": {
+      "regions": [
+        {
+          "name": "start-jobs",
+          "startLine": 43,
+          "endLine": 52,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 0,
+            "endLine": 43,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "list-jobs",
+          "startLine": 54,
+          "endLine": 55,
+          "focus": {
+            "startLine": 55,
+            "startColumn": 0,
+            "endLine": 55,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "kill-by-name",
+          "startLine": 57,
+          "endLine": 61,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 0,
+            "endLine": 58,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "kill-by-number",
+          "startLine": 63,
+          "endLine": 73,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 2,
+            "endLine": 67,
+            "endColumn": 10
+          }
+        }
+      ]
+    }
+  }
+}

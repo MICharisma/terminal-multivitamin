@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "named_dirs.zsh": {
+      "regions": [
+        {
+          "name": "name-folders",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "jump-by-name",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "abbreviate-paths",
+          "startLine": 30,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 24,
+            "endLine": 31,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "names-in-commands",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 61
+          }
+        }
+      ]
+    }
+  }
+}

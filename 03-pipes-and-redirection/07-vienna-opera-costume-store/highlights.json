@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "costume_check.zsh": {
+      "regions": [
+        {
+          "name": "diff-unsorted",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "comm-missing",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 18,
+            "endLine": 21,
+            "endColumn": 85
+          }
+        },
+        {
+          "name": "comm-extra",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "paste-columns",
+          "startLine": 28,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 114
+          }
+        },
+        {
+          "name": "temp-file-form",
+          "startLine": 34,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 8,
+            "endLine": 36,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

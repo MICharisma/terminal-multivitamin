@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "trial_results.zsh": {
+      "regions": [
+        {
+          "name": "text-key",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 44,
+            "endLine": 25,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "numeric-key",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "open-ended-key",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "reverse-one-key",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

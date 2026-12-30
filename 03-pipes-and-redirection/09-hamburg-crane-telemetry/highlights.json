@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "crane_pipeline.sh": {
+      "regions": [
+        {
+          "name": "hidden-failure",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "pipestatus",
+          "startLine": 30,
+          "endLine": 37,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "pipefail",
+          "startLine": 39,
+          "endLine": 41,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 58,
+            "endLine": 40,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "stderr-down-the-pipe",
+          "startLine": 43,
+          "endLine": 44,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 38,
+            "endLine": 43,
+            "endColumn": 70
+          }
+        }
+      ]
+    }
+  }
+}

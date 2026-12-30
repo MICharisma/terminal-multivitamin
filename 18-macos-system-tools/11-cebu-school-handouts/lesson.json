@@ -1,0 +1,44 @@
+{
+  "title": "Cebu school handout metadata",
+  "source": "handout_names.zsh",
+  "steps": [
+    {
+      "label": "Open the science handout list with process substitution",
+      "api": "process substitution",
+      "regions": [
+        {
+          "name": "process-list",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read one complete path at a time from the open descriptor",
+      "api": "IFS= read -r",
+      "regions": [
+        {
+          "name": "handout-check",
+          "role": "primary"
+        },
+        {
+          "name": "process-list",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check each raw name against its path and close the descriptor",
+      "api": "mdls -raw",
+      "regions": [
+        {
+          "name": "mdls-raw",
+          "role": "primary"
+        },
+        {
+          "name": "process-list",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

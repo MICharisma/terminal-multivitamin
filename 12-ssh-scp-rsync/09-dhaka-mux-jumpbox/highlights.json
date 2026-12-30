@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "mux_jumpbox.zsh": {
+      "regions": [
+        {
+          "name": "write-mux",
+          "startLine": 17,
+          "endLine": 26,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 2,
+            "endLine": 23,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "resolve-master",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 25,
+            "endLine": 46,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "resolve-path",
+          "startLine": 48,
+          "endLine": 48,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 23,
+            "endLine": 48,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "resolve-persist",
+          "startLine": 50,
+          "endLine": 50,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 26,
+            "endLine": 50,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

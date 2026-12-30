@@ -1,0 +1,44 @@
+{
+  "title": "Guadalajara mural JSON submission",
+  "source": "mural_json.zsh",
+  "steps": [
+    {
+      "label": "Name the wall, district and panel count",
+      "api": "typeset -A",
+      "regions": [
+        {
+          "name": "mural-draft",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Quote two text fields and keep the panel count numeric",
+      "api": "jq -n",
+      "regions": [
+        {
+          "name": "mural-json",
+          "role": "primary"
+        },
+        {
+          "name": "mural-draft",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Submit one JSON object and inspect the registry receipt",
+      "api": "curl --json",
+      "regions": [
+        {
+          "name": "json-post",
+          "role": "primary"
+        },
+        {
+          "name": "mural-json",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

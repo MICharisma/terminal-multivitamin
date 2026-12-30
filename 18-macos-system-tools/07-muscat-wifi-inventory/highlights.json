@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "wifi_inventory.zsh": {
+      "regions": [
+        {
+          "name": "list-ports",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "read-devices",
+          "startLine": 23,
+          "endLine": 30,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "tea_retry.zsh": {
+      "regions": [
+        {
+          "name": "retry-budget",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 51,
+            "endLine": 30,
+            "endColumn": 67
+          }
+        },
+        {
+          "name": "retry-lot",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 13,
+            "endLine": 32,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "print-lot",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 15,
+            "endLine": 34,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

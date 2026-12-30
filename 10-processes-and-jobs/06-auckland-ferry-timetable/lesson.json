@@ -1,0 +1,58 @@
+{
+  "title": "Auckland ferry timetable desk, waiting on each sailing's check",
+  "source": "wait_sailings.zsh",
+  "steps": [
+    {
+      "label": "Write a berth result and return the check’s exit code",
+      "api": "exit",
+      "regions": [
+        {
+          "name": "result-file",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Launch Waiheke first and save each sailing’s process ID by name",
+      "api": "$!",
+      "regions": [
+        {
+          "name": "launch-order",
+          "role": "primary"
+        },
+        {
+          "name": "result-file",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Wait in timetable order and read each exit status",
+      "api": "wait $pid",
+      "regions": [
+        {
+          "name": "wait-timetable",
+          "role": "primary"
+        },
+        {
+          "name": "launch-order",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Refuse wait on a pid that is not a child",
+      "api": "wait 1",
+      "regions": [
+        {
+          "name": "not-a-child",
+          "role": "primary"
+        },
+        {
+          "name": "wait-timetable",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

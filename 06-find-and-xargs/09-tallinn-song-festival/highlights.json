@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "choir_folders.zsh": {
+      "regions": [
+        {
+          "name": "plain-xargs",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 40,
+            "endLine": 30,
+            "endColumn": 54
+          }
+        },
+        {
+          "name": "one-line-per-command",
+          "startLine": 34,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "whole-line",
+          "startLine": 38,
+          "endLine": 40,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "placeholder-twice",
+          "startLine": 42,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

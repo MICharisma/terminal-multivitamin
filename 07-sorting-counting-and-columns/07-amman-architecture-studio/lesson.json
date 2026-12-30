@@ -1,0 +1,48 @@
+{
+  "title": "Amman architecture studio, tabulating facade heights",
+  "source": "facade_table.zsh",
+  "steps": [
+    {
+      "label": "Choose the column separator inside the layout function",
+      "api": "column -s",
+      "regions": [
+        {
+          "name": "board-layout",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check how the default separator breaks up a two-word site",
+      "api": "column -t",
+      "regions": [
+        {
+          "name": "column-table",
+          "role": "primary"
+        },
+        {
+          "name": "board-layout",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep Jabal Lweibdeh together by splitting only at tabs",
+      "api": "column -t -s $'\\t'",
+      "regions": [
+        {
+          "name": "column-separator",
+          "role": "primary"
+        },
+        {
+          "name": "board-layout",
+          "role": "setup"
+        },
+        {
+          "name": "column-table",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

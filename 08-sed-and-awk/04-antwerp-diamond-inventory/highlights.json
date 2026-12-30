@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "diamond_tags.zsh": {
+      "regions": [
+        {
+          "name": "backreference",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "ampersand",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "case-router",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 2,
+            "endLine": 42,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

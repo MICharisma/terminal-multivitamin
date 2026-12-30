@@ -1,0 +1,58 @@
+{
+  "title": "Chiang Mai Night Bazaar gallery crates",
+  "source": "ship_crates.zsh",
+  "steps": [
+    {
+      "label": "Show the empty loading dock before the crates leave",
+      "api": "scp -r",
+      "regions": [
+        {
+          "name": "empty-dock",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send each crate and its contents to the same loading dock",
+      "api": "scp -r",
+      "regions": [
+        {
+          "name": "ship-crates",
+          "role": "primary"
+        },
+        {
+          "name": "empty-dock",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare both folder trees with their originals before unpacking",
+      "api": "diff -r",
+      "regions": [
+        {
+          "name": "check-crates",
+          "role": "primary"
+        },
+        {
+          "name": "ship-crates",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "List the unpacked files by crate",
+      "api": "scp -r",
+      "regions": [
+        {
+          "name": "dock-listing",
+          "role": "primary"
+        },
+        {
+          "name": "ship-crates",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

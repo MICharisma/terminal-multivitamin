@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "formula_cards.zsh": {
+      "regions": [
+        {
+          "name": "info-json",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 7,
+            "endLine": 17,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "extract-fields",
+          "startLine": 19,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 20,
+            "endLine": 24,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "outdated_report.zsh": {
+      "regions": [
+        {
+          "name": "report-fn",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 2,
+            "endLine": 18,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "formula-report",
+          "startLine": 21,
+          "endLine": 28,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 7,
+            "endLine": 23,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "run-report",
+          "startLine": 31,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

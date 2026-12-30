@@ -1,0 +1,44 @@
+{
+  "title": "Phnom Penh build bundle",
+  "source": "bundle_release.zsh",
+  "steps": [
+    {
+      "label": "Leave node_modules out of the release bundle",
+      "api": "tar --exclude",
+      "regions": [
+        {
+          "name": "pack-excluding",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Save the member list once and display only the files",
+      "api": "tar -tf",
+      "regions": [
+        {
+          "name": "list-release",
+          "role": "primary"
+        },
+        {
+          "name": "pack-excluding",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop the release if a dependency directory slipped through",
+      "api": "grep -Eq",
+      "regions": [
+        {
+          "name": "prove-exclusion",
+          "role": "primary"
+        },
+        {
+          "name": "list-release",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

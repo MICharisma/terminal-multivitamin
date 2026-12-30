@@ -1,0 +1,56 @@
+#!/usr/bin/env zsh
+# Processes and jobs · 11 · Muscat desalination plant, finding who holds the valve lock
+#
+# Teaches:
+#   - `lsof filename` lists every process that has that file open
+#   - the child opens a marker file with `exec {fd}<>` and announces readiness
+#   - `lsof -t file` prints just the pid, handy for scripts
+#   - after the holder exits, `lsof` finds nobody; delete the lock file only then
+set -o errexit -o nounset -o pipefail
+
+workdir=$(mktemp -d "${TMPDIR:-/tmp}/desal-bawshar.XXXXXX")
+typeset -a workers=()
+cleanup() {
+  local pid
+  for pid in $workers; kill -TERM $pid 2>/dev/null || true
+  wait 2>/dev/null || true
+  rm -rf -- "$workdir"
+}
+trap cleanup EXIT
+cd -- "$workdir"
+
+print -r -- '#!/usr/bin/env zsh
+lock=$1
+trap "exit 0" TERM
+exec {fd}<>$lock
+print "holding $lock open"
+read -r release' > hold_lock.zsh
+chmod +x hold_lock.zsh
+: > valve-7.lock
+coproc ./hold_lock.zsh valve-7.lock
+holder=$!
+workers+=( $holder )
+read -r -p -t 5 ready
+print "== holder says: $ready"
+
+print "== who has valve-7.lock open:"
+# -Fpc: machine-usable; p=pid, c=command. Hide the pid.
+lsof -Fpc valve-7.lock | while IFS= read -r line; do
+  case $line in
+    (p*) print "  pid=PID" ;;
+    (c*) print "  command=${line#c}" ;;
+  esac
+done
+
+found=$(lsof -t valve-7.lock)
+print "== lsof -t count: $(print -l -- $found | grep -c .)"
+
+kill -TERM $holder
+wait $holder
+workers=()
+if lsof valve-7.lock >/dev/null 2>&1; then
+  print "== lock still held"
+else
+  print "== lock free; removing valve-7.lock"
+  rm -- valve-7.lock
+fi

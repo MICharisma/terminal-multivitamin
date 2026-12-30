@@ -1,0 +1,44 @@
+{
+  "title": "Stuttgart parts catalog download",
+  "source": "parts_catalog.zsh",
+  "steps": [
+    {
+      "label": "Choose the bearing and seal sheets before opening the catalog",
+      "api": "array assignment",
+      "regions": [
+        {
+          "name": "parts-list",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep each supplier filename in the local folder",
+      "api": "curl -O",
+      "regions": [
+        {
+          "name": "remote-name",
+          "role": "primary"
+        },
+        {
+          "name": "parts-list",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the downloaded names against the parts list",
+      "api": "ls -1",
+      "regions": [
+        {
+          "name": "list-saved",
+          "role": "primary"
+        },
+        {
+          "name": "remote-name",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

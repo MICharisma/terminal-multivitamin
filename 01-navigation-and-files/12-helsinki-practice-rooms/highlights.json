@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "clear_recordings.zsh": {
+      "regions": [
+        {
+          "name": "dash-filename",
+          "startLine": 20,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "sweep-empty",
+          "startLine": 29,
+          "endLine": 35,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 5,
+            "endLine": 30,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "guard-variable",
+          "startLine": 37,
+          "endLine": 45,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 12,
+            "endLine": 39,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "quiet-force",
+          "startLine": 47,
+          "endLine": 49,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 0,
+            "endLine": 47,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

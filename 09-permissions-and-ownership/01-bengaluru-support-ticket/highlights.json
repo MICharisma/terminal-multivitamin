@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "decode_listing.zsh": {
+      "regions": [
+        {
+          "name": "split-columns",
+          "startLine": 37,
+          "endLine": 41,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 8,
+            "endLine": 39,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "type-char",
+          "startLine": 43,
+          "endLine": 43,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 7,
+            "endLine": 43,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "triads-to-octal",
+          "startLine": 45,
+          "endLine": 45,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 8,
+            "endLine": 45,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "special-bits",
+          "startLine": 47,
+          "endLine": 54,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 2,
+            "endLine": 48,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "flag-risks",
+          "startLine": 56,
+          "endLine": 62,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 34,
+            "endLine": 56,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

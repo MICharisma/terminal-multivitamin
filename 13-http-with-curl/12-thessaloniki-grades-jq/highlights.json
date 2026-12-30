@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "grades_jq.zsh": {
+      "regions": [
+        {
+          "name": "roster",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 13,
+            "endLine": 30,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "list-names",
+          "startLine": 32,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 5
+          }
+        },
+        {
+          "name": "filter-passing",
+          "startLine": 37,
+          "endLine": 40,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 21,
+            "endLine": 38,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

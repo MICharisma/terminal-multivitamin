@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "tidy_scans.zsh": {
+      "regions": [
+        {
+          "name": "count-arguments",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 69,
+            "endLine": 25,
+            "endColumn": 94
+          }
+        },
+        {
+          "name": "rename-batch",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 76,
+            "endLine": 28,
+            "endColumn": 87
+          }
+        },
+        {
+          "name": "protect-scan",
+          "startLine": 31,
+          "endLine": 40,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 9,
+            "endLine": 34,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "after-scans",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 22,
+            "endLine": 42,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "execdir-captions",
+          "startLine": 44,
+          "endLine": 49,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 26,
+            "endLine": 44,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

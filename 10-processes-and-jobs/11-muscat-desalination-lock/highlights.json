@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "lsof_lock.zsh": {
+      "regions": [
+        {
+          "name": "hold-lock",
+          "startLine": 22,
+          "endLine": 34,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "lsof-list",
+          "startLine": 36,
+          "endLine": 43,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "lsof-t",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 8,
+            "endLine": 45,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "release",
+          "startLine": 48,
+          "endLine": 56,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 0,
+            "endLine": 48,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

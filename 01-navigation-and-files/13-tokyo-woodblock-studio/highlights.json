@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "hide_proofs.zsh": {
+      "regions": [
+        {
+          "name": "hide-folder",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "terminal-still-sees",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "tag-print",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "copy-attributes",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 0,
+            "endLine": 40,
+            "endColumn": 5
+          }
+        },
+        {
+          "name": "unhide",
+          "startLine": 44,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 0,
+            "endLine": 45,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

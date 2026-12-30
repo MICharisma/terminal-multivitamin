@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "aurora_desk.zsh": {
+      "regions": [
+        {
+          "name": "convert-report",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 6,
+            "endLine": 30,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "copy-alert",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 71,
+            "endLine": 34,
+            "endColumn": 77
+          }
+        },
+        {
+          "name": "open-card",
+          "startLine": 38,
+          "endLine": 43,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 8,
+            "endLine": 39,
+            "endColumn": 30
+          }
+        }
+      ]
+    }
+  }
+}

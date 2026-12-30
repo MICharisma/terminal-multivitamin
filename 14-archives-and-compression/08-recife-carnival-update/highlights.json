@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "update_archive.zsh": {
+      "regions": [
+        {
+          "name": "seed-zip",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "update-members",
+          "startLine": 28,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 2,
+            "endLine": 30,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "show-updated",
+          "startLine": 34,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 8
+          }
+        }
+      ]
+    }
+  }
+}

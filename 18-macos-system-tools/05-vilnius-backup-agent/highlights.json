@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "lint_agent.zsh": {
+      "regions": [
+        {
+          "name": "heredoc-plist",
+          "startLine": 23,
+          "endLine": 37,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 13,
+            "endLine": 23,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "plutil-lint",
+          "startLine": 39,
+          "endLine": 44,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 3,
+            "endLine": 39,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "plan-launch",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 14,
+            "endLine": 45,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

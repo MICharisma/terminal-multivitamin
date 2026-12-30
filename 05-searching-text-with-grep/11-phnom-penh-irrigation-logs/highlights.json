@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "scan_levels.sh": {
+      "regions": [
+        {
+          "name": "detect-p",
+          "startLine": 24,
+          "endLine": 30,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 3,
+            "endLine": 24,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "digits",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 12,
+            "endLine": 34,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "lookbehind",
+          "startLine": 39,
+          "endLine": 44,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 12,
+            "endLine": 41,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "ripgrep-note",
+          "startLine": 46,
+          "endLine": 53,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 3,
+            "endLine": 48,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

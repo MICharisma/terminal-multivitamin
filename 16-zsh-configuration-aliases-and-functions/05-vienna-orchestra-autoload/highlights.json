@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "autoload_cues.zsh": {
+      "regions": [
+        {
+          "name": "fpath-setup",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 5
+          }
+        },
+        {
+          "name": "autoload",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "first-call",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "grid_reflow.zsh": {
+      "regions": [
+        {
+          "name": "rs-columns",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "rs-narrow",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

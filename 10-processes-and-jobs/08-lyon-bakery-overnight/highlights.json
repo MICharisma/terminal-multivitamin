@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "nohup_bake.zsh": {
+      "regions": [
+        {
+          "name": "nohup-start",
+          "startLine": 29,
+          "endLine": 36,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "nohup-ignores-hup",
+          "startLine": 38,
+          "endLine": 44,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "read-log",
+          "startLine": 46,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 0,
+            "endLine": 47,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "stop-bake",
+          "startLine": 49,
+          "endLine": 53,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 0,
+            "endLine": 49,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

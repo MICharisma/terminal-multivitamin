@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "reveal_folio.zsh": {
+      "regions": [
+        {
+          "name": "reveal-finder",
+          "startLine": 28,
+          "endLine": 33,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "osascript-argv",
+          "startLine": 35,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 9,
+            "endLine": 37,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

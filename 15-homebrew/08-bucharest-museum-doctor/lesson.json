@@ -1,0 +1,44 @@
+{
+  "title": "Bucharest museum digitization doctor",
+  "source": "doctor_filter.zsh",
+  "steps": [
+    {
+      "label": "Capture the exit code and both output streams for the scan room",
+      "api": "brew doctor",
+      "regions": [
+        {
+          "name": "run-doctor",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Pick out warning headings and unexpected library files",
+      "api": "grep -Ei",
+      "regions": [
+        {
+          "name": "filter-warnings",
+          "role": "primary"
+        },
+        {
+          "name": "run-doctor",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Strip the label from each finding and surface unrecognized errors",
+      "api": "${warning#prefix}",
+      "regions": [
+        {
+          "name": "display-warnings",
+          "role": "primary"
+        },
+        {
+          "name": "filter-warnings",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

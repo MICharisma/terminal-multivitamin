@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "catalog_queries.zsh": {
+      "regions": [
+        {
+          "name": "shelf-queries",
+          "startLine": 22,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 14,
+            "endLine": 25,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "kv-queries",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 7,
+            "endLine": 29,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "run-mdfind",
+          "startLine": 31,
+          "endLine": 40,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 5,
+            "endLine": 34,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

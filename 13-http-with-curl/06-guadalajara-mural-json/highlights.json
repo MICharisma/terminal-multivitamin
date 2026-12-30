@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "mural_json.zsh": {
+      "regions": [
+        {
+          "name": "mural-draft",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "mural-json",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 2,
+            "endLine": 38,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "json-post",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 21,
+            "endLine": 41,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

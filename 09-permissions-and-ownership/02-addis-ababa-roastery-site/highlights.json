@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "apply_modes.zsh": {
+      "regions": [
+        {
+          "name": "mode-plan",
+          "startLine": 26,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 33,
+            "endLine": 31,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "apply-plan",
+          "startLine": 34,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 4,
+            "endLine": 37,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "check-drift",
+          "startLine": 42,
+          "endLine": 58,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 4,
+            "endLine": 48,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "panic-fix",
+          "startLine": 61,
+          "endLine": 63,
+          "focus": {
+            "startLine": 61,
+            "startColumn": 0,
+            "endLine": 61,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "reapply",
+          "startLine": 65,
+          "endLine": 68,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 0,
+            "endLine": 65,
+            "endColumn": 10
+          }
+        }
+      ]
+    }
+  }
+}

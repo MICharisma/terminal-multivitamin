@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "silk_reels.zsh": {
+      "regions": [
+        {
+          "name": "freq-array",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 14,
+            "endLine": 17,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "sum-array",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 14,
+            "endLine": 22,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "for-loop-report",
+          "startLine": 26,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

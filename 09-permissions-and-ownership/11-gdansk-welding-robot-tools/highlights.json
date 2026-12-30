@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "files": {
+    "install_tools.sh": {
+      "regions": [
+        {
+          "name": "manifest",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "dest-dir",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 10,
+            "endLine": 29,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "tool-mode",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 10,
+            "endLine": 30,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "plan",
+          "startLine": 32,
+          "endLine": 41,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "verify",
+          "startLine": 43,
+          "endLine": 47,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 12,
+            "endLine": 46,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "run-installed",
+          "startLine": 49,
+          "endLine": 51,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 0,
+            "endLine": 50,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "cp-compared",
+          "startLine": 53,
+          "endLine": 57,
+          "focus": {
+            "startLine": 53,
+            "startColumn": 0,
+            "endLine": 53,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

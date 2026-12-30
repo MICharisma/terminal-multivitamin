@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "collect_videos.sh": {
+      "regions": [
+        {
+          "name": "lost-count",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "process-substitution",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 11,
+            "endLine": 31,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "collect-video",
+          "startLine": 32,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "flatten-names",
+          "startLine": 36,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 32,
+            "endLine": 39,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

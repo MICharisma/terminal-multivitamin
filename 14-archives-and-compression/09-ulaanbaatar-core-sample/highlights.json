@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "peek_core.zsh": {
+      "regions": [
+        {
+          "name": "list-archive",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "peek-member",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "still-packed",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 5
+          }
+        }
+      ]
+    }
+  }
+}

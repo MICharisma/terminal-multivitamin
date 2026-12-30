@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "engine_logs.zsh": {
+      "regions": [
+        {
+          "name": "newer-than-inspection",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 47,
+            "endLine": 27,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "not-newer",
+          "startLine": 31,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 31,
+            "endLine": 32,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "date-window",
+          "startLine": 34,
+          "endLine": 42,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 2,
+            "endLine": 38,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "copy-refreshes-time",
+          "startLine": 44,
+          "endLine": 48,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 0,
+            "endLine": 46,
+            "endColumn": 5
+          }
+        }
+      ]
+    }
+  }
+}

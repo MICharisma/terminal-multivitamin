@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "cupping_search.zsh": {
+      "regions": [
+        {
+          "name": "plain-search",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "count",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 35,
+            "endLine": 20,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "basic-dot",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "quoted-star",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

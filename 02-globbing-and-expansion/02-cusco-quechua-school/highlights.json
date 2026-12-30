@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "unit_folders.zsh": {
+      "regions": [
+        {
+          "name": "build-units",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 9,
+            "endLine": 16,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "schedule-words",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 12,
+            "endLine": 22,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "stepped-sequence",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 49,
+            "endLine": 24,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "braces-versus-globs",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 10,
+            "endLine": 27,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

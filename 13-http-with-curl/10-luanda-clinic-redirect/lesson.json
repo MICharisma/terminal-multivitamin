@@ -1,0 +1,44 @@
+{
+  "title": "Luanda clinic redirect chain",
+  "source": "clinic_redirect.zsh",
+  "steps": [
+    {
+      "label": "Inspect the old clinic address without following the move",
+      "api": "curl -w",
+      "regions": [
+        {
+          "name": "without-follow",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Follow one redirect and save the new intake sheet",
+      "api": "curl -L",
+      "regions": [
+        {
+          "name": "follow-redirect",
+          "role": "primary"
+        },
+        {
+          "name": "without-follow",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the ward and nurse from the redirected response",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "intake",
+          "role": "primary"
+        },
+        {
+          "name": "follow-redirect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Tallinn coding bootcamp Brewfile audit",
+  "source": "audit_brewfile.zsh",
+  "steps": [
+    {
+      "label": "Walk each Brewfile line without word-splitting",
+      "api": "while IFS= read -r",
+      "regions": [
+        {
+          "name": "read-brewfile",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Count each kind of entry and strip its keyword for the report",
+      "api": "Brewfile",
+      "regions": [
+        {
+          "name": "classify-lines",
+          "role": "primary"
+        },
+        {
+          "name": "read-brewfile",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Report the laptop requirements separately from skipped lines",
+      "api": "typeset -i",
+      "regions": [
+        {
+          "name": "audit-count",
+          "role": "primary"
+        },
+        {
+          "name": "classify-lines",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

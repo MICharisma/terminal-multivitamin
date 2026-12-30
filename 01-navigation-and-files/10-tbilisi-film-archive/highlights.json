@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "mirror_reels.zsh": {
+      "regions": [
+        {
+          "name": "mirror-contents",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "compare-trees",
+          "startLine": 34,
+          "endLine": 39,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 3,
+            "endLine": 34,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "largest-films",
+          "startLine": 41,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "catch-drift",
+          "startLine": 46,
+          "endLine": 49,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 5,
+            "endLine": 47,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

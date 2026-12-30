@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "day_reports.zsh": {
+      "regions": [
+        {
+          "name": "nomatch-error",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 5,
+            "endLine": 22,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "null-glob-function",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "count-before-loop",
+          "startLine": 30,
+          "endLine": 37,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 5,
+            "endLine": 30,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "per-glob-n",
+          "startLine": 44,
+          "endLine": 45,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 7,
+            "endLine": 44,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

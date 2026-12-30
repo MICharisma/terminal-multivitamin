@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "harbor_watch.zsh": {
+      "regions": [
+        {
+          "name": "caffeinate-i",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "join-watch",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "read-tide",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 7,
+            "endLine": 24,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

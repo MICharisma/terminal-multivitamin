@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "voicing_reports.zsh": {
+      "regions": [
+        {
+          "name": "pick-stat",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 3,
+            "endLine": 28,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "read-sizes",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 43,
+            "endLine": 37,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "zstat-check",
+          "startLine": 40,
+          "endLine": 42,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 0,
+            "endLine": 41,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "newer-than-service",
+          "startLine": 44,
+          "endLine": 53,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 5,
+            "endLine": 46,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

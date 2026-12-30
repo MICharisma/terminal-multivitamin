@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "lacquer_orders.zsh": {
+      "regions": [
+        {
+          "name": "alternation",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "group",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "quantifier",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "combined",
+          "startLine": 33,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ticket_form.zsh": {
+      "regions": [
+        {
+          "name": "post-fields",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 8,
+            "endLine": 30,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "read-plan",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 6,
+            "endLine": 34,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "encode-plan",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 4,
+            "endLine": 36,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

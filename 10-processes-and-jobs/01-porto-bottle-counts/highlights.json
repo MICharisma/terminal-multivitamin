@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "count_bottles.zsh": {
+      "regions": [
+        {
+          "name": "launch",
+          "startLine": 28,
+          "endLine": 38,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 2,
+            "endLine": 35,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "wait-each",
+          "startLine": 40,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 2,
+            "endLine": 42,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "wait-all",
+          "startLine": 50,
+          "endLine": 52,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 0,
+            "endLine": 50,
+            "endColumn": 4
+          }
+        }
+      ]
+    }
+  }
+}

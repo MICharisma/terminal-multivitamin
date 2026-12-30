@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "engine_watch.zsh": {
+      "regions": [
+        {
+          "name": "first-line",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "loop-from-file",
+          "startLine": 21,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "open-descriptors",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "read-in-step",
+          "startLine": 31,
+          "endLine": 37,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 6,
+            "endLine": 32,
+            "endColumn": 72
+          }
+        },
+        {
+          "name": "close-descriptors",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 0,
+            "endLine": 39,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

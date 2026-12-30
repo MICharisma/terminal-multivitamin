@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "release_manifest.zsh": {
+      "regions": [
+        {
+          "name": "regex-flavor",
+          "startLine": 34,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 2,
+            "endLine": 38,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "release-pattern",
+          "startLine": 40,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 20,
+            "endLine": 41,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "find-images",
+          "startLine": 42,
+          "endLine": 49,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 38,
+            "endLine": 44,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "manifest",
+          "startLine": 51,
+          "endLine": 53,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "identical-images",
+          "startLine": 55,
+          "endLine": 64,
+          "focus": {
+            "startLine": 57,
+            "startColumn": 2,
+            "endLine": 57,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

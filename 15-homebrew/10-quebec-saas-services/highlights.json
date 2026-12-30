@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "services_board.zsh": {
+      "regions": [
+        {
+          "name": "services-list",
+          "startLine": 19,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 9,
+            "endLine": 24,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "board",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 18,
+            "endLine": 27,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "web_names.zsh": {
+      "regions": [
+        {
+          "name": "pull-apart",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 68,
+            "endLine": 23,
+            "endColumn": 77
+          }
+        },
+        {
+          "name": "qualifier-modifier",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "array-modifiers",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 11,
+            "endLine": 29,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "substitute-names",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 6,
+            "endLine": 34,
+            "endColumn": 55
+          }
+        }
+      ]
+    }
+  }
+}

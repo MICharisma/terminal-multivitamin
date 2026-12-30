@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "lot_clipboard.zsh": {
+      "regions": [
+        {
+          "name": "copy-lot",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 26,
+            "endLine": 22,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "paste-board",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 7
+          }
+        },
+        {
+          "name": "replace-clip",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 13,
+            "endLine": 28,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

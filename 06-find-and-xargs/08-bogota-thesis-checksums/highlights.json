@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "fixity_manifest.zsh": {
+      "regions": [
+        {
+          "name": "batches",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 35,
+            "endLine": 27,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "parallel",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 37,
+            "endLine": 32,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "check-one",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 10,
+            "endLine": 35,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "empty-input",
+          "startLine": 41,
+          "endLine": 47,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 2,
+            "endLine": 43,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "verify",
+          "startLine": 49,
+          "endLine": 52,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

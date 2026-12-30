@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "lodge_counts.zsh": {
+      "regions": [
+        {
+          "name": "wc-text",
+          "startLine": 30,
+          "endLine": 33,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 13,
+            "endLine": 30,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "wc-longest",
+          "startLine": 35,
+          "endLine": 43,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 10,
+            "endLine": 35,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "wc-arithmetic",
+          "startLine": 45,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 38,
+            "endLine": 47,
+            "endColumn": 65
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "modular_zshrc.zsh": {
+      "regions": [
+        {
+          "name": "fragments",
+          "startLine": 18,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 2,
+            "endLine": 30,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "named-dirs",
+          "startLine": 34,
+          "endLine": 42,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 2,
+            "endLine": 41,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "bindkey-check",
+          "startLine": 44,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 23,
+            "endLine": 47,
+            "endColumn": 30
+          }
+        }
+      ]
+    }
+  }
+}

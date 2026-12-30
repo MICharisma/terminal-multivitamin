@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "select_print.zsh": {
+      "regions": [
+        {
+          "name": "list-names",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "pick-member",
+          "startLine": 25,
+          "endLine": 31,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "extract-one",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

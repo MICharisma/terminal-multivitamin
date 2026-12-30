@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "reveal_album.zsh": {
+      "regions": [
+        {
+          "name": "open-folder",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 4,
+            "endLine": 35,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "open-photo",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 4,
+            "endLine": 38,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "headless-guard",
+          "startLine": 41,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 7,
+            "endLine": 41,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

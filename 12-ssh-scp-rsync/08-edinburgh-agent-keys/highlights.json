@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "load_deploy_key.zsh": {
+      "regions": [
+        {
+          "name": "start-agent",
+          "startLine": 22,
+          "endLine": 29,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 10,
+            "endLine": 23,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "add-key",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "list-keys",
+          "startLine": 37,
+          "endLine": 41,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 2,
+            "endLine": 40,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

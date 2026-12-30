@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "rehearsal_parts.zsh": {
+      "regions": [
+        {
+          "name": "by-name",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 16,
+            "endLine": 26,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "any-case",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 19,
+            "endLine": 29,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "files-only",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "precedence",
+          "startLine": 38,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 16,
+            "endLine": 41,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

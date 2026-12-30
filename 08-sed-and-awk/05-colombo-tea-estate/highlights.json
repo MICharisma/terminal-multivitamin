@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "tea_ledger.zsh": {
+      "regions": [
+        {
+          "name": "portable-bak",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "detect-inplace",
+          "startLine": 22,
+          "endLine": 26,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 3,
+            "endLine": 22,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "no-backup",
+          "startLine": 28,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

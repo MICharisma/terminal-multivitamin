@@ -1,0 +1,62 @@
+{
+  "title": "Kyoto mokuhanga supplier Keychain hosts",
+  "source": "keychain_hosts.zsh",
+  "steps": [
+    {
+      "label": "Write UseKeychain and AddKeysToAgent for the washi supplier",
+      "api": "UseKeychain",
+      "regions": [
+        {
+          "name": "write-keychain",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask the client for the effective host settings without connecting",
+      "api": "ssh -G",
+      "regions": [
+        {
+          "name": "resolve-keychain",
+          "role": "primary"
+        },
+        {
+          "name": "write-keychain",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the Keychain preference from the configuration itself",
+      "api": "read -r",
+      "regions": [
+        {
+          "name": "keychain-value",
+          "role": "primary"
+        },
+        {
+          "name": "resolve-keychain",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the agent setting alongside the resolved account and identity filename",
+      "api": "AddKeysToAgent",
+      "regions": [
+        {
+          "name": "agent-value",
+          "role": "primary"
+        },
+        {
+          "name": "keychain-value",
+          "role": "setup"
+        },
+        {
+          "name": "resolve-keychain",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

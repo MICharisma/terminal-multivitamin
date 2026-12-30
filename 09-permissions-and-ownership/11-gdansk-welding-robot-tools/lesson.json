@@ -1,0 +1,80 @@
+{
+  "title": "Gdańsk shipyard welding cell, installing robot tools in portable sh",
+  "source": "install_tools.sh",
+  "steps": [
+    {
+      "label": "Read a manifest row into mode, kind, source and destination",
+      "api": "while read -r",
+      "regions": [
+        {
+          "name": "manifest",
+          "role": "primary"
+        },
+        {
+          "name": "plan",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Create the cabinet directories with their exact modes",
+      "api": "install -d -m",
+      "regions": [
+        {
+          "name": "dest-dir",
+          "role": "primary"
+        },
+        {
+          "name": "manifest",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Install each tool or configuration file with the requested mode",
+      "api": "install -m",
+      "regions": [
+        {
+          "name": "tool-mode",
+          "role": "primary"
+        },
+        {
+          "name": "manifest",
+          "role": "setup"
+        },
+        {
+          "name": "verify",
+          "role": "result"
+        }
+      ]
+    },
+    {
+      "label": "Run the installed tools",
+      "api": "install -m",
+      "regions": [
+        {
+          "name": "run-installed",
+          "role": "primary"
+        },
+        {
+          "name": "tool-mode",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare with cp, which keeps the source mode",
+      "api": "cp",
+      "regions": [
+        {
+          "name": "cp-compared",
+          "role": "primary"
+        },
+        {
+          "name": "run-installed",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "quote_filenames.zsh": {
+      "regions": [
+        {
+          "name": "quote-one",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 37,
+            "endLine": 25,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "always-single",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 35,
+            "endLine": 27,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "write-plan",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 15,
+            "endLine": 30,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "unquote",
+          "startLine": 34,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 35,
+            "endLine": 37,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "orchid_export.zsh": {
+      "regions": [
+        {
+          "name": "quiet-print",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "delete-draft",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "invert",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 2,
+            "endLine": 26,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "quit-early",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

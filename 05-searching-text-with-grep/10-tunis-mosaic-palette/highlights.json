@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "palette_search.zsh": {
+      "regions": [
+        {
+          "name": "detect-gnu",
+          "startLine": 17,
+          "endLine": 22,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 3,
+            "endLine": 17,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "include-csv",
+          "startLine": 24,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 10,
+            "endLine": 26,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "exclude-md",
+          "startLine": 31,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 10,
+            "endLine": 33,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "portable-find",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 0,
+            "endLine": 39,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

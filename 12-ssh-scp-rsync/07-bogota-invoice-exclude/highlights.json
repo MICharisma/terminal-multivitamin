@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "sync_invoices.zsh": {
+      "regions": [
+        {
+          "name": "choose-excludes",
+          "startLine": 16,
+          "endLine": 23,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 2,
+            "endLine": 18,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "sync-clean",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 9,
+            "endLine": 25,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "remote-desk",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 60
+          }
+        }
+      ]
+    }
+  }
+}

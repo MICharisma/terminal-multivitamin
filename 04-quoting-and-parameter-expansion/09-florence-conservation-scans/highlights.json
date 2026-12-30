@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "scan_names.sh": {
+      "regions": [
+        {
+          "name": "unquoted-splits",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 25,
+            "endLine": 21,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "unquoted-globs",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "forward-args",
+          "startLine": 30,
+          "endLine": 36,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 28,
+            "endLine": 30,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "printf-q",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 10,
+            "endLine": 39,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "uppercase",
+          "startLine": 41,
+          "endLine": 47,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 22,
+            "endLine": 43,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

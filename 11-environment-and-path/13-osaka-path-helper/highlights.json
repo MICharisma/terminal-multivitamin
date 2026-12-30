@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "path_helper_demo.zsh": {
+      "regions": [
+        {
+          "name": "path-helper",
+          "startLine": 24,
+          "endLine": 34,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "eval-helper",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "prepend-brewery",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 0,
+            "endLine": 39,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "precwd_hook.zsh": {
+      "regions": [
+        {
+          "name": "anon-setup",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 2
+          }
+        },
+        {
+          "name": "register-hook",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "walk",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

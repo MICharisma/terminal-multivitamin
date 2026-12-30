@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "pack_columns.zsh": {
+      "regions": [
+        {
+          "name": "paste-default",
+          "startLine": 15,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 0,
+            "endLine": 16,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "paste-delimiter",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "paste-serial",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

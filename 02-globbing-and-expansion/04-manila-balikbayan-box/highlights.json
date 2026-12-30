@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "box_inventory.zsh": {
+      "regions": [
+        {
+          "name": "kinds-table",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 17,
+            "endLine": 28,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "expand-kind",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 28,
+            "endLine": 34,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "empty-folders",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 9,
+            "endLine": 38,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "no-match",
+          "startLine": 40,
+          "endLine": 41,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 15,
+            "endLine": 40,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "lists-inside",
+          "startLine": 43,
+          "endLine": 46,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 12,
+            "endLine": 44,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

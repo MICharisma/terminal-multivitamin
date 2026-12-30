@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "palm_leaf_archive.zsh": {
+      "regions": [
+        {
+          "name": "transliterate-tags",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "repair-fields",
+          "startLine": 34,
+          "endLine": 44,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "summary-table",
+          "startLine": 46,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 0,
+            "endLine": 47,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

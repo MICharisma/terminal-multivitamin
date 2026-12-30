@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "funicular_runs.zsh": {
+      "regions": [
+        {
+          "name": "begin-end",
+          "startLine": 16,
+          "endLine": 21,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 2,
+            "endLine": 19,
+            "endColumn": 5
+          }
+        },
+        {
+          "name": "length-array",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 42,
+            "endLine": 24,
+            "endColumn": 56
+          }
+        },
+        {
+          "name": "length-string",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 18,
+            "endLine": 27,
+            "endColumn": 28
+          }
+        }
+      ]
+    }
+  }
+}

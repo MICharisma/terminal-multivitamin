@@ -1,0 +1,44 @@
+{
+  "title": "Baku carpet workshop, editing PATH in portable sh",
+  "source": "path_sh.sh",
+  "steps": [
+    {
+      "label": "Prepend the workshop bin to PATH",
+      "api": "PATH=dir:$PATH",
+      "regions": [
+        {
+          "name": "prepend",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Restore the saved DEFAULT_PATH",
+      "api": "PATH",
+      "regions": [
+        {
+          "name": "restore",
+          "role": "primary"
+        },
+        {
+          "name": "prepend",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Look up the system listing tool and the workshop knot counter",
+      "api": "command -v",
+      "regions": [
+        {
+          "name": "command-v",
+          "role": "primary"
+        },
+        {
+          "name": "restore",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

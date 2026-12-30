@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "resolve_config.zsh": {
+      "regions": [
+        {
+          "name": "indirect",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 56,
+            "endLine": 29,
+            "endColumn": 69
+          }
+        },
+        {
+          "name": "nested-pick",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 20,
+            "endLine": 33,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "evaluate-template",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 21,
+            "endLine": 38,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "stacked-trims",
+          "startLine": 40,
+          "endLine": 45,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 35,
+            "endLine": 45,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "modifiers-walk",
+          "startLine": 47,
+          "endLine": 48,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 35,
+            "endLine": 48,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "prompt-escapes",
+          "startLine": 50,
+          "endLine": 56,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 0,
+            "endLine": 54,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

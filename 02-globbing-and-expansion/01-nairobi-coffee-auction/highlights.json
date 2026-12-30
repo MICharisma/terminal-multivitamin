@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "auction_lots.zsh": {
+      "regions": [
+        {
+          "name": "one-grade",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 9,
+            "endLine": 21,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "fixed-width",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 9,
+            "endLine": 24,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "character-sets",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 9,
+            "endLine": 27,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "negated-set",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 9,
+            "endLine": 30,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "quoted-pattern",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 46,
+            "endLine": 32,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

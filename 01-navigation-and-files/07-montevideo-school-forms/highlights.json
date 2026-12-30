@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "sort_inbox.zsh": {
+      "regions": [
+        {
+          "name": "read-mime",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 9,
+            "endLine": 24,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "route-by-type",
+          "startLine": 25,
+          "endLine": 30,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "move-into-folder",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "check-folders",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 5
+          }
+        }
+      ]
+    }
+  }
+}

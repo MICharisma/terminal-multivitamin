@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "split_bill.zsh": {
+      "regions": [
+        {
+          "name": "digits-only",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 8,
+            "endLine": 23,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "newline-added",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 66,
+            "endLine": 26,
+            "endColumn": 82
+          }
+        },
+        {
+          "name": "count-lines",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 91,
+            "endLine": 28,
+            "endColumn": 124
+          }
+        },
+        {
+          "name": "split-message",
+          "startLine": 30,
+          "endLine": 40,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "words-to-array",
+          "startLine": 42,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

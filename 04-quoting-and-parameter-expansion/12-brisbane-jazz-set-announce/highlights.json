@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "announce_set.zsh": {
+      "regions": [
+        {
+          "name": "q-for-script",
+          "startLine": 28,
+          "endLine": 35,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "qq-form",
+          "startLine": 37,
+          "endLine": 37,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 51,
+            "endLine": 37,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "broken-applescript",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 5,
+            "endLine": 40,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "escaped-applescript",
+          "startLine": 44,
+          "endLine": 47,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 0,
+            "endLine": 45,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "render-all",
+          "startLine": 49,
+          "endLine": 51,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 0,
+            "endLine": 49,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

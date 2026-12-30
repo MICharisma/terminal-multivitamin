@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "bulletin_title.zsh": {
+      "regions": [
+        {
+          "name": "local-helper",
+          "startLine": 20,
+          "endLine": 27,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "osascript-join",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "class-count",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 24,
+            "endLine": 34,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

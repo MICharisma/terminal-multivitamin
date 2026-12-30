@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "menu_board.zsh": {
+      "regions": [
+        {
+          "name": "single-quotes",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 26,
+            "endLine": 17,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "double-quote-trap",
+          "startLine": 20,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 8,
+            "endLine": 22,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "escaped-dollar",
+          "startLine": 26,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 16,
+            "endLine": 29,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "joined-pieces",
+          "startLine": 34,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 49,
+            "endLine": 35,
+            "endColumn": 71
+          }
+        },
+        {
+          "name": "apostrophes",
+          "startLine": 38,
+          "endLine": 41,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 7,
+            "endLine": 38,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

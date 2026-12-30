@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "scan_citations.zsh": {
+      "regions": [
+        {
+          "name": "multiple-e",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "from-file",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "missing-from-list",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "fixed-from-file",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 41,
+            "endLine": 26,
+            "endColumn": 79
+          }
+        }
+      ]
+    }
+  }
+}

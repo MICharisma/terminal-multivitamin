@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "workshop_functions.zsh": {
+      "regions": [
+        {
+          "name": "define-fn",
+          "startLine": 18,
+          "endLine": 22,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "show-fn",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "call-fn",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

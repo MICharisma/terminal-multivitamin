@@ -1,0 +1,44 @@
+{
+  "title": "Quito mural restoration logs",
+  "source": "compress_logs.zsh",
+  "steps": [
+    {
+      "label": "Gzip each panel journal before the scaffold comes down",
+      "api": "gzip",
+      "regions": [
+        {
+          "name": "gzip-each",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reopen panel B to read its journal",
+      "api": "gzip -d",
+      "regions": [
+        {
+          "name": "gunzip-one",
+          "role": "primary"
+        },
+        {
+          "name": "gzip-each",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show only the journals that are still compressed",
+      "api": "*.gz(:t)",
+      "regions": [
+        {
+          "name": "remaining",
+          "role": "primary"
+        },
+        {
+          "name": "gunzip-one",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

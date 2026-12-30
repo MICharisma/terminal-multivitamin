@@ -1,0 +1,44 @@
+{
+  "title": "Dar es Salaam clinic forms, reading Spotlight metadata",
+  "source": "form_metadata.zsh",
+  "steps": [
+    {
+      "label": "Loop over each intake form",
+      "api": "for f in glob",
+      "regions": [
+        {
+          "name": "loop-forms",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read just the file name from Spotlight",
+      "api": "mdls -name",
+      "regions": [
+        {
+          "name": "mdls-names",
+          "role": "primary"
+        },
+        {
+          "name": "loop-forms",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Confirm Spotlight returned a numeric size for each form",
+      "api": "<->",
+      "regions": [
+        {
+          "name": "size-check",
+          "role": "primary"
+        },
+        {
+          "name": "mdls-names",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

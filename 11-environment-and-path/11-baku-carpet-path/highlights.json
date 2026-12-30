@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "path_sh.sh": {
+      "regions": [
+        {
+          "name": "prepend",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "restore",
+          "startLine": 27,
+          "endLine": 34,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "command-v",
+          "startLine": 36,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 9,
+            "endLine": 38,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

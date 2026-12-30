@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "zstyle_desk.zsh": {
+      "regions": [
+        {
+          "name": "set-zstyles",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 0,
+            "endLine": 14,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "read-back",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "list-zstyles",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

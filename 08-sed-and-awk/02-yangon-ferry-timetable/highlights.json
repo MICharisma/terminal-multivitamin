@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ferry_schedule.zsh": {
+      "regions": [
+        {
+          "name": "line-number",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "pattern-address",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "range-address",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

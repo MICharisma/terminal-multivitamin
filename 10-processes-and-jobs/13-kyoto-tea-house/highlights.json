@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "caffeinate_timer.zsh": {
+      "regions": [
+        {
+          "name": "start-timer",
+          "startLine": 35,
+          "endLine": 38,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "caffeinate",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 0,
+            "endLine": 40,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "wait-both",
+          "startLine": 45,
+          "endLine": 49,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 0,
+            "endLine": 45,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

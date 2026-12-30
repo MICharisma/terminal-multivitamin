@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "compress_logs.zsh": {
+      "regions": [
+        {
+          "name": "gzip-each",
+          "startLine": 18,
+          "endLine": 22,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 2,
+            "endLine": 20,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "gunzip-one",
+          "startLine": 24,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 7
+          }
+        },
+        {
+          "name": "remaining",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 22,
+            "endLine": 28,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

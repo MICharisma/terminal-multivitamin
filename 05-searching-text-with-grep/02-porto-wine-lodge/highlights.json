@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "lodge_inventory.zsh": {
+      "regions": [
+        {
+          "name": "case-insensitive",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "whole-word",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "both",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 43,
+            "endLine": 34,
+            "endColumn": 72
+          }
+        }
+      ]
+    }
+  }
+}

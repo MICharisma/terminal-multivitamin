@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "staging_hosts.zsh": {
+      "regions": [
+        {
+          "name": "host-table",
+          "startLine": 18,
+          "endLine": 22,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "write-config",
+          "startLine": 24,
+          "endLine": 34,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "resolve-eu",
+          "startLine": 36,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 2,
+            "endLine": 39,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "resolve-us",
+          "startLine": 43,
+          "endLine": 48,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 6,
+            "endLine": 45,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "user-us",
+          "startLine": 50,
+          "endLine": 51,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

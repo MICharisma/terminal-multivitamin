@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "path_hygiene.zsh": {
+      "regions": [
+        {
+          "name": "dangerous-path",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "audit",
+          "startLine": 33,
+          "endLine": 47,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 5,
+            "endLine": 36,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "rewrite",
+          "startLine": 49,
+          "endLine": 53,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 0,
+            "endLine": 49,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

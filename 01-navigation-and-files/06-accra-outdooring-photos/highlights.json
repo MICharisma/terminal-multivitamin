@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "rename_photos.zsh": {
+      "regions": [
+        {
+          "name": "keep-originals",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "read-plan",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "guarded-move",
+          "startLine": 23,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 4,
+            "endLine": 28,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "show-album",
+          "startLine": 33,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 5
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "handover_plan.zsh": {
+      "regions": [
+        {
+          "name": "numeric-owner",
+          "startLine": 32,
+          "endLine": 35,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 51,
+            "endLine": 32,
+            "endColumn": 56
+          }
+        },
+        {
+          "name": "allowed-changes",
+          "startLine": 37,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "refused-changes",
+          "startLine": 41,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 24,
+            "endLine": 45,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "test-first",
+          "startLine": 48,
+          "endLine": 52,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 2,
+            "endLine": 50,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "sudo-plan",
+          "startLine": 54,
+          "endLine": 59,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 53,
+            "endLine": 56,
+            "endColumn": 64
+          }
+        }
+      ]
+    }
+  }
+}

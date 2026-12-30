@@ -1,0 +1,62 @@
+{
+  "title": "Quito university, an exam drop folder students cannot browse",
+  "source": "folder_matrix.zsh",
+  "steps": [
+    {
+      "label": "Write one small test per folder operation",
+      "api": "folder r w x",
+      "regions": [
+        {
+          "name": "operations",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give each exam folder a different combination of mode bits",
+      "api": "folder mode matrix",
+      "regions": [
+        {
+          "name": "matrix",
+          "role": "primary"
+        },
+        {
+          "name": "operations",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare create and delete on folders with and without search permission",
+      "api": "folder r w x",
+      "regions": [
+        {
+          "name": "try-operation",
+          "role": "primary"
+        },
+        {
+          "name": "operations",
+          "role": "setup"
+        },
+        {
+          "name": "matrix",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Hand in exams through a -wx drop box",
+      "api": "chmod 300",
+      "regions": [
+        {
+          "name": "drop-box",
+          "role": "primary"
+        },
+        {
+          "name": "try-operation",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

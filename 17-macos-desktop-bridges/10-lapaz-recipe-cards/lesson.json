@@ -1,0 +1,44 @@
+{
+  "title": "La Paz family recipe cards to HTML",
+  "source": "recipe_card.zsh",
+  "steps": [
+    {
+      "label": "Feed the salteña recipe from a here-document",
+      "api": "here-document",
+      "regions": [
+        {
+          "name": "heredoc-recipe",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Convert stdin text to an HTML card",
+      "api": "textutil -stdin",
+      "regions": [
+        {
+          "name": "stdin-convert",
+          "role": "primary"
+        },
+        {
+          "name": "heredoc-recipe",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Fail the export if the HTML loses the family name",
+      "api": "grep -q",
+      "regions": [
+        {
+          "name": "title-check",
+          "role": "primary"
+        },
+        {
+          "name": "stdin-convert",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

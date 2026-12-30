@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "load_env.zsh": {
+      "regions": [
+        {
+          "name": "allexport",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "source-env",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "child-sees",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "later-local",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 26,
+            "endLine": 32,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

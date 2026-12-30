@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "wait_sailings.zsh": {
+      "regions": [
+        {
+          "name": "result-file",
+          "startLine": 22,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "launch-order",
+          "startLine": 30,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "wait-timetable",
+          "startLine": 38,
+          "endLine": 47,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 5,
+            "endLine": 40,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "not-a-child",
+          "startLine": 49,
+          "endLine": 54,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 3,
+            "endLine": 50,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

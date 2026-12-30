@@ -1,0 +1,44 @@
+{
+  "title": "Jaipur puppet theatre, counting cues for the night show",
+  "source": "cue_tally.bash",
+  "steps": [
+    {
+      "label": "Count each cue once and save the alphabetical list",
+      "api": "sort | uniq -c",
+      "regions": [
+        {
+          "name": "tally-bash",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Sort the counts numerically and break ties by cue name",
+      "api": "array+=(\"$item\")",
+      "regions": [
+        {
+          "name": "ranked-array",
+          "role": "primary"
+        },
+        {
+          "name": "tally-bash",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the first two rows without splitting multiword cues",
+      "api": "${array[@]:offset:length}",
+      "regions": [
+        {
+          "name": "call-sheet",
+          "role": "primary"
+        },
+        {
+          "name": "ranked-array",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

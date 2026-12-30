@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "clear_cache.zsh": {
+      "regions": [
+        {
+          "name": "big-files",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 19,
+            "endLine": 27,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "dry-run",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 25,
+            "endLine": 30,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "delete",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 25,
+            "endLine": 32,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "empty-folders",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "delete-first",
+          "startLine": 41,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

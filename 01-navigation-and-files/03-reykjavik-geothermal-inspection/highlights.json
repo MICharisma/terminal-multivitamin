@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "turbine_round.zsh": {
+      "regions": [
+        {
+          "name": "set-cdpath",
+          "startLine": 26,
+          "endLine": 30,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "walk-down",
+          "startLine": 32,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "swap-turbine",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "swap-plant",
+          "startLine": 40,
+          "endLine": 42,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 0,
+            "endLine": 40,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

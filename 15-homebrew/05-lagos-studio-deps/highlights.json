@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "deps_map.zsh": {
+      "regions": [
+        {
+          "name": "deps-map",
+          "startLine": 19,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 22,
+            "endLine": 20,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "uses-map",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 22,
+            "endLine": 24,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "print-table",
+          "startLine": 27,
+          "endLine": 34,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 25,
+            "endLine": 29,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "course_headers.zsh": {
+      "regions": [
+        {
+          "name": "stage-course",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 22,
+            "endLine": 22,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "head-probe",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "branch-type",
+          "startLine": 36,
+          "endLine": 44,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 10,
+            "endLine": 38,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "convert_rundown.zsh": {
+      "regions": [
+        {
+          "name": "read-plan",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "convert",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "verify-copy",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 14,
+            "endLine": 28,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

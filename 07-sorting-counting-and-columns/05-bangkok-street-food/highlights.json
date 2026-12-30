@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "vendor_cleanup.zsh": {
+      "regions": [
+        {
+          "name": "downcase",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "delete-chars",
+          "startLine": 19,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 48,
+            "endLine": 20,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "squeeze-spaces",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 61,
+            "endLine": 23,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "complement",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 48,
+            "endLine": 26,
+            "endColumn": 71
+          }
+        }
+      ]
+    }
+  }
+}

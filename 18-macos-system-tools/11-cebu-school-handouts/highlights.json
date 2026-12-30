@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "handout_names.zsh": {
+      "regions": [
+        {
+          "name": "process-list",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 13,
+            "endLine": 25,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "handout-check",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "mdls-raw",
+          "startLine": 29,
+          "endLine": 33,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 9,
+            "endLine": 29,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

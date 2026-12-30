@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "suffix_scores.zsh": {
+      "regions": [
+        {
+          "name": "suffix-alias",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "invoke-suffix",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

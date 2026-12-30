@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "container_codes.zsh": {
+      "regions": [
+        {
+          "name": "strip-folders",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 15,
+            "endLine": 22,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "shortest-longest",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 7,
+            "endLine": 27,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "slice-id",
+          "startLine": 31,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 11,
+            "endLine": 35,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "replace",
+          "startLine": 38,
+          "endLine": 47,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 7,
+            "endLine": 42,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

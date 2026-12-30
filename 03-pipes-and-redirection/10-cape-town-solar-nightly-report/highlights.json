@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "nightly_report.sh": {
+      "regions": [
+        {
+          "name": "save-stdout",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "redirect-script",
+          "startLine": 28,
+          "endLine": 32,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "restore-stdout",
+          "startLine": 34,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "group-redirect",
+          "startLine": 38,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

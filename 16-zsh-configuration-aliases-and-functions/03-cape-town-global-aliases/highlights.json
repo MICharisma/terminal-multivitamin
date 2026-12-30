@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "global_aliases.zsh": {
+      "regions": [
+        {
+          "name": "global-alias",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "use-global",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

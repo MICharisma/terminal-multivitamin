@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "unpack_course.zsh": {
+      "regions": [
+        {
+          "name": "stage-pack",
+          "startLine": 13,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "extract-pack",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "show-tree",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 13,
+            "endLine": 26,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

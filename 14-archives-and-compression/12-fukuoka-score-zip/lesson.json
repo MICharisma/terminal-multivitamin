@@ -1,0 +1,44 @@
+{
+  "title": "Fukuoka score zip",
+  "source": "ditto_scores.zsh",
+  "steps": [
+    {
+      "label": "Zip the repertoire folder with ditto for Finder",
+      "api": "ditto -c -k",
+      "regions": [
+        {
+          "name": "ditto-zip",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Restore the repertoire under a fresh folder",
+      "api": "ditto -x -k",
+      "regions": [
+        {
+          "name": "ditto-extract",
+          "role": "primary"
+        },
+        {
+          "name": "ditto-zip",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare each restored score byte for byte with its original",
+      "api": "cmp",
+      "regions": [
+        {
+          "name": "compare-scores",
+          "role": "primary"
+        },
+        {
+          "name": "ditto-extract",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

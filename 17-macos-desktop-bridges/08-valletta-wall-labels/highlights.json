@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "label_captures.zsh": {
+      "regions": [
+        {
+          "name": "capture-plan",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "build-capture",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 7,
+            "endLine": 34,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "guard-capture",
+          "startLine": 35,
+          "endLine": 40,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 8,
+            "endLine": 35,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

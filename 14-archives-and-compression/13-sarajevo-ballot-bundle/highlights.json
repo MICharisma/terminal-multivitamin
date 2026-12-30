@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "ballot_bundle.zsh": {
+      "regions": [
+        {
+          "name": "pack-fn",
+          "startLine": 18,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 2,
+            "endLine": 23,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "seal-fn",
+          "startLine": 27,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 2,
+            "endLine": 31,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "verify-fn",
+          "startLine": 35,
+          "endLine": 40,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 2,
+            "endLine": 39,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "extract-fn",
+          "startLine": 42,
+          "endLine": 50,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 2,
+            "endLine": 47,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "run-workflow",
+          "startLine": 52,
+          "endLine": 58,
+          "focus": {
+            "startLine": 53,
+            "startColumn": 0,
+            "endLine": 53,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "path_array.zsh": {
+      "regions": [
+        {
+          "name": "tied",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "prepend-append",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "unique",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "join",
+          "startLine": 31,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 12,
+            "endLine": 32,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

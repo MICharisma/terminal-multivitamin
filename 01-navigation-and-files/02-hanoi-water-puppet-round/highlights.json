@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "cue_round.zsh": {
+      "regions": [
+        {
+          "name": "push-repairs",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "push-more",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "pop-back",
+          "startLine": 37,
+          "endLine": 41,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 7
+          }
+        },
+        {
+          "name": "toggle-previous",
+          "startLine": 43,
+          "endLine": 47,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 0,
+            "endLine": 44,
+            "endColumn": 4
+          }
+        }
+      ]
+    }
+  }
+}

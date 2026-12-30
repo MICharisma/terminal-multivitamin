@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "switch_release.zsh": {
+      "regions": [
+        {
+          "name": "first-link",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "forgot-n",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "switch-with-n",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "roll-back",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

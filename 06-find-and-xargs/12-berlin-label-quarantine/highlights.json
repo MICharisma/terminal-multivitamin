@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "unquarantine_samples.zsh": {
+      "regions": [
+        {
+          "name": "find-quarantined",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "find-tagged",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 21,
+            "endLine": 38,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "clear-quarantine",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 63,
+            "endLine": 41,
+            "endColumn": 101
+          }
+        },
+        {
+          "name": "clear-everything",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 0,
+            "endLine": 45,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

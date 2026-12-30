@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "key_guard.zsh": {
+      "regions": [
+        {
+          "name": "guard",
+          "startLine": 26,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 5,
+            "endLine": 30,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "check-folder",
+          "startLine": 36,
+          "endLine": 43,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 5,
+            "endLine": 39,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "refuse",
+          "startLine": 45,
+          "endLine": 52,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 2,
+            "endLine": 47,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "tighten",
+          "startLine": 54,
+          "endLine": 64,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 37,
+            "endLine": 58,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

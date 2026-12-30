@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "telemetry_dumps.zsh": {
+      "regions": [
+        {
+          "name": "detect-printf",
+          "startLine": 30,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 22,
+            "endLine": 30,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "bsd-stat",
+          "startLine": 32,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 57,
+            "endLine": 33,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "largest-dumps",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "one-day",
+          "startLine": 39,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 0,
+            "endLine": 40,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "per-crane",
+          "startLine": 42,
+          "endLine": 49,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 5,
+            "endLine": 44,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

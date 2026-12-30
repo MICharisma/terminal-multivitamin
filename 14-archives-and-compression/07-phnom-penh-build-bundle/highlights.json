@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "bundle_release.zsh": {
+      "regions": [
+        {
+          "name": "pack-excluding",
+          "startLine": 19,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 22,
+            "endLine": 19,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "list-release",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "prove-exclusion",
+          "startLine": 26,
+          "endLine": 33,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 13,
+            "endLine": 27,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "radar_sweeps.zsh": {
+      "regions": [
+        {
+          "name": "dropped-sweeps",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 9,
+            "endLine": 36,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "storm-cells",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 9,
+            "endLine": 39,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "largest-three",
+          "startLine": 41,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 13,
+            "endLine": 42,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "stacked-qualifiers",
+          "startLine": 46,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 9,
+            "endLine": 47,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

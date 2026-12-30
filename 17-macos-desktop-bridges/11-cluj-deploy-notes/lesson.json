@@ -1,0 +1,44 @@
+{
+  "title": "Cluj-Napoca deploy notes on the pasteboard",
+  "source": "deploy_notes.zsh",
+  "steps": [
+    {
+      "label": "Write one service per line between the release and migration notes",
+      "api": "print -l",
+      "regions": [
+        {
+          "name": "render-notes",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Feed the release notes to the clipboard through process substitution",
+      "api": "pbcopy",
+      "regions": [
+        {
+          "name": "copy-notes",
+          "role": "primary"
+        },
+        {
+          "name": "render-notes",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the summary back before pasting it into Slack",
+      "api": "pbpaste",
+      "regions": [
+        {
+          "name": "confirm-paste",
+          "role": "primary"
+        },
+        {
+          "name": "copy-notes",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

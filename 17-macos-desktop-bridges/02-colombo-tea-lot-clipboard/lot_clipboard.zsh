@@ -1,0 +1,29 @@
+#!/usr/bin/env zsh
+# requires: macos
+# macOS desktop bridges · 02 · Colombo tea auction clipboard for the lot board
+#
+# Teaches:
+#   - `print -n ... | pbcopy` puts text on the macOS pasteboard
+#   - `pbpaste` reads it back; redirect into a board file for the auctioneer
+#   - a second copy replaces the first; the pasteboard holds one thing at a time
+set -o errexit -o nounset -o pipefail
+
+if [[ $OSTYPE != darwin* ]]; then
+  print -u2 "lot_clipboard.zsh uses pbcopy/pbpaste, macOS pasteboard tools"
+  exit 2
+fi
+
+workdir=$(mktemp -d "${TMPDIR:-/tmp}/colombo-tea-auction.XXXXXX")
+trap 'rm -rf -- "$workdir"' EXIT
+cd -- "$workdir"
+
+lot_line="lot-91 uva BOP 2.0t  Rs 1840/kg"
+
+print -n -- "$lot_line" | pbcopy
+print "copied lot line to pasteboard"
+
+pbpaste > lot-board.txt
+print "board file: $(< lot-board.txt)"
+
+print -n -- "lot-93 nuwara-eliya OP 0.9t  Rs 1920/kg" | pbcopy
+print "pasteboard now: $(pbpaste)"

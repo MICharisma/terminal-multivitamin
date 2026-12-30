@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "squeeze_stems.zsh": {
+      "regions": [
+        {
+          "name": "sizes-before",
+          "startLine": 20,
+          "endLine": 26,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 14,
+            "endLine": 23,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "xz-each",
+          "startLine": 28,
+          "endLine": 40,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "xz-restore",
+          "startLine": 42,
+          "endLine": 46,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

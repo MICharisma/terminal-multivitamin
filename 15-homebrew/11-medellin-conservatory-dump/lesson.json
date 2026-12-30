@@ -1,0 +1,44 @@
+{
+  "title": "Medellín conservatory Brewfile dump",
+  "source": "dump_brewfile.zsh",
+  "steps": [
+    {
+      "label": "Write the practice room’s live inventory to a separate file",
+      "api": "brew bundle dump",
+      "regions": [
+        {
+          "name": "dump-live",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find the extra formula in the live Brewfile",
+      "api": "diff -u",
+      "regions": [
+        {
+          "name": "diff-committed",
+          "role": "primary"
+        },
+        {
+          "name": "dump-live",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a match, a difference and a failed comparison",
+      "api": "case",
+      "regions": [
+        {
+          "name": "drift-status",
+          "role": "primary"
+        },
+        {
+          "name": "diff-committed",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

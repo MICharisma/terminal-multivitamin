@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "parts_catalog.zsh": {
+      "regions": [
+        {
+          "name": "parts-list",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "remote-name",
+          "startLine": 32,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 4,
+            "endLine": 37,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "list-saved",
+          "startLine": 42,
+          "endLine": 45,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 0,
+            "endLine": 43,
+            "endColumn": 2
+          }
+        }
+      ]
+    }
+  }
+}

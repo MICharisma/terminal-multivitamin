@@ -1,0 +1,58 @@
+{
+  "title": "Seville flamenco academy, collecting rehearsal videos, in bash",
+  "source": "collect_videos.sh",
+  "steps": [
+    {
+      "label": "Count videos through a pipe and lose the count",
+      "api": "find | while read",
+      "regions": [
+        {
+          "name": "lost-count",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read NUL-delimited paths in a loop that stays in this shell",
+      "api": "while IFS= read -r -d ''",
+      "regions": [
+        {
+          "name": "process-substitution",
+          "role": "primary"
+        },
+        {
+          "name": "lost-count",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Append the full path and check the array still has every video",
+      "api": "array+=(\"$item\")",
+      "regions": [
+        {
+          "name": "collect-video",
+          "role": "primary"
+        },
+        {
+          "name": "process-substitution",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Flatten each path into a unique file name for the reel",
+      "api": "${var//pattern/replacement}",
+      "regions": [
+        {
+          "name": "flatten-names",
+          "role": "primary"
+        },
+        {
+          "name": "collect-video",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

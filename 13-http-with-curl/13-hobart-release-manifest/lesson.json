@@ -1,0 +1,58 @@
+{
+  "title": "Hobart release manifest",
+  "source": "release_manifest.zsh",
+  "steps": [
+    {
+      "label": "Keep the sample bearer value and the requested media type in separate headers",
+      "api": "curl -H",
+      "regions": [
+        {
+          "name": "release-headers",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Write the manifest to a file and fail if the request is refused",
+      "api": "curl -fsSL",
+      "regions": [
+        {
+          "name": "fetch-manifest",
+          "role": "primary"
+        },
+        {
+          "name": "release-headers",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Capture only the HTTP status in the shell variable",
+      "api": "curl -w",
+      "regions": [
+        {
+          "name": "write-status",
+          "role": "primary"
+        },
+        {
+          "name": "fetch-manifest",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "List the name and version of each active channel",
+      "api": "jq -r",
+      "regions": [
+        {
+          "name": "active-channels",
+          "role": "primary"
+        },
+        {
+          "name": "write-status",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

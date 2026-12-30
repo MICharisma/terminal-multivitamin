@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "list_processes.zsh": {
+      "regions": [
+        {
+          "name": "start-trams",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 3,
+            "endLine": 25,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "observe-state",
+          "startLine": 29,
+          "endLine": 38,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 9,
+            "endLine": 32,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "columns",
+          "startLine": 40,
+          "endLine": 46,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 2,
+            "endLine": 41,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "one-process",
+          "startLine": 48,
+          "endLine": 49,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 0,
+            "endLine": 49,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "stop-state",
+          "startLine": 51,
+          "endLine": 55,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "no-grep-self",
+          "startLine": 57,
+          "endLine": 59,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 8,
+            "endLine": 58,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

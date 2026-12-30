@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "verify_parts.zsh": {
+      "regions": [
+        {
+          "name": "write-manifest",
+          "startLine": 18,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 2,
+            "endLine": 20,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "verify-ok",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "detect-tamper",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

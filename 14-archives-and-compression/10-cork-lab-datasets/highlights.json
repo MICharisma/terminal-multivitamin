@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "gzip_datasets.zsh": {
+      "regions": [
+        {
+          "name": "dataset-table",
+          "startLine": 18,
+          "endLine": 24,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "gzip-copies",
+          "startLine": 26,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 2,
+            "endLine": 30,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "originals-kept",
+          "startLine": 34,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 0,
+            "endLine": 35,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

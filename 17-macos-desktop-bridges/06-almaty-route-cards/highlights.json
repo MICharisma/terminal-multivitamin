@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "open_routes.zsh": {
+      "regions": [
+        {
+          "name": "route-case",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "open-preview",
+          "startLine": 31,
+          "endLine": 36,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 8,
+            "endLine": 32,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "open-file-url",
+          "startLine": 39,
+          "endLine": 44,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 8,
+            "endLine": 40,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

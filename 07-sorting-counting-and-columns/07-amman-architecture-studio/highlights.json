@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "facade_table.zsh": {
+      "regions": [
+        {
+          "name": "board-layout",
+          "startLine": 15,
+          "endLine": 24,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 4,
+            "endLine": 20,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "column-table",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "column-separator",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

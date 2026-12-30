@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "this_week.zsh": {
+      "regions": [
+        {
+          "name": "stamp-ages",
+          "startLine": 16,
+          "endLine": 22,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 2,
+            "endLine": 19,
+            "endColumn": 69
+          }
+        },
+        {
+          "name": "this-week",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 9,
+            "endLine": 30,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "today",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 9,
+            "endLine": 33,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "stale",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 9,
+            "endLine": 36,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "newest",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 9,
+            "endLine": 38,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

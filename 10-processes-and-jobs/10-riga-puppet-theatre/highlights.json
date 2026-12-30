@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "trap_cleanup.zsh": {
+      "regions": [
+        {
+          "name": "install-trap",
+          "startLine": 24,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "start-workers",
+          "startLine": 34,
+          "endLine": 42,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 4,
+            "endLine": 36,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "fail-exit",
+          "startLine": 46,
+          "endLine": 46,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 4,
+            "endLine": 46,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "run-both",
+          "startLine": 53,
+          "endLine": 61,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 0,
+            "endLine": 54,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

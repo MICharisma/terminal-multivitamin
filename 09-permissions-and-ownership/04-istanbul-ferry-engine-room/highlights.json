@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "run_checks.zsh": {
+      "regions": [
+        {
+          "name": "no-x-bit",
+          "startLine": 39,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 0,
+            "endLine": 40,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "via-interpreter",
+          "startLine": 42,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "not-on-path",
+          "startLine": 44,
+          "endLine": 44,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 0,
+            "endLine": 44,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "add-x-bit",
+          "startLine": 46,
+          "endLine": 48,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 0,
+            "endLine": 46,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "bad-interpreter",
+          "startLine": 50,
+          "endLine": 55,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 0,
+            "endLine": 52,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "folder-needs-x",
+          "startLine": 57,
+          "endLine": 62,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 0,
+            "endLine": 58,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

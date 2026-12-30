@@ -1,0 +1,76 @@
+{
+  "title": "Rotterdam container terminal, sizing crane telemetry dumps",
+  "source": "telemetry_dumps.zsh",
+  "steps": [
+    {
+      "label": "Probe for GNU find and request one record per dump",
+      "api": "find -printf",
+      "regions": [
+        {
+          "name": "detect-printf",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Run BSD stat in batches when find lacks -printf",
+      "api": "find -exec stat -f {} +",
+      "regions": [
+        {
+          "name": "bsd-stat",
+          "role": "primary"
+        },
+        {
+          "name": "detect-printf",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Rank the dumps by size",
+      "api": "sort -rn",
+      "regions": [
+        {
+          "name": "largest-dumps",
+          "role": "primary"
+        },
+        {
+          "name": "detect-printf",
+          "role": "setup"
+        },
+        {
+          "name": "bsd-stat",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pick out the day of the brake trip",
+      "api": "grep",
+      "regions": [
+        {
+          "name": "one-day",
+          "role": "primary"
+        },
+        {
+          "name": "detect-printf",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Total the dumps per crane in a while-read loop",
+      "api": "while read -r",
+      "regions": [
+        {
+          "name": "per-crane",
+          "role": "primary"
+        },
+        {
+          "name": "detect-printf",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

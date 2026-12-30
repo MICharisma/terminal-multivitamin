@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "fleet_logs.zsh": {
+      "regions": [
+        {
+          "name": "lexical-order",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 39,
+            "endLine": 23,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "numeric-order",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 26,
+            "endLine": 25,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "shift-range",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 49,
+            "endLine": 27,
+            "endColumn": 69
+          }
+        },
+        {
+          "name": "any-case",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 68,
+            "endLine": 29,
+            "endColumn": 92
+          }
+        },
+        {
+          "name": "open-range",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 38,
+            "endLine": 31,
+            "endColumn": 55
+          }
+        }
+      ]
+    }
+  }
+}

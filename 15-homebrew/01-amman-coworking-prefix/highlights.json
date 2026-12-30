@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "prefix_tour.zsh": {
+      "regions": [
+        {
+          "name": "root-prefix",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 9,
+            "endLine": 18,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "formula-prefix",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 12,
+            "endLine": 21,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "path-membership",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 3,
+            "endLine": 24,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

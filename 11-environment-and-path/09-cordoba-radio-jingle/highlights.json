@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "prefix_env.zsh": {
+      "regions": [
+        {
+          "name": "prefix",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "shell-unchanged",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 10,
+            "endLine": 25,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "default-run",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 17
+          }
+        }
+      ]
+    }
+  }
+}

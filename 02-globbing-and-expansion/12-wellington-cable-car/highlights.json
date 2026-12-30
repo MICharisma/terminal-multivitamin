@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "brake_logs.sh": {
+      "regions": [
+        {
+          "name": "guarded-loop",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 2,
+            "endLine": 23,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "case-patterns",
+          "startLine": 26,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 4,
+            "endLine": 27,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "count-with-set",
+          "startLine": 34,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "literal-leftover",
+          "startLine": 38,
+          "endLine": 40,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

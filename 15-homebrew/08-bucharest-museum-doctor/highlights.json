@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "doctor_filter.zsh": {
+      "regions": [
+        {
+          "name": "run-doctor",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "filter-warnings",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 3,
+            "endLine": 22,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "display-warnings",
+          "startLine": 23,
+          "endLine": 33,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 19,
+            "endLine": 24,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "hotel_upload.zsh": {
+      "regions": [
+        {
+          "name": "folio",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 22,
+            "endLine": 20,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "multipart-upload",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "receipt",
+          "startLine": 36,
+          "endLine": 39,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

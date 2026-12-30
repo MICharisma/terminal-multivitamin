@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "latest_takes.zsh": {
+      "regions": [
+        {
+          "name": "stamp-takes",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "newest-first",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "oldest-first",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 37,
+            "endLine": 31,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "copy-stamp",
+          "startLine": 33,
+          "endLine": 40,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

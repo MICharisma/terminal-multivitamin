@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "glaze_recipes.zsh": {
+      "regions": [
+        {
+          "name": "first-only",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "global-flag",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "several-edits",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

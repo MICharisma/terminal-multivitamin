@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "list_taps.zsh": {
+      "regions": [
+        {
+          "name": "brew-tap",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 25,
+            "endLine": 17,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "brewfile-taps",
+          "startLine": 21,
+          "endLine": 29,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 11,
+            "endLine": 21,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "unique-union",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 9,
+            "endLine": 33,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "cue_tally.bash": {
+      "regions": [
+        {
+          "name": "tally-bash",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 0,
+            "endLine": 16,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "ranked-array",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "call-sheet",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 11,
+            "endLine": 28,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

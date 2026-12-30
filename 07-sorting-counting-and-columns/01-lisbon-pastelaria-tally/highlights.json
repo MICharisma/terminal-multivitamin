@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "order_tally.zsh": {
+      "regions": [
+        {
+          "name": "unsorted-uniq",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 31,
+            "endLine": 18,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "tally",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 0,
+            "endLine": 21,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "rank",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 62,
+            "endLine": 25,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "tie-break",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 39,
+            "endLine": 29,
+            "endColumn": 57
+          }
+        }
+      ]
+    }
+  }
+}

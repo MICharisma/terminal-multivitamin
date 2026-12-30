@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "bloco_callouts.zsh": {
+      "regions": [
+        {
+          "name": "kv-walk",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 11,
+            "endLine": 32,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "say-voice",
+          "startLine": 34,
+          "endLine": 42,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 4,
+            "endLine": 37,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "headless-say",
+          "startLine": 44,
+          "endLine": 44,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 7,
+            "endLine": 44,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

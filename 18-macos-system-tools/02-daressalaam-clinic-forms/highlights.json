@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "form_metadata.zsh": {
+      "regions": [
+        {
+          "name": "loop-forms",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "mdls-names",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 11,
+            "endLine": 26,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "size-check",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

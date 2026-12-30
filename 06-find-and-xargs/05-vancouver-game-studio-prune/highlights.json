@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "source_files.zsh": {
+      "regions": [
+        {
+          "name": "everything",
+          "startLine": 33,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 41,
+            "endLine": 33,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "prune-folders",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 11,
+            "endLine": 36,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "forgot-print",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 50,
+            "endLine": 39,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "prune-path",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 32,
+            "endLine": 42,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "top-level",
+          "startLine": 44,
+          "endLine": 45,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 11,
+            "endLine": 45,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

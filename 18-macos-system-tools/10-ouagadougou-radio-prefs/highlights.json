@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "prefs_roundtrip.zsh": {
+      "regions": [
+        {
+          "name": "seed-radio",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "export-domain",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 0,
+            "endLine": 25,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "clear-radio",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "import-domain",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 0,
+            "endLine": 31,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

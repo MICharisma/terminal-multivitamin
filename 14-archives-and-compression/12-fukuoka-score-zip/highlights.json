@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ditto_scores.zsh": {
+      "regions": [
+        {
+          "name": "ditto-zip",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 0,
+            "endLine": 26,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "ditto-extract",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "compare-scores",
+          "startLine": 31,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

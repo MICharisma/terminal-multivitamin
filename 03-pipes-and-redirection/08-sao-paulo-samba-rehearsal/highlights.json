@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "rehearsal_notice.zsh": {
+      "regions": [
+        {
+          "name": "write-to-many",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "append-to-many",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 68,
+            "endLine": 20,
+            "endColumn": 109
+          }
+        },
+        {
+          "name": "file-and-pipe",
+          "startLine": 24,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 34,
+            "endLine": 25,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "read-from-many",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "no-multios",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

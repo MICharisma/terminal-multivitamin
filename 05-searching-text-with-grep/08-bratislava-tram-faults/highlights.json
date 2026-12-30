@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "fault_codes.zsh": {
+      "regions": [
+        {
+          "name": "without-f",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "with-f",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "star-literal",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "pasted-line",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "leaves_vs_list.zsh": {
+      "regions": [
+        {
+          "name": "list-all",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "leaves-only",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "comm-deps",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 8
+          }
+        }
+      ]
+    }
+  }
+}

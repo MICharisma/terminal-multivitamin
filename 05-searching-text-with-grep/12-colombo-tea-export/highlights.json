@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "grade_check.sh": {
+      "regions": [
+        {
+          "name": "grades",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 12,
+            "endLine": 26,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "whole-line-grade",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 8,
+            "endLine": 29,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "fixed-or",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "invert-dust",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 0,
+            "endLine": 36,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "no-match-status",
+          "startLine": 38,
+          "endLine": 44,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 3,
+            "endLine": 38,
+            "endColumn": 10
+          }
+        }
+      ]
+    }
+  }
+}

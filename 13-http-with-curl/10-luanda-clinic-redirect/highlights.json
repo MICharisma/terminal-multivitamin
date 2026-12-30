@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "clinic_redirect.zsh": {
+      "regions": [
+        {
+          "name": "without-follow",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 7,
+            "endLine": 27,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "follow-redirect",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 13,
+            "endLine": 31,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "intake",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 11,
+            "endLine": 33,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

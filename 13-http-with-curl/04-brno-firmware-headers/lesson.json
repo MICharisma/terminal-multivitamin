@@ -1,0 +1,44 @@
+{
+  "title": "Brno firmware board headers",
+  "source": "firmware_headers.zsh",
+  "steps": [
+    {
+      "label": "Pair three boards with their firmware revisions",
+      "api": "typeset -a",
+      "regions": [
+        {
+          "name": "boards",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Split the board and revision on opposite sides of the bar",
+      "api": "${name%%pattern}",
+      "regions": [
+        {
+          "name": "parts",
+          "role": "primary"
+        },
+        {
+          "name": "boards",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send both headers on each probe and read the echo",
+      "api": "curl -H",
+      "regions": [
+        {
+          "name": "header-loop",
+          "role": "primary"
+        },
+        {
+          "name": "parts",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Lhasa archive catalog queries",
+  "source": "catalog_queries.zsh",
+  "steps": [
+    {
+      "label": "Choose a text query for woodblocks and a filename query for thangkas",
+      "api": "typeset -A",
+      "regions": [
+        {
+          "name": "shelf-queries",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Copy each query with its shelf key",
+      "api": "${(kv)array}",
+      "regions": [
+        {
+          "name": "kv-queries",
+          "role": "primary"
+        },
+        {
+          "name": "shelf-queries",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Run both searches inside the sample archive only",
+      "api": "mdfind",
+      "regions": [
+        {
+          "name": "run-mdfind",
+          "role": "primary"
+        },
+        {
+          "name": "kv-queries",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "lunch_manifest.zsh": {
+      "regions": [
+        {
+          "name": "morning-pickups",
+          "startLine": 18,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 57,
+            "endLine": 22,
+            "endColumn": 71
+          }
+        },
+        {
+          "name": "late-orders",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 49,
+            "endLine": 25,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "count-per-station",
+          "startLine": 29,
+          "endLine": 33,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "noclobber",
+          "startLine": 35,
+          "endLine": 41,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 51,
+            "endLine": 40,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "sort-in-place-trap",
+          "startLine": 43,
+          "endLine": 52,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 0,
+            "endLine": 50,
+            "endColumn": 70
+          }
+        }
+      ]
+    }
+  }
+}

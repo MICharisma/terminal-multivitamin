@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "bastion_hop.zsh": {
+      "regions": [
+        {
+          "name": "host-rows",
+          "startLine": 17,
+          "endLine": 21,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "write-hosts",
+          "startLine": 23,
+          "endLine": 35,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 15,
+            "endLine": 32,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "resolve-jump",
+          "startLine": 37,
+          "endLine": 47,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

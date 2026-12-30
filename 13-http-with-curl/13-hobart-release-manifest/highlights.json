@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "release_manifest.zsh": {
+      "regions": [
+        {
+          "name": "release-headers",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 9,
+            "endLine": 29,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "fetch-manifest",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "write-status",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "active-channels",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 0,
+            "endLine": 41,
+            "endColumn": 5
+          }
+        }
+      ]
+    }
+  }
+}

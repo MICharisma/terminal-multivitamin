@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "festa_album.zsh": {
+      "regions": [
+        {
+          "name": "pack-album",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "list-members",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "recover-photo",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 8
+          }
+        }
+      ]
+    }
+  }
+}

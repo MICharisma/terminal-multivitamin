@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "restore_exec_bits.sh": {
+      "regions": [
+        {
+          "name": "what-unzip-gave",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 35,
+            "endLine": 24,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "script-line",
+          "startLine": 26,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 20,
+            "endLine": 29,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "find-scripts",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 42,
+            "endLine": 32,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "restore-bits",
+          "startLine": 34,
+          "endLine": 39,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "run-script",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "umask-gotcha",
+          "startLine": 44,
+          "endLine": 52,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 2,
+            "endLine": 48,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

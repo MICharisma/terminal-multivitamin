@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "mirror_scores.zsh": {
+      "regions": [
+        {
+          "name": "before-mirror",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 0,
+            "endLine": 18,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "delete-stale",
+          "startLine": 20,
+          "endLine": 26,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "after-mirror",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 0,
+            "endLine": 29,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

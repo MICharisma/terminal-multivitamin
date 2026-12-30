@@ -1,0 +1,44 @@
+{
+  "title": "Valletta maritime museum wall-label captures",
+  "source": "label_captures.zsh",
+  "steps": [
+    {
+      "label": "Record the gallery and destination together for each wall label",
+      "api": "array",
+      "regions": [
+        {
+          "name": "capture-plan",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Split each entry and assemble the capture arguments",
+      "api": "screencapture",
+      "regions": [
+        {
+          "name": "build-capture",
+          "role": "primary"
+        },
+        {
+          "name": "capture-plan",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Render the actual command array as a dry run",
+      "api": "headless guard",
+      "regions": [
+        {
+          "name": "guard-capture",
+          "role": "primary"
+        },
+        {
+          "name": "build-capture",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

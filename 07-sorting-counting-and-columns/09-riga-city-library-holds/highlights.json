@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "hold_audit.zsh": {
+      "regions": [
+        {
+          "name": "inner-join",
+          "startLine": 19,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 0,
+            "endLine": 20,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "outer-join",
+          "startLine": 25,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 2,
+            "endLine": 35,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "unmatched-left",
+          "startLine": 41,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 17
+          }
+        }
+      ]
+    }
+  }
+}

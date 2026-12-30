@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "release_build.zsh": {
+      "regions": [
+        {
+          "name": "save-and-count",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 11,
+            "endLine": 28,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "tap-stages",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 46,
+            "endLine": 31,
+            "endColumn": 105
+          }
+        },
+        {
+          "name": "append-history",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 83,
+            "endLine": 36,
+            "endColumn": 109
+          }
+        },
+        {
+          "name": "fan-out",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 25,
+            "endLine": 41,
+            "endColumn": 72
+          }
+        }
+      ]
+    }
+  }
+}

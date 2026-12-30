@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "cargo_manifest.bash": {
+      "regions": [
+        {
+          "name": "sed-then-awk",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "process-substitution",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 0,
+            "endLine": 23,
+            "endColumn": 69
+          }
+        },
+        {
+          "name": "here-string",
+          "startLine": 25,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 22,
+            "endLine": 28,
+            "endColumn": 66
+          }
+        }
+      ]
+    }
+  }
+}

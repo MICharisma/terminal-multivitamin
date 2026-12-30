@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "weave_match.zsh": {
+      "regions": [
+        {
+          "name": "unsorted-join",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 0,
+            "endLine": 16,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "sort-for-join",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 0,
+            "endLine": 22,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "comma-join",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

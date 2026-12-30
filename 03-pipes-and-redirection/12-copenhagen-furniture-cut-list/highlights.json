@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "cut_list.zsh": {
+      "regions": [
+        {
+          "name": "save-clipboard",
+          "startLine": 22,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "copy-output",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 0,
+            "endLine": 37,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "paste-into-pipe",
+          "startLine": 40,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 45,
+            "endLine": 40,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "copy-file",
+          "startLine": 42,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "tidy-in-place",
+          "startLine": 46,
+          "endLine": 48,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 0,
+            "endLine": 46,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

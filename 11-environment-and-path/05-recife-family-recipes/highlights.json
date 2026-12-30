@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "export_flags.zsh": {
+      "regions": [
+        {
+          "name": "typeset-x",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "readonly",
+          "startLine": 24,
+          "endLine": 29,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "unexport",
+          "startLine": 31,
+          "endLine": 37,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

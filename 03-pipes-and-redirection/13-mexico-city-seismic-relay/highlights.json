@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "seismic_relay.zsh": {
+      "regions": [
+        {
+          "name": "load-thresholds",
+          "startLine": 16,
+          "endLine": 23,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 0,
+            "endLine": 19,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "fifo-writer",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "open-descriptors",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 0,
+            "endLine": 34,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "capture-alerts",
+          "startLine": 49,
+          "endLine": 51,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 0,
+            "endLine": 50,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "bulletin",
+          "startLine": 53,
+          "endLine": 56,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 0,
+            "endLine": 56,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "close-descriptors",
+          "startLine": 58,
+          "endLine": 60,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 0,
+            "endLine": 58,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

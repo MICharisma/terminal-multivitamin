@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "share_scores.zsh": {
+      "regions": [
+        {
+          "name": "capital-x",
+          "startLine": 46,
+          "endLine": 48,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 0,
+            "endLine": 47,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "lowercase-x",
+          "startLine": 50,
+          "endLine": 54,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 0,
+            "endLine": 51,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "relative-change",
+          "startLine": 56,
+          "endLine": 59,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 0,
+            "endLine": 58,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "copy-owner-bits",
+          "startLine": 61,
+          "endLine": 63,
+          "focus": {
+            "startLine": 62,
+            "startColumn": 0,
+            "endLine": 62,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "comma-clauses",
+          "startLine": 65,
+          "endLine": 73,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 0,
+            "endLine": 66,
+            "endColumn": 52
+          }
+        }
+      ]
+    }
+  }
+}

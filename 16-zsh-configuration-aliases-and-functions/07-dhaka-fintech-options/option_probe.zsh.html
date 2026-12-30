@@ -1,0 +1,35 @@
+﻿<pre class="shiki css-variables" style="background-color:var(--shiki-background);color:var(--shiki-foreground)" tabindex="0"><code><span class="line" data-line="1" data-region=""><span style="color:var(--shiki-token-comment)">#!/usr/bin/env zsh</span></span>
+<span class="line" data-line="2" data-region=""><span style="color:var(--shiki-token-comment)"># zsh configuration, aliases, and functions · 07 · Dhaka fintech option probe</span></span>
+<span class="line" data-line="3" data-region=""><span style="color:var(--shiki-token-comment)">#</span></span>
+<span class="line" data-line="4" data-region=""><span style="color:var(--shiki-token-comment)"># Teaches:</span></span>
+<span class="line" data-line="5" data-region=""><span style="color:var(--shiki-token-comment)">#   - `setopt` turns an option on; `unsetopt` turns it off</span></span>
+<span class="line" data-line="6" data-region=""><span style="color:var(--shiki-token-comment)">#   - `[[ -o name ]]` tests whether an option is currently set</span></span>
+<span class="line" data-line="7" data-region=""><span style="color:var(--shiki-token-comment)">#   - a fintech desk probes interactive conveniences before enabling them in CI shells</span></span>
+<span class="line" data-line="8" data-region=""><span style="color:var(--shiki-token-function)">set</span><span style="color:var(--shiki-token-string)"> -o</span><span style="color:var(--shiki-token-string)"> errexit</span><span style="color:var(--shiki-token-string)"> -o</span><span style="color:var(--shiki-token-string)"> nounset</span><span style="color:var(--shiki-token-string)"> -o</span><span style="color:var(--shiki-token-string)"> pipefail</span></span>
+<span class="line" data-line="9" data-region=""></span>
+<span class="line" data-line="10" data-region=""><span style="color:var(--shiki-foreground)">workdir</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">$(</span><span style="color:var(--shiki-token-function)">mktemp</span><span style="color:var(--shiki-token-string)"> -d</span><span style="color:var(--shiki-token-string-expression)"> "${TMPDIR</span><span style="color:var(--shiki-token-keyword)">:-/</span><span style="color:var(--shiki-token-string-expression)">tmp}/dhaka-fintech-zsh.XXXXXX"</span><span style="color:var(--shiki-foreground)">)</span></span>
+<span class="line" data-line="11" data-region=""><span style="color:var(--shiki-token-function)">trap</span><span style="color:var(--shiki-token-string-expression)"> 'rm -rf -- "$workdir"'</span><span style="color:var(--shiki-token-string)"> EXIT</span></span>
+<span class="line" data-line="12" data-region=""><span style="color:var(--shiki-token-function)">cd</span><span style="color:var(--shiki-token-string)"> --</span><span style="color:var(--shiki-token-string-expression)"> "$workdir"</span></span>
+<span class="line" data-line="13" data-region=""></span>
+<span class="line" data-line="14" data-region=""><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-punctuation)">()</span><span style="color:var(--shiki-foreground)"> {</span></span>
+<span class="line" data-line="15" data-region=""><span style="color:var(--shiki-token-keyword)">  local</span><span style="color:var(--shiki-foreground)"> opt</span><span style="color:var(--shiki-token-keyword)">=</span><span style="color:var(--shiki-foreground)">$1</span></span>
+<span class="line" data-line="16" data-region=""><span style="color:var(--shiki-token-keyword)">  if</span><span style="color:var(--shiki-foreground)"> [[ </span><span style="color:var(--shiki-token-keyword)">-o</span><span style="color:var(--shiki-foreground)"> $opt ]]; </span><span style="color:var(--shiki-token-keyword)">then</span></span>
+<span class="line" data-line="17" data-region=""><span style="color:var(--shiki-token-function)">    print</span><span style="color:var(--shiki-token-string-expression)"> "$opt: on"</span></span>
+<span class="line" data-line="18" data-region=""><span style="color:var(--shiki-token-keyword)">  else</span></span>
+<span class="line" data-line="19" data-region=""><span style="color:var(--shiki-token-function)">    print</span><span style="color:var(--shiki-token-string-expression)"> "$opt: off"</span></span>
+<span class="line" data-line="20" data-region=""><span style="color:var(--shiki-token-keyword)">  fi</span></span>
+<span class="line" data-line="21" data-region=""><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line" data-line="22" data-region=""></span>
+<span class="line" data-line="23" data-region="baseline"><span style="color:var(--shiki-token-function)">print</span><span style="color:var(--shiki-token-string-expression)"> "== baseline on the build agent:"</span></span>
+<span class="line" data-line="24" data-region="baseline"><span class="mv-focus" data-region="baseline"><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-string)"> interactive</span></span></span>
+<span class="line" data-line="25" data-region="baseline"><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-string)"> monitor</span></span>
+<span class="line" data-line="26" data-region="baseline"><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-string)"> null_glob</span></span>
+<span class="line" data-line="27" data-region=""></span>
+<span class="line" data-line="28" data-region="setopt-toggle"><span class="mv-focus" data-region="setopt-toggle"><span style="color:var(--shiki-token-function)">setopt</span></span><span style="color:var(--shiki-token-string)"> null_glob</span></span>
+<span class="line" data-line="29" data-region="setopt-toggle"><span style="color:var(--shiki-token-function)">print</span><span style="color:var(--shiki-token-string-expression)"> "== after setopt null_glob:"</span></span>
+<span class="line" data-line="30" data-region="setopt-toggle"><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-string)"> null_glob</span></span>
+<span class="line" data-line="31" data-region=""></span>
+<span class="line" data-line="32" data-region="unsetopt-toggle"><span class="mv-focus" data-region="unsetopt-toggle"><span style="color:var(--shiki-token-function)">unsetopt</span></span><span style="color:var(--shiki-token-string)"> null_glob</span></span>
+<span class="line" data-line="33" data-region="unsetopt-toggle"><span style="color:var(--shiki-token-function)">print</span><span style="color:var(--shiki-token-string-expression)"> "== after unsetopt null_glob:"</span></span>
+<span class="line" data-line="34" data-region="unsetopt-toggle"><span style="color:var(--shiki-token-function)">probe</span><span style="color:var(--shiki-token-string)"> null_glob</span></span>
+<span class="line" data-line="35" data-region=""></span></code></pre>

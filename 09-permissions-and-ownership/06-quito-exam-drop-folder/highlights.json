@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "folder_matrix.zsh": {
+      "regions": [
+        {
+          "name": "operations",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "matrix",
+          "startLine": 27,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "try-operation",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 7,
+            "endLine": 36,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "drop-box",
+          "startLine": 41,
+          "endLine": 48,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 0,
+            "endLine": 42,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

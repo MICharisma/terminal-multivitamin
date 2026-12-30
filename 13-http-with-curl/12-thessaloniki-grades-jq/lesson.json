@@ -1,0 +1,44 @@
+{
+  "title": "Thessaloniki grade roster with jq",
+  "source": "grades_jq.zsh",
+  "steps": [
+    {
+      "label": "Take one snapshot of the choir roster for both reports",
+      "api": "curl -o",
+      "regions": [
+        {
+          "name": "roster",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read each student’s name without JSON quotes",
+      "api": "jq -r",
+      "regions": [
+        {
+          "name": "list-names",
+          "role": "primary"
+        },
+        {
+          "name": "roster",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Print a name and grade only when the mark reaches fifteen",
+      "api": "jq",
+      "regions": [
+        {
+          "name": "filter-passing",
+          "role": "primary"
+        },
+        {
+          "name": "roster",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

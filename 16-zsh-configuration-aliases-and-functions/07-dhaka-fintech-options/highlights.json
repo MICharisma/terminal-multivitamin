@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "option_probe.zsh": {
+      "regions": [
+        {
+          "name": "baseline",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "setopt-toggle",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 0,
+            "endLine": 28,
+            "endColumn": 6
+          }
+        },
+        {
+          "name": "unsetopt-toggle",
+          "startLine": 32,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 0,
+            "endLine": 32,
+            "endColumn": 8
+          }
+        }
+      ]
+    }
+  }
+}

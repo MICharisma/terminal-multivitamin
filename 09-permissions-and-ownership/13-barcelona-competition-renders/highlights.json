@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "files": {
+    "acl_renders.zsh": {
+      "regions": [
+        {
+          "name": "list-aces",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "deny-delete",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 0,
+            "endLine": 30,
+            "endColumn": 8
+          }
+        },
+        {
+          "name": "inspect-aces",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 0,
+            "endLine": 33,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "owner-blocked",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 3,
+            "endLine": 35,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "inherit",
+          "startLine": 41,
+          "endLine": 44,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 31,
+            "endLine": 41,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "remove-one",
+          "startLine": 46,
+          "endLine": 48,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 0,
+            "endLine": 46,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "remove-all",
+          "startLine": 50,
+          "endLine": 54,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 0,
+            "endLine": 50,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

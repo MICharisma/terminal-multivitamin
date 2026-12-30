@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "deploy_plan.zsh": {
+      "regions": [
+        {
+          "name": "colon-dash",
+          "startLine": 18,
+          "endLine": 21,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 30,
+            "endLine": 18,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "dash-only",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 35,
+            "endLine": 23,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "assign-default",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 0,
+            "endLine": 27,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "optional-flag",
+          "startLine": 30,
+          "endLine": 35,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 72,
+            "endLine": 31,
+            "endColumn": 113
+          }
+        },
+        {
+          "name": "required-setting",
+          "startLine": 37,
+          "endLine": 41,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 29,
+            "endLine": 37,
+            "endColumn": 96
+          }
+        }
+      ]
+    }
+  }
+}

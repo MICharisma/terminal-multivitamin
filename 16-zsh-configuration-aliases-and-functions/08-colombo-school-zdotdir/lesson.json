@@ -1,0 +1,48 @@
+{
+  "title": "Colombo school ZDOTDIR load order",
+  "source": "load_order.zsh",
+  "steps": [
+    {
+      "label": "Write the four startup files under a temp ZDOTDIR",
+      "api": "ZDOTDIR",
+      "regions": [
+        {
+          "name": "write-startup",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Run a plain command and watch only .zshenv load",
+      "api": "zsh -c",
+      "regions": [
+        {
+          "name": "startup-script",
+          "role": "primary"
+        },
+        {
+          "name": "write-startup",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the login shell’s four startup files with the script",
+      "api": "zsh -ilc",
+      "regions": [
+        {
+          "name": "login-interactive",
+          "role": "primary"
+        },
+        {
+          "name": "write-startup",
+          "role": "setup"
+        },
+        {
+          "name": "startup-script",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "sort_dives.sh": {
+      "regions": [
+        {
+          "name": "alternation",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 9,
+            "endLine": 23,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "one-or-more",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 16,
+            "endLine": 27,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "negation",
+          "startLine": 29,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 16,
+            "endLine": 30,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "empty-array",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 12,
+            "endLine": 34,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

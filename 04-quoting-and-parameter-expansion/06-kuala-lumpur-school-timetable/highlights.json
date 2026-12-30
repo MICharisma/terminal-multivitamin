@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "timetable.zsh": {
+      "regions": [
+        {
+          "name": "split-lines",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 10,
+            "endLine": 17,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "split-drops-empty",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 10,
+            "endLine": 22,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "split-keeps-empty",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 7,
+            "endLine": 25,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "join-for-display",
+          "startLine": 28,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 33,
+            "endLine": 32,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "join-lines",
+          "startLine": 35,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 12,
+            "endLine": 41,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}
