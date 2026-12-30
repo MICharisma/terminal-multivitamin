@@ -4,7 +4,7 @@
 # Teaches:
 #   - `column -t` aligns columns in fixed-width output; util-linux adds flags BSD lacks
 #   - `column -s $'\t'` names the input separator so spaced columns still align
-#   - both BSD and util-linux accept `-t -s` for simple TSV tables in the lesson
+#   - remove trailing padding when the last column is empty on a shorter row
 set -o errexit -o nounset -o pipefail
 
 workdir=$(mktemp -d "${TMPDIR:-/tmp}/jabal-studios.XXXXXX")
@@ -22,7 +22,7 @@ format_board() {
     column -t -s $separator facade-measures.tsv
   else
     column -t facade-measures.tsv
-  fi
+  fi | sed 's/[[:blank:]]*$//'
 }
 # endregion: board-layout
 

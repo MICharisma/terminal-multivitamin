@@ -6,7 +6,7 @@ Jabal Al-Weibdeh studio measures tower and plaza facades in a tab-separated log 
 
 - `column -t` aligns columns in fixed-width output; util-linux adds flags BSD lacks
 - `column -s $'\t'` names the input separator so spaced columns still align
-- both BSD and util-linux accept `-t -s` for simple TSV tables in the lesson
+- the first layout has a fifth column on just one row. Trim trailing padding from the other rows so BSD and util-linux give the same report.
 
 **Lesson steps**
 
