@@ -17,12 +17,23 @@
         {
           "name": "source-env",
           "startLine": 23,
-          "endLine": 24,
+          "endLine": 23,
           "focus": {
             "startLine": 23,
             "startColumn": 0,
             "endLine": 23,
             "endColumn": 12
+          }
+        },
+        {
+          "name": "restore-export",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 0,
+            "endLine": 24,
+            "endColumn": 6
           }
         },
         {
@@ -41,10 +52,10 @@
           "startLine": 31,
           "endLine": 33,
           "focus": {
-            "startLine": 32,
-            "startColumn": 26,
-            "endLine": 32,
-            "endColumn": 32
+            "startLine": 33,
+            "startColumn": 3,
+            "endLine": 33,
+            "endColumn": 21
           }
         }
       ]
