@@ -28,21 +28,21 @@ run() {
 }
 
 # region: every-shell
-# focus: zsh -c
+# focus: zsh -c 'print done'
 run "zsh -c (every shell: zshenv only)" zsh -c 'print done'
 # endregion: every-shell
 
 # region: interactive
-# focus: zsh -i -c
+# focus: zsh -i -c 'print done'
 run "zsh -i -c (interactive: zshenv + zshrc)" zsh -i -c 'print done'
 # endregion: interactive
 
 # region: login
-# focus: zsh -l -c
+# focus: zsh -l -c 'print done'
 run "zsh -l -c (login: zshenv + zprofile + zlogin)" zsh -l -c 'print done'
 # endregion: login
 
 # region: login-interactive
-# focus: zsh -il -c
+# focus: zsh -il -c 'print done'
 run "zsh -il -c (login interactive: all four)" zsh -il -c 'print done'
 # endregion: login-interactive

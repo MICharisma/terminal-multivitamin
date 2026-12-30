@@ -48,6 +48,6 @@ done
 # endregion: say-voice
 
 # region: headless-say
-# focus: headless
+# focus: (( headless ))
 print "headless guard: $( (( headless )) && print on || print off )"
 # endregion: headless-say

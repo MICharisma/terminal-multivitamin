@@ -40,7 +40,7 @@ fi
 # endregion: restore
 
 # region: command-v
-# focus: command -v
+# focus: $(command -v ls)
 PATH="$workdir/bin:$DEFAULT_PATH"
 export PATH
 echo "== command -v ls: $(command -v ls)"

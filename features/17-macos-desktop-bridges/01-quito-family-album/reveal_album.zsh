@@ -33,18 +33,18 @@ run_open() {
 }
 
 # region: open-folder
-# focus: open roll-2026-carnaval
+# focus: run_open roll-2026-carnaval
 run_open roll-2026-carnaval
 print "album folder: roll-2026-carnaval"
 # endregion: open-folder
 
 # region: open-photo
-# focus: open roll-2026-carnaval/img_1042-plaza.txt
+# focus: run_open roll-2026-carnaval/img_1042-plaza.txt
 run_open roll-2026-carnaval/img_1042-plaza.txt
 print "opened note: img_1042-plaza.txt"
 # endregion: open-photo
 
 # region: headless-guard
-# focus: headless
+# focus: (( headless ))
 print "headless guard: $( (( headless )) && print on || print off )"
 # endregion: headless-guard

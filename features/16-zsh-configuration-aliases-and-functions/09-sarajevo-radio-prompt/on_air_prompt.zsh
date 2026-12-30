@@ -29,7 +29,7 @@ fi
 # endregion: set-rprompt
 
 # region: preview
-# focus: print -P
+# focus: print -P "LEFT:  ${PROMPT}"
 print "== preview with print -P:"
 print -P "LEFT:  ${PROMPT}"
 print -P "RIGHT: ${RPROMPT}"

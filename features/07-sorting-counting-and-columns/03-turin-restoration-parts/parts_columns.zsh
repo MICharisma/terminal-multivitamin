@@ -21,7 +21,7 @@ paste -d' ' <(cut -c1-8 catalogo-ricambi.txt) <(cut -c48- catalogo-ricambi.txt) 
 # endregion: fixed-width
 
 # region: space-delimiter
-# focus: cut -d' ' -f2
+# focus: | cut -d' ' -f2
 print "with cut -d' ' -f2 the second field of each part line is empty: [$(sed -n 2p catalogo-ricambi.txt | cut -d' ' -f2)]"
 print "and -f3 is only the first word of a description: [$(sed -n 4p catalogo-ricambi.txt | cut -d' ' -f3)]"
 # endregion: space-delimiter

@@ -48,7 +48,7 @@ find $repo \( -name node_modules -o -name .git \) -prune -o -name '*.ts' | sort 
 # endregion: forgot-print
 
 # region: prune-path
-# focus: -path $repo/dist
+# focus: -path $repo/dist -prune
 print "dist files still listed, -path dist:            $(find $repo -path dist -prune -o -name '*.ts' -print | grep -c '^salmon-run/dist/')"
 print "dist files still listed, -path $repo/dist: $(find $repo -path $repo/dist -prune -o -name '*.ts' -print | grep -c '^salmon-run/dist/')"
 # endregion: prune-path

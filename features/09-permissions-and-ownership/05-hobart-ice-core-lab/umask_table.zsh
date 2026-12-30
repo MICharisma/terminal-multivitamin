@@ -43,7 +43,7 @@ for mask in ${(ok)purpose}; do
 done
 
 # region: scoped
-# focus: umask
+# focus: $(umask)
 print "back outside the subshells, this script's umask is still $(umask)"
 # endregion: scoped
 

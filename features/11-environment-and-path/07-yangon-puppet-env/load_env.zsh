@@ -26,8 +26,11 @@ set -a
 # region: source-env
 # focus: . ./show.env
 . ./show.env
-set +a
 # endregion: source-env
+# region: restore-export
+# focus: set +a
+set +a
+# endregion: restore-export
 
 # region: child-sees
 # focus: ./announce.zsh
@@ -38,7 +41,7 @@ export -p | grep SHOW_TITLE | sed 's/^/  /'
 # endregion: child-sees
 
 # region: later-local
-# focus: set +a
+# focus: printenv BACKSTAGE
 BACKSTAGE=quiet
 print "== BACKSTAGE after set +a is not exported:"
 if printenv BACKSTAGE >/dev/null; then print "  unexpectedly exported"; else print "  shell=$BACKSTAGE, not in environment"; fi

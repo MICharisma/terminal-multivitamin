@@ -41,12 +41,16 @@
       ]
     },
     {
-      "label": "Confirm later locals are not exported",
+      "label": "Stop exporting before assigning BACKSTAGE",
       "api": "set +a",
       "regions": [
         {
-          "name": "later-local",
+          "name": "restore-export",
           "role": "primary"
+        },
+        {
+          "name": "later-local",
+          "role": "result"
         }
       ]
     }
